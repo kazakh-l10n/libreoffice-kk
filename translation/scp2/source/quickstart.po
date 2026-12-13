@@ -21,7 +21,7 @@ msgctxt ""
 "STR_NAME_MODULE_OPTIONAL_QUICKSTART\n"
 "LngText.text"
 msgid "Quickstarter"
-msgstr "Жедел іске қосу сайманы"
+msgstr "Жедел іске қосу"
 
 #. xpagt
 #: module_quickstart.ulf
@@ -30,4 +30,4 @@ msgctxt ""
 "STR_DESC_MODULE_OPTIONAL_QUICKSTART\n"
 "LngText.text"
 msgid "Loads basic components on system start to accelerate start up time of %PRODUCTNAME %PRODUCTVERSION."
-msgstr "%PRODUCTNAME %PRODUCTVERSION іске қосылу уақытын жеделдету үшін жүйе іске қосылған кезде негізгі құрауыштарды жүктейді."
+msgstr "%PRODUCTNAME %PRODUCTVERSION бағдарламасының іске қосылуын жылдамдату үшін жүйе іске қосылғанда негізгі компоненттерді жүктейді."

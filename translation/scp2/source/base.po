@@ -21,7 +21,7 @@ msgctxt ""
 "STR_FI_TOOLTIP_BASE\n"
 "LngText.text"
 msgid "Manage databases, create queries and reports to track and manage your information by using Base."
-msgstr "Base көмегімен дерекқорларды басқару және ақпаратыңызды қадағалау және басқару үшін сұранымдарды және есептемелерді жасауға болады."
+msgstr "Base көмегімен дерекқорларды басқарыңыз, ақпаратты қадағалау және басқару үшін сұранымдар мен есептер жасаңыз."
 
 #. nSMds
 #: module_base.ulf
@@ -39,7 +39,7 @@ msgctxt ""
 "STR_DESC_MODULE_PRG_BASE\n"
 "LngText.text"
 msgid "Create and edit databases by using %PRODUCTNAME Base."
-msgstr "%PRODUCTNAME Base көмегімен дерекқорларды жасау және түзету."
+msgstr "%PRODUCTNAME Base көмегімен дерекқорларды жасаңыз және түзетіңіз."
 
 #. nTWAu
 #: module_base.ulf
@@ -75,7 +75,7 @@ msgctxt ""
 "STR_DESC_MODULE_PRG_BASE_HELP\n"
 "LngText.text"
 msgid "Help about %PRODUCTNAME Base"
-msgstr "%PRODUCTNAME Base көмегі"
+msgstr "%PRODUCTNAME Base бойынша көмек"
 
 #. 5fcpj
 #: postgresqlsdbc.ulf
@@ -84,7 +84,7 @@ msgctxt ""
 "STR_NAME_MODULE_OPTIONAL_EXTENSIONS_POSTGRESQLSDBC\n"
 "LngText.text"
 msgid "PostgreSQL Connector"
-msgstr "PostgreSQL Connector"
+msgstr "PostgreSQL коннекторы"
 
 #. Kfv2H
 #: postgresqlsdbc.ulf
@@ -93,7 +93,7 @@ msgctxt ""
 "STR_DESC_MODULE_OPTIONAL_EXTENSIONS_POSTGRESQLSDBC\n"
 "LngText.text"
 msgid "PostgreSQL Connector"
-msgstr "PostgreSQL Connector"
+msgstr "PostgreSQL коннекторы"
 
 #. DXpPd
 #: registryitem_base.ulf

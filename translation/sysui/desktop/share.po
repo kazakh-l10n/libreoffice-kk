@@ -39,7 +39,7 @@ msgctxt ""
 "master-document\n"
 "LngText.text"
 msgid "OpenOffice.org 1.0 Master Document"
-msgstr "OpenOffice.org 1.0 құрамдас құжаты"
+msgstr "OpenOffice.org 1.0 құрама құжаты"
 
 #. 8tGE4
 #: documents.ulf
@@ -75,7 +75,7 @@ msgctxt ""
 "drawing\n"
 "LngText.text"
 msgid "OpenOffice.org 1.0 Drawing"
-msgstr "OpenOffice.org 1.0 суреті"
+msgstr "OpenOffice.org 1.0 сызбасы"
 
 #. sHiv9
 #: documents.ulf
@@ -84,7 +84,7 @@ msgctxt ""
 "drawing-template\n"
 "LngText.text"
 msgid "OpenOffice.org 1.0 Drawing Template"
-msgstr "OpenOffice.org 1.0 сурет үлгісі"
+msgstr "OpenOffice.org 1.0 сызба үлгісі"
 
 #. rSDA2
 #: documents.ulf
@@ -111,7 +111,7 @@ msgctxt ""
 "oasis-text\n"
 "LngText.text"
 msgid "OpenDocument Text"
-msgstr "OpenDocument Мәтіндік құжаты"
+msgstr "OpenDocument мәтіндік құжаты"
 
 #. Tvbts
 #: documents.ulf
@@ -129,7 +129,7 @@ msgctxt ""
 "oasis-text-template\n"
 "LngText.text"
 msgid "OpenDocument Text Template"
-msgstr "OpenDocument мәтіндік құжаттың үлгісі"
+msgstr "OpenDocument мәтіндік құжат үлгісі"
 
 #. qGKKU
 #: documents.ulf
@@ -138,7 +138,7 @@ msgctxt ""
 "oasis-master-document\n"
 "LngText.text"
 msgid "OpenDocument Master Document"
-msgstr "OpenDocument құрамдас құжаты"
+msgstr "OpenDocument құрама құжаты"
 
 #. LDcMd
 #: documents.ulf
@@ -147,7 +147,7 @@ msgctxt ""
 "oasis-master-document-template\n"
 "LngText.text"
 msgid "OpenDocument Master Document Template"
-msgstr "OpenDocument құрамдас құжат үлгісі"
+msgstr "OpenDocument құрама құжат үлгісі"
 
 #. xUvzk
 #: documents.ulf
@@ -192,7 +192,7 @@ msgctxt ""
 "oasis-drawing\n"
 "LngText.text"
 msgid "OpenDocument Drawing"
-msgstr "OpenDocument суреті"
+msgstr "OpenDocument сызбасы"
 
 #. uAguG
 #: documents.ulf
@@ -201,7 +201,7 @@ msgctxt ""
 "oasis-drawing-flat-xml\n"
 "LngText.text"
 msgid "OpenDocument Drawing (Flat XML)"
-msgstr "OpenDocument суреті (жалпақ XML)"
+msgstr "OpenDocument сызбасы (жалпақ XML)"
 
 #. nbGeB
 #: documents.ulf
@@ -210,7 +210,7 @@ msgctxt ""
 "oasis-drawing-template\n"
 "LngText.text"
 msgid "OpenDocument Drawing Template"
-msgstr "OpenDocument суреттің үлгісі"
+msgstr "OpenDocument сызба үлгісі"
 
 #. ww4GY
 #: documents.ulf
@@ -255,7 +255,7 @@ msgctxt ""
 "oasis-web-template\n"
 "LngText.text"
 msgid "HTML Document Template"
-msgstr "HTML құжатының үлгісі"
+msgstr "HTML құжат үлгісі"
 
 #. z5v7A
 #: documents.ulf
@@ -318,7 +318,7 @@ msgctxt ""
 "ms-excel-template-12\n"
 "LngText.text"
 msgid "Microsoft Excel Worksheet Template"
-msgstr "Microsoft Excel электрондық кесте үлгісі"
+msgstr "Microsoft Excel электрондық кестесінің үлгісі"
 
 #. kg6D4
 #: documents.ulf
@@ -336,7 +336,7 @@ msgctxt ""
 "ms-powerpoint-template-12\n"
 "LngText.text"
 msgid "Microsoft PowerPoint Presentation Template"
-msgstr "Microsoft PowerPoint презентация үлгісі"
+msgstr "Microsoft PowerPoint презентациясының үлгісі"
 
 #. 9YtZo
 #: documents.ulf
@@ -354,7 +354,7 @@ msgctxt ""
 "ms-word-template-12\n"
 "LngText.text"
 msgid "Microsoft Word Document Template"
-msgstr "Microsoft Word құжат үлгісі"
+msgstr "Microsoft Word құжатының үлгісі"
 
 #. EENV4
 #: documents.ulf
@@ -372,7 +372,7 @@ msgctxt ""
 "openxmlformats-officedocument-presentationml-template\n"
 "LngText.text"
 msgid "Microsoft PowerPoint Presentation Template"
-msgstr "Microsoft PowerPoint презентация үлгісі"
+msgstr "Microsoft PowerPoint презентациясының үлгісі"
 
 #. CTtV4
 #: documents.ulf
@@ -390,7 +390,7 @@ msgctxt ""
 "openxmlformats-officedocument-spreadsheetml-template\n"
 "LngText.text"
 msgid "Microsoft Excel Worksheet Template"
-msgstr "Microsoft Excel электрондық кесте үлгісі"
+msgstr "Microsoft Excel электрондық кестесінің үлгісі"
 
 #. So2PB
 #: documents.ulf
@@ -408,7 +408,7 @@ msgctxt ""
 "openxmlformats-officedocument-wordprocessingml-template\n"
 "LngText.text"
 msgid "Microsoft Word Document Template"
-msgstr "Microsoft Word құжат үлгісі"
+msgstr "Microsoft Word құжатының үлгісі"
 
 #. rJW59
 #: documents.ulf
@@ -426,7 +426,7 @@ msgctxt ""
 "writer_Comment\n"
 "LngText.text"
 msgid "Create and edit text and graphics in letters, reports, documents and Web pages."
-msgstr "Хаттар, есептер, құжаттар және Web-беттердегі мәтін мен графиканы жасау және өңдеу."
+msgstr "Хаттар, есептер, құжаттар және веб-беттердегі мәтін мен графиканы жасау және түзету."
 
 #. ZoKAh
 #: launcher.ulf
@@ -435,7 +435,7 @@ msgctxt ""
 "impress_Comment\n"
 "LngText.text"
 msgid "Create and edit presentations for slideshows, meetings and Web pages."
-msgstr "Слайдшоулар, жиналыстар және веб-беттерге арналған презентацияларды жасау және өңдеу."
+msgstr "Слайд көрсетілімдеріне, жиналыстарға және веб-беттерге арналған презентацияларды жасау және түзету."
 
 #. 5y58d
 #: launcher.ulf
@@ -444,7 +444,7 @@ msgctxt ""
 "draw_Comment\n"
 "LngText.text"
 msgid "Create and edit drawings, flow charts and logos."
-msgstr "Сызбалар, схемалар мен логотиптерді жасау және өңдеу."
+msgstr "Сызбаларды, блок-сұлбаларды және логотиптерді жасау және түзету."
 
 #. Ropmz
 #: launcher.ulf
@@ -453,7 +453,7 @@ msgctxt ""
 "calc_Comment\n"
 "LngText.text"
 msgid "Perform calculations, analyze information and manage lists in spreadsheets."
-msgstr "Есептеулерді орындау, ақпаратты талдау және электрондық кестелердегі тізімдерді басқару."
+msgstr "Электрондық кестелерде есептеулер жүргізу, ақпаратты талдау және тізімдерді басқару."
 
 #. NRFDd
 #: launcher.ulf
@@ -462,7 +462,7 @@ msgctxt ""
 "math_Comment\n"
 "LngText.text"
 msgid "Create and edit scientific formulas and equations."
-msgstr "Ғылыми формулалар мен теңдеулерді жасау және өңдеу."
+msgstr "Ғылыми формулалар мен теңдеулерді жасау және түзету."
 
 #. xABrj
 #: launcher.ulf
@@ -471,7 +471,7 @@ msgctxt ""
 "base_Comment\n"
 "LngText.text"
 msgid "Manage databases, create queries and reports to track and manage your information."
-msgstr "Ақпаратыңызды бақылау және басқару үшін дерекқорларды басқару, сұраулар мен есептерді жасау."
+msgstr "Ақпаратты қадағалау және басқару үшін дерекқорларды басқару, сұранымдар мен есептер жасау."
 
 #. dLjP3
 #: launcher.ulf
@@ -480,7 +480,7 @@ msgctxt ""
 "startcenter_Comment\n"
 "LngText.text"
 msgid "Launch applications to create text documents, spreadsheets, presentations, drawings, formulas, and databases, or open recently used documents."
-msgstr "Мәтіндік құжаттар, электрондық кестелер, презентациялар, сызбалар, формулалар және дерекқорларды жасау үшін қолданбаларды жөнелту немесе жуырда пайдаланылған құжаттарды ашу."
+msgstr "Мәтіндік құжаттар, электрондық кестелер, презентациялар, сызбалар, формулалар мен дерекқорлар жасау үшін қолданбаларды іске қосу немесе жуырда қолданылған құжаттарды ашу."
 
 #. asG2q
 #: launcher.ulf
@@ -516,7 +516,7 @@ msgctxt ""
 "base_GenericName\n"
 "LngText.text"
 msgid "Database Development"
-msgstr "Дерекқор"
+msgstr "Дерекқорларды әзірлеу"
 
 #. WiFDB
 #: launcher.ulf
@@ -525,7 +525,7 @@ msgctxt ""
 "math_GenericName\n"
 "LngText.text"
 msgid "Formula Editor"
-msgstr "Формулалар түзеткіші"
+msgstr "Формула өңдегіші"
 
 #. nVVgx
 #: launcher.ulf
@@ -534,7 +534,7 @@ msgctxt ""
 "draw_GenericName\n"
 "LngText.text"
 msgid "Drawing Program"
-msgstr "Сурет салу бағдарламасы"
+msgstr "Сызба жасау бағдарламасы"
 
 #. LJuAW
 #: launcher.ulf
@@ -543,7 +543,7 @@ msgctxt ""
 "startcenter_GenericName\n"
 "LngText.text"
 msgid "Office"
-msgstr "Офис"
+msgstr "Кеңсе"
 
 #. 5KBat
 #: launcher.ulf
@@ -561,7 +561,7 @@ msgctxt ""
 "writer_UnityQuickList\n"
 "LngText.text"
 msgid "New Document"
-msgstr "Құжатты жасау"
+msgstr "Жаңа құжат"
 
 #. UfbRG
 #: launcher.ulf
@@ -606,7 +606,7 @@ msgctxt ""
 "draw_UnityQuickList\n"
 "LngText.text"
 msgid "New Drawing"
-msgstr "Жаңа сурет"
+msgstr "Жаңа сызба"
 
 #~ msgctxt ""
 #~ "launcher_comment.ulf\n"

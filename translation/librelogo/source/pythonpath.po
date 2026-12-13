@@ -147,7 +147,7 @@ msgctxt ""
 "ANY\n"
 "property.text"
 msgid "any"
-msgstr "кез-келген"
+msgstr "кез келген|кез-келген"
 
 #. WxpfM
 #: LibreLogo_en_US.properties
@@ -1191,7 +1191,7 @@ msgctxt ""
 "ERR_NAME\n"
 "property.text"
 msgid "Unknown name: “%s”."
-msgstr "Аты белгісіз: \"%s\"."
+msgstr "Белгісіз атау: «%s»."
 
 #. oVW6Y
 #: LibreLogo_en_US.properties
@@ -1200,7 +1200,7 @@ msgctxt ""
 "ERR_ARGUMENTS\n"
 "property.text"
 msgid "%s takes %s arguments (%s given)."
-msgstr "%s үшін %s аргумент керек (%s берілді)."
+msgstr "%s үшін %s аргумент қажет (%s берілді)."
 
 #. 9GTjj
 #: LibreLogo_en_US.properties
@@ -1209,7 +1209,7 @@ msgctxt ""
 "ERR_BLOCK\n"
 "property.text"
 msgid "Error (extra or missing spaces at brackets?)"
-msgstr "Қате (жақша ішіндегі бос аралықтар артық немесе жетіспейді?)"
+msgstr "Қате (жақшалардың жанында бос орындар артық немесе жеткіліксіз бе?)"
 
 #. xHSSL
 #: LibreLogo_en_US.properties
@@ -1236,7 +1236,7 @@ msgctxt ""
 "ERR_STOP\n"
 "property.text"
 msgid "Program terminated:"
-msgstr "Бағдарлама үзілді:"
+msgstr "Бағдарламаның жұмысы тоқтатылды:"
 
 #. YBhxX
 #: LibreLogo_en_US.properties
@@ -1245,7 +1245,7 @@ msgctxt ""
 "ERR_MAXRECURSION\n"
 "property.text"
 msgid "maximum recursion depth (%d) exceeded."
-msgstr "рекурсияның максималды тереңдігінен (%d) асып кеттік."
+msgstr "рекурсияның ең үлкен тереңдігінен (%d) асып кетті."
 
 #. 8X5oD
 #: LibreLogo_en_US.properties
@@ -1254,7 +1254,7 @@ msgctxt ""
 "ERR_MEMORY\n"
 "property.text"
 msgid "not enough memory."
-msgstr "жады жеткіліксіз."
+msgstr "жад жеткіліксіз."
 
 #. GqoAR
 #: LibreLogo_en_US.properties

@@ -30,7 +30,7 @@ msgctxt ""
 "description\n"
 "property.text"
 msgid "Returns the author of the report."
-msgstr "Есептеменің авторын қайтарады."
+msgstr "Есеп авторын қайтарады."
 
 #. BBDLG
 #: Title-Function_en_US.properties
@@ -48,7 +48,7 @@ msgctxt ""
 "description\n"
 "property.text"
 msgid "Returns the title of the report."
-msgstr "Есептеменің атауын қайтарады."
+msgstr "Есеп атауын қайтарады."
 
 #. wsBF5
 #: category_en_US.properties
@@ -57,7 +57,7 @@ msgctxt ""
 "display-name\n"
 "property.text"
 msgid "MetaData"
-msgstr "MetaData"
+msgstr "Метадеректер"
 
 #. XECPG
 #: category_en_US.properties
@@ -66,4 +66,4 @@ msgctxt ""
 "description\n"
 "property.text"
 msgid "Contains functions about meta data"
-msgstr "Метаақпарат жөніндегі функцияны сақтайды"
+msgstr "Метадеректермен жұмыс істеу функцияларын қамтиды"

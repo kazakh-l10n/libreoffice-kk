@@ -42,19 +42,19 @@ msgstr "Масштабталған"
 #: avmedia/inc/strings.hrc:28
 msgctxt "AVMEDIA_STR_VOLUME"
 msgid "Volume"
-msgstr "Дыбысы"
+msgstr "Дыбыс деңгейі"
 
 #. o3hBG
 #: avmedia/inc/strings.hrc:29
 msgctxt "AVMEDIA_STR_POSITION"
 msgid "Position"
-msgstr "Орналасуы"
+msgstr "Ойнату орны"
 
 #. 9aa7b
 #: avmedia/inc/strings.hrc:30
 msgctxt "AVMEDIA_STR_MEDIAPLAYER"
 msgid "Media Player"
-msgstr "Медиа плеері"
+msgstr "Медиаплеер"
 
 #. BM7GB
 #: avmedia/inc/strings.hrc:31
@@ -72,13 +72,13 @@ msgstr "Медиа таңдалмады"
 #: avmedia/inc/strings.hrc:33
 msgctxt "AVMEDIA_STR_INSERTMEDIA_DLG"
 msgid "Insert Audio or Video"
-msgstr "Аудио не видеоны кірістіру"
+msgstr "Аудио немесе видео кірістіру"
 
 #. AvVZ8
 #: avmedia/inc/strings.hrc:34
 msgctxt "AVMEDIA_STR_OPENMEDIA_DLG"
 msgid "Open Audio or Video"
-msgstr "Аудио не видеоны ашу"
+msgstr "Аудио немесе видео ашу"
 
 #. FaT3C
 #: avmedia/inc/strings.hrc:35
@@ -96,13 +96,13 @@ msgstr "Барлық файлдар"
 #: avmedia/inc/strings.hrc:37
 msgctxt "AVMEDIA_STR_ERR_URL"
 msgid "The format of the selected file is not supported."
-msgstr "Таңдалған файлдың пішіміне қолдау жоқ."
+msgstr "Таңдалған файлдың пішіміне қолдау көрсетілмейді."
 
 #. am3R5
 #: avmedia/inc/strings.hrc:38
 msgctxt "AVMEDIA_STR_ZOOM_TOOLTIP"
 msgid "View"
-msgstr "Қарау"
+msgstr "Көрініс"
 
 #. wH3TZ
 msgctxt "stock"
@@ -162,7 +162,7 @@ msgstr "Ө_шіру"
 #. C69Fy
 msgctxt "stock"
 msgid "_Reset"
-msgstr "Таста_у"
+msgstr "Бастапқы күйге _келтіру"
 
 #. mgpxh
 msgctxt "stock"

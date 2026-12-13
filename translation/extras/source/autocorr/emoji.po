@@ -112,7 +112,7 @@ msgctxt ""
 "MIDDLE_DOT\n"
 "LngText.text"
 msgid "middle dot"
-msgstr "ортасындағы нүкте"
+msgstr "ортаңғы нүкте"
 
 #. × (U+000D7), see http://wiki.documentfoundation.org/Emoji
 #. L8X6v
@@ -312,7 +312,7 @@ msgctxt ""
 "GREEK_CAPITAL_LETTER_TAU\n"
 "LngText.text"
 msgid "Tau"
-msgstr "Тау"
+msgstr "Тау әрпі"
 
 #. Υ (U+003A5), see http://wiki.documentfoundation.org/Emoji
 #. XYQqL
@@ -562,7 +562,7 @@ msgctxt ""
 "GREEK_SMALL_LETTER_TAU\n"
 "LngText.text"
 msgid "tau"
-msgstr "тау"
+msgstr "тау әрпі"
 
 #. υ (U+003C5), see http://wiki.documentfoundation.org/Emoji
 #. DfC5P
@@ -662,7 +662,7 @@ msgctxt ""
 "DAGGER\n"
 "LngText.text"
 msgid "dagger"
-msgstr "крест"
+msgstr "қанжар таңбасы"
 
 #. ‡ (U+02021), see http://wiki.documentfoundation.org/Emoji
 #. c56EK
@@ -672,7 +672,7 @@ msgctxt ""
 "DOUBLE_DAGGER\n"
 "LngText.text"
 msgid "dagger2"
-msgstr "крест2"
+msgstr "қос қанжар таңбасы"
 
 #. • (U+02022), see http://wiki.documentfoundation.org/Emoji
 #. mRFAh
@@ -722,7 +722,7 @@ msgctxt ""
 "PER_TEN_THOUSAND_SIGN\n"
 "LngText.text"
 msgid "basis point"
-msgstr "базисті нүкте"
+msgstr "базистік тармақ"
 
 #. ′ (U+02032), see http://wiki.documentfoundation.org/Emoji
 #. Yfy5x
@@ -1102,7 +1102,7 @@ msgctxt ""
 "THERE_DOES_NOT_EXIST\n"
 "LngText.text"
 msgid "not exists"
-msgstr "жоқ"
+msgstr "жоқтық кванторы"
 
 #. ∅ (U+02205), see http://wiki.documentfoundation.org/Emoji
 #. B2jLu
@@ -1112,7 +1112,7 @@ msgctxt ""
 "EMPTY_SET\n"
 "LngText.text"
 msgid "empty set"
-msgstr "бос көптік"
+msgstr "бос жиын"
 
 #. ∈ (U+02208), see http://wiki.documentfoundation.org/Emoji
 #. FJ3rt
@@ -1122,7 +1122,7 @@ msgctxt ""
 "ELEMENT_OF\n"
 "LngText.text"
 msgid "in"
-msgstr "ішіне жатады"
+msgstr "жиынға тиесілі"
 
 #. ∉ (U+02209), see http://wiki.documentfoundation.org/Emoji
 #. BEMCd
@@ -1132,7 +1132,7 @@ msgctxt ""
 "NOT_AN_ELEMENT_OF\n"
 "LngText.text"
 msgid "not in"
-msgstr "ішіне жатпайды"
+msgstr "жиынға тиесілі емес"
 
 #. ∊ (U+0220A), see http://wiki.documentfoundation.org/Emoji
 #. 4eyex
@@ -1142,7 +1142,7 @@ msgctxt ""
 "SMALL_ELEMENT_OF\n"
 "LngText.text"
 msgid "small in"
-msgstr "кіші жатады"
+msgstr "кіші тиесілік таңбасы"
 
 #. ∋ (U+0220B), see http://wiki.documentfoundation.org/Emoji
 #. E33bc
@@ -1172,7 +1172,7 @@ msgctxt ""
 "SMALL_CONTAINS_AS_MEMBER\n"
 "LngText.text"
 msgid "small ni"
-msgstr "кіші құрамында бар"
+msgstr "кіші қамту таңбасы"
 
 #. ∎ (U+0220E), see http://wiki.documentfoundation.org/Emoji
 #. xexAk
@@ -1252,7 +1252,7 @@ msgctxt ""
 "SQUARE_ROOT\n"
 "LngText.text"
 msgid "sqrt"
-msgstr "түбір"
+msgstr "квадрат түбір"
 
 #. ∛ (U+0221B), see http://wiki.documentfoundation.org/Emoji
 #. 3JZoB
@@ -1262,7 +1262,7 @@ msgctxt ""
 "CUBE_ROOT\n"
 "LngText.text"
 msgid "cube root"
-msgstr "кубтық түбір"
+msgstr "куб түбір"
 
 #. ∜ (U+0221C), see http://wiki.documentfoundation.org/Emoji
 #. imnuC
@@ -1332,7 +1332,7 @@ msgctxt ""
 "PARALLEL_TO\n"
 "LngText.text"
 msgid "parallel"
-msgstr "параллельді"
+msgstr "параллель"
 
 #. ∦ (U+02226), see http://wiki.documentfoundation.org/Emoji
 #. sDuNZ
@@ -1342,7 +1342,7 @@ msgctxt ""
 "NOT_PARALLEL_TO\n"
 "LngText.text"
 msgid "nparallel"
-msgstr "параллельді емес"
+msgstr "параллель емес"
 
 #. ∧ (U+02227), see http://wiki.documentfoundation.org/Emoji
 #. DTtod
@@ -1412,7 +1412,7 @@ msgctxt ""
 "TRIPLE_INTEGRAL\n"
 "LngText.text"
 msgid "integral3"
-msgstr "үштік интеграл"
+msgstr "үш еселі интеграл"
 
 #. ∮ (U+0222E), see http://wiki.documentfoundation.org/Emoji
 #. qNHWc
@@ -1432,7 +1432,7 @@ msgctxt ""
 "VOLUME_INTEGRAL\n"
 "LngText.text"
 msgid "integral5"
-msgstr "көлемі бойынша интеграл"
+msgstr "көлем бойынша интеграл"
 
 #. ≈ (U+02248), see http://wiki.documentfoundation.org/Emoji
 #. mijSG
@@ -1502,7 +1502,7 @@ msgctxt ""
 "SUBSET_OF\n"
 "LngText.text"
 msgid "subset"
-msgstr "ішкi көптiк"
+msgstr "ішкі жиын"
 
 #. ⊃ (U+02283), see http://wiki.documentfoundation.org/Emoji
 #. DDtiS
@@ -1512,7 +1512,7 @@ msgctxt ""
 "SUPERSET_OF\n"
 "LngText.text"
 msgid "superset"
-msgstr "сыртқы көптiк"
+msgstr "супержиын"
 
 #. ⊄ (U+02284), see http://wiki.documentfoundation.org/Emoji
 #. Cu7Uj
@@ -1522,7 +1522,7 @@ msgctxt ""
 "NOT_A_SUBSET_OF\n"
 "LngText.text"
 msgid "not subset"
-msgstr "ішкi көптiк емес"
+msgstr "ішкі жиын емес"
 
 #. ⊅ (U+02285), see http://wiki.documentfoundation.org/Emoji
 #. apBbH
@@ -1532,7 +1532,7 @@ msgctxt ""
 "NOT_A_SUPERSET_OF\n"
 "LngText.text"
 msgid "not superset"
-msgstr "сыртқы көптік емес"
+msgstr "супержиын емес"
 
 #. ⊿ (U+022BF), see http://wiki.documentfoundation.org/Emoji
 #. zPtvC
@@ -1542,7 +1542,7 @@ msgctxt ""
 "RIGHT_TRIANGLE\n"
 "LngText.text"
 msgid "right triangle"
-msgstr "оң жақ үшбұрышы"
+msgstr "тікбұрышты үшбұрыш"
 
 #. ⌚ (U+0231A), see http://wiki.documentfoundation.org/Emoji
 #. E3KP2
@@ -1552,7 +1552,7 @@ msgctxt ""
 "WATCH\n"
 "LngText.text"
 msgid "watch"
-msgstr "сағат"
+msgstr "қолсағат"
 
 #. ⌛ (U+0231B), see http://wiki.documentfoundation.org/Emoji
 #. 3VpUE
@@ -1602,7 +1602,7 @@ msgctxt ""
 "STOPWATCH\n"
 "LngText.text"
 msgid "stopwatch"
-msgstr "секундтар өлшегіші"
+msgstr "секунд өлшегіші"
 
 #. ⏲ (U+023F2), see http://wiki.documentfoundation.org/Emoji
 #. 9sxN9
@@ -1672,7 +1672,7 @@ msgctxt ""
 "BLACK_RECTANGLE\n"
 "LngText.text"
 msgid "rectangle2"
-msgstr "тік төртбұрыш 2"
+msgstr "тіктөртбұрыш 2"
 
 #. ▭ (U+025AD), see http://wiki.documentfoundation.org/Emoji
 #. dCXPA
@@ -1682,7 +1682,7 @@ msgctxt ""
 "WHITE_RECTANGLE\n"
 "LngText.text"
 msgid "rectangle"
-msgstr "тік төртбұрыш"
+msgstr "тіктөртбұрыш"
 
 #. ▰ (U+025B0), see http://wiki.documentfoundation.org/Emoji
 #. ETzJE
@@ -1832,7 +1832,7 @@ msgctxt ""
 "CLOUD\n"
 "LngText.text"
 msgid "cloud"
-msgstr "бұлтты"
+msgstr "бұлт"
 
 #. ☂ (U+02602), see http://wiki.documentfoundation.org/Emoji
 #. NH9jD
@@ -1942,7 +1942,7 @@ msgctxt ""
 "BALLOT_BOX\n"
 "LngText.text"
 msgid "checkbox"
-msgstr "белгілеу орны"
+msgstr "бос құсбелгі ұяшығы"
 
 #. ☑ (U+02611), see http://wiki.documentfoundation.org/Emoji
 #. g5A4j
@@ -1952,7 +1952,7 @@ msgctxt ""
 "BALLOT_BOX_WITH_CHECK\n"
 "LngText.text"
 msgid "checkbox2"
-msgstr "белгілеу орны 2"
+msgstr "құсбелгі қойылған ұяшық"
 
 #. ☒ (U+02612), see http://wiki.documentfoundation.org/Emoji
 #. WCu8C
@@ -1962,7 +1962,7 @@ msgctxt ""
 "BALLOT_BOX_WITH_X\n"
 "LngText.text"
 msgid "checkbox3"
-msgstr "белгілеу орны 3"
+msgstr "айқыш қойылған ұяшық"
 
 #. ☓ (U+02613), see http://wiki.documentfoundation.org/Emoji
 #. XgRVb
@@ -1982,7 +1982,7 @@ msgctxt ""
 "UMBRELLA_WITH_RAIN_DROPS\n"
 "LngText.text"
 msgid "rain"
-msgstr "жаңбыр"
+msgstr "жаңбыр астындағы қолшатыр"
 
 #. ☕ (U+02615), see http://wiki.documentfoundation.org/Emoji
 #. aPUY3
@@ -2072,7 +2072,7 @@ msgctxt ""
 "CAUTION_SIGN\n"
 "LngText.text"
 msgid "caution"
-msgstr "назарыңызға"
+msgstr "сақ болыңыз"
 
 #. ☢ (U+02622), see http://wiki.documentfoundation.org/Emoji
 #. SjHNN
@@ -2082,7 +2082,7 @@ msgctxt ""
 "RADIOACTIVE_SIGN\n"
 "LngText.text"
 msgid "radioactive"
-msgstr "радиоактивтілік"
+msgstr "радиоактивті қауіп"
 
 #. ☣ (U+02623), see http://wiki.documentfoundation.org/Emoji
 #. FEuBp
@@ -2212,7 +2212,7 @@ msgctxt ""
 "YIN_YANG\n"
 "LngText.text"
 msgid "yin yang"
-msgstr "инь-янь"
+msgstr "инь-ян"
 
 #. ☹ (U+02639), see http://wiki.documentfoundation.org/Emoji
 #. kyxBs
@@ -2402,7 +2402,7 @@ msgctxt ""
 "CANCER\n"
 "LngText.text"
 msgid "cancer"
-msgstr "шаян"
+msgstr "шаян шоқжұлдызы"
 
 #. ♌ (U+0264C), see http://wiki.documentfoundation.org/Emoji
 #. rQ5fy
@@ -2412,7 +2412,7 @@ msgctxt ""
 "LEO\n"
 "LngText.text"
 msgid "leo"
-msgstr "арыстан"
+msgstr "арыстан шоқжұлдызы"
 
 #. ♍ (U+0264D), see http://wiki.documentfoundation.org/Emoji
 #. LjdEF
@@ -2432,7 +2432,7 @@ msgctxt ""
 "LIBRA\n"
 "LngText.text"
 msgid "libra"
-msgstr "таразы"
+msgstr "таразы шоқжұлдызы"
 
 #. ♏ (U+0264F), see http://wiki.documentfoundation.org/Emoji
 #. E2zBz
@@ -2492,7 +2492,7 @@ msgctxt ""
 "WHITE_CHESS_KING\n"
 "LngText.text"
 msgid "white king"
-msgstr "ақ король"
+msgstr "ақ патша"
 
 #. ♕ (U+02655), see http://wiki.documentfoundation.org/Emoji
 #. TM7js
@@ -2502,7 +2502,7 @@ msgctxt ""
 "WHITE_CHESS_QUEEN\n"
 "LngText.text"
 msgid "white queen"
-msgstr "ақ ферзь"
+msgstr "ақ уәзір"
 
 #. ♖ (U+02656), see http://wiki.documentfoundation.org/Emoji
 #. GRqXg
@@ -2512,7 +2512,7 @@ msgctxt ""
 "WHITE_CHESS_ROOK\n"
 "LngText.text"
 msgid "white rook"
-msgstr "ақ ладья"
+msgstr "ақ тура"
 
 #. ♗ (U+02657), see http://wiki.documentfoundation.org/Emoji
 #. p8wfC
@@ -2522,7 +2522,7 @@ msgctxt ""
 "WHITE_CHESS_BISHOP\n"
 "LngText.text"
 msgid "white bishop"
-msgstr "ақ слон"
+msgstr "ақ піл"
 
 #. ♘ (U+02658), see http://wiki.documentfoundation.org/Emoji
 #. tWL7E
@@ -2542,7 +2542,7 @@ msgctxt ""
 "WHITE_CHESS_PAWN\n"
 "LngText.text"
 msgid "white pawn"
-msgstr "ақ пешка"
+msgstr "ақ жаяу"
 
 #. ♚ (U+0265A), see http://wiki.documentfoundation.org/Emoji
 #. Dp6YG
@@ -2552,7 +2552,7 @@ msgctxt ""
 "BLACK_CHESS_KING\n"
 "LngText.text"
 msgid "black king"
-msgstr "қара король"
+msgstr "қара патша"
 
 #. ♛ (U+0265B), see http://wiki.documentfoundation.org/Emoji
 #. qbeAi
@@ -2562,7 +2562,7 @@ msgctxt ""
 "BLACK_CHESS_QUEEN\n"
 "LngText.text"
 msgid "black queen"
-msgstr "қара ферзь"
+msgstr "қара уәзір"
 
 #. ♜ (U+0265C), see http://wiki.documentfoundation.org/Emoji
 #. P4uqB
@@ -2572,7 +2572,7 @@ msgctxt ""
 "BLACK_CHESS_ROOK\n"
 "LngText.text"
 msgid "black rook"
-msgstr "қара ладья"
+msgstr "қара тура"
 
 #. ♝ (U+0265D), see http://wiki.documentfoundation.org/Emoji
 #. uCgny
@@ -2582,7 +2582,7 @@ msgctxt ""
 "BLACK_CHESS_BISHOP\n"
 "LngText.text"
 msgid "black bishop"
-msgstr "қара слон"
+msgstr "қара піл"
 
 #. ♞ (U+0265E), see http://wiki.documentfoundation.org/Emoji
 #. qjARs
@@ -2602,7 +2602,7 @@ msgctxt ""
 "BLACK_CHESS_PAWN\n"
 "LngText.text"
 msgid "black pawn"
-msgstr "қара пешка"
+msgstr "қара жаяу"
 
 #. ♠ (U+02660), see http://wiki.documentfoundation.org/Emoji
 #. uvboC
@@ -2702,7 +2702,7 @@ msgctxt ""
 "QUARTER_NOTE\n"
 "LngText.text"
 msgid "note"
-msgstr "төрттен бір нота"
+msgstr "төрттік нота таңбасы"
 
 #. ♪ (U+0266A), see http://wiki.documentfoundation.org/Emoji
 #. wFCxA
@@ -2712,7 +2712,7 @@ msgctxt ""
 "EIGHTH_NOTE\n"
 "LngText.text"
 msgid "note2"
-msgstr "сегізден бір нота"
+msgstr "сегіздік нота таңбасы"
 
 #. ♫ (U+0266B), see http://wiki.documentfoundation.org/Emoji
 #. Zkjwm
@@ -2722,7 +2722,7 @@ msgctxt ""
 "BEAMED_EIGHTH_NOTES\n"
 "LngText.text"
 msgid "notes"
-msgstr "төрттен бір ноталар"
+msgstr "қос сегіздік нота"
 
 #. ♬ (U+0266C), see http://wiki.documentfoundation.org/Emoji
 #. MHiAq
@@ -2732,7 +2732,7 @@ msgctxt ""
 "BEAMED_SIXTEENTH_NOTES\n"
 "LngText.text"
 msgid "notes2"
-msgstr "сегізден бір ноталар"
+msgstr "қос он алтылық нота"
 
 #. ♭ (U+0266D), see http://wiki.documentfoundation.org/Emoji
 #. hDksD
@@ -2772,7 +2772,7 @@ msgctxt ""
 "UNIVERSAL_RECYCLING_SYMBOL\n"
 "LngText.text"
 msgid "recycling"
-msgstr "қайталама шикізат"
+msgstr "қайта өңдеу"
 
 #. ♻ (U+0267B), see http://wiki.documentfoundation.org/Emoji
 #. SWE9X
@@ -2782,7 +2782,7 @@ msgctxt ""
 "BLACK_UNIVERSAL_RECYCLING_SYMBOL\n"
 "LngText.text"
 msgid "recycling2"
-msgstr "қайталама шикізат 2"
+msgstr "қайта өңдеу 2"
 
 #. ♼ (U+0267C), see http://wiki.documentfoundation.org/Emoji
 #. 9FCXo
@@ -2792,7 +2792,7 @@ msgctxt ""
 "RECYCLED_PAPER\n"
 "LngText.text"
 msgid "recycled paper"
-msgstr "қайталама шикізаттан қағаз"
+msgstr "қайта өңделген қағаз"
 
 #. ♾ (U+0267E), see http://wiki.documentfoundation.org/Emoji
 #. eH5KB
@@ -2812,7 +2812,7 @@ msgctxt ""
 "WHEELCHAIR_SYMBOL\n"
 "LngText.text"
 msgid "wheelchair"
-msgstr "мүгедектер арбашасы"
+msgstr "мүгедектер арбасы"
 
 #. ⚀ (U+02680), see http://wiki.documentfoundation.org/Emoji
 #. BcbKe
@@ -2902,7 +2902,7 @@ msgctxt ""
 "HAMMER_AND_PICK\n"
 "LngText.text"
 msgid "hammer and pick"
-msgstr "балға және мұз шапқыш"
+msgstr "балға мен қайла"
 
 #. ⚓ (U+02693), see http://wiki.documentfoundation.org/Emoji
 #. GMsHG
@@ -3022,7 +3022,7 @@ msgctxt ""
 "HIGH_VOLTAGE_SIGN\n"
 "LngText.text"
 msgid "zap"
-msgstr "ирек"
+msgstr "жоғары кернеу"
 
 #. ⚪ (U+026AA), see http://wiki.documentfoundation.org/Emoji
 #. 9FWWA
@@ -3152,7 +3152,7 @@ msgctxt ""
 "OPHIUCHUS\n"
 "LngText.text"
 msgid "ophiuchus"
-msgstr "жылан ұстар"
+msgstr "жылан ұстаушы"
 
 #. ⛏ (U+026CF), see http://wiki.documentfoundation.org/Emoji
 #. ESYDq
@@ -3162,7 +3162,7 @@ msgctxt ""
 "PICK\n"
 "LngText.text"
 msgid "pick"
-msgstr "мұз шапқыш"
+msgstr "қайла"
 
 #. ⛐ (U+026D0), see http://wiki.documentfoundation.org/Emoji
 #. e5D4p
@@ -3172,7 +3172,7 @@ msgctxt ""
 "CAR_SLIDING\n"
 "LngText.text"
 msgid "sliding car"
-msgstr "тайғанақтайтын автомобиль"
+msgstr "тайғанап бара жатқан көлік"
 
 #. ⛑ (U+026D1), see http://wiki.documentfoundation.org/Emoji
 #. BoTPo
@@ -3202,7 +3202,7 @@ msgctxt ""
 "NO_ENTRY\n"
 "LngText.text"
 msgid "no entry"
-msgstr "кіріс жоқ"
+msgstr "кіруге тыйым салынған"
 
 #. ⛟ (U+026DF), see http://wiki.documentfoundation.org/Emoji
 #. NBJ9F
@@ -3212,7 +3212,7 @@ msgctxt ""
 "BLACK_TRUCK\n"
 "LngText.text"
 msgid "truck"
-msgstr "жүк автомобилі"
+msgstr "жүк көлігі"
 
 #. ⛤ (U+026E4), see http://wiki.documentfoundation.org/Emoji
 #. ScAbG
@@ -3342,7 +3342,7 @@ msgctxt ""
 "PERSON_WITH_BALL\n"
 "LngText.text"
 msgid "ball"
-msgstr "доп"
+msgstr "доп ойнаған адам"
 
 #. ⛽ (U+026FD), see http://wiki.documentfoundation.org/Emoji
 #. aJYuZ
@@ -3352,7 +3352,7 @@ msgctxt ""
 "FUEL_PUMP\n"
 "LngText.text"
 msgid "fuelpump"
-msgstr "бензин колонкасы"
+msgstr "жанармай құю бағаны"
 
 #. ✁ (U+02701), see http://wiki.documentfoundation.org/Emoji
 #. cfZQA
@@ -3402,7 +3402,7 @@ msgctxt ""
 "WHITE_HEAVY_CHECK_MARK\n"
 "LngText.text"
 msgid "check mark3"
-msgstr "белгі 3"
+msgstr "құсбелгі таңбасы 3"
 
 #. ✆ (U+02706), see http://wiki.documentfoundation.org/Emoji
 #. E8J8A
@@ -3412,7 +3412,7 @@ msgctxt ""
 "TELEPHONE_LOCATION\n"
 "LngText.text"
 msgid "telephone"
-msgstr "телефон"
+msgstr "телефон таңбасы"
 
 #. ✈ (U+02708), see http://wiki.documentfoundation.org/Emoji
 #. FEQAH
@@ -3462,7 +3462,7 @@ msgctxt ""
 "VICTORY_HAND\n"
 "LngText.text"
 msgid "victory"
-msgstr "виктория"
+msgstr "жеңіс белгісі"
 
 #. ✍ (U+0270D), see http://wiki.documentfoundation.org/Emoji
 #. peWuK
@@ -3512,7 +3512,7 @@ msgctxt ""
 "WHITE_NIB\n"
 "LngText.text"
 msgid "nib"
-msgstr "қауырсын"
+msgstr "қаламұш"
 
 #. ✒ (U+02712), see http://wiki.documentfoundation.org/Emoji
 #. vbpZB
@@ -3522,7 +3522,7 @@ msgctxt ""
 "BLACK_NIB\n"
 "LngText.text"
 msgid "nib2"
-msgstr "қауырсын 2"
+msgstr "қаламұш 2"
 
 #. ✓ (U+02713), see http://wiki.documentfoundation.org/Emoji
 #. CjjoU
@@ -3532,7 +3532,7 @@ msgctxt ""
 "CHECK_MARK\n"
 "LngText.text"
 msgid "check mark"
-msgstr "белгі"
+msgstr "құсбелгі таңбасы"
 
 #. ✔ (U+02714), see http://wiki.documentfoundation.org/Emoji
 #. ECpTG
@@ -3542,7 +3542,7 @@ msgctxt ""
 "HEAVY_CHECK_MARK\n"
 "LngText.text"
 msgid "check mark2"
-msgstr "белгі 2"
+msgstr "құсбелгі таңбасы 2"
 
 #. ✖ (U+02716), see http://wiki.documentfoundation.org/Emoji
 #. krEhs
@@ -3552,7 +3552,7 @@ msgctxt ""
 "HEAVY_MULTIPLICATION_X\n"
 "LngText.text"
 msgid "times2"
-msgstr "уақыт 2"
+msgstr "көбейту айқышы"
 
 #. ✙ (U+02719), see http://wiki.documentfoundation.org/Emoji
 #. 8dNKN
@@ -3592,7 +3592,7 @@ msgctxt ""
 "MALTESE_CROSS\n"
 "LngText.text"
 msgid "Maltese cross"
-msgstr "Мальталық кресті"
+msgstr "Мальта кресті"
 
 #. ✡ (U+02721), see http://wiki.documentfoundation.org/Emoji
 #. HqQC5
@@ -3712,7 +3712,7 @@ msgctxt ""
 "CURLY_LOOP\n"
 "LngText.text"
 msgid "loop"
-msgstr "тұйық"
+msgstr "ілмек"
 
 #. ➿ (U+027BF), see http://wiki.documentfoundation.org/Emoji
 #. DSXDM
@@ -3722,7 +3722,7 @@ msgctxt ""
 "DOUBLE_CURLY_LOOP\n"
 "LngText.text"
 msgid "loop2"
-msgstr "тұйық 2"
+msgstr "қос ілмек"
 
 #. ⬛ (U+02B1B), see http://wiki.documentfoundation.org/Emoji
 #. WwYcT
@@ -3792,7 +3792,7 @@ msgctxt ""
 "BLACK_LARGE_CIRCLE\n"
 "LngText.text"
 msgid "large circle2"
-msgstr "үлкен шеңбер 3"
+msgstr "үлкен шеңбер 2"
 
 #. ⬭ (U+02B2D), see http://wiki.documentfoundation.org/Emoji
 #. gVrZC
@@ -4042,7 +4042,7 @@ msgctxt ""
 "PLAYING_CARD_JACK_OF_SPADES\n"
 "LngText.text"
 msgid "jack"
-msgstr "балта"
+msgstr "валет"
 
 #. 🂭 (U+1F0AD), see http://wiki.documentfoundation.org/Emoji
 #. 5xGEk
@@ -4052,7 +4052,7 @@ msgctxt ""
 "PLAYING_CARD_QUEEN_OF_SPADES\n"
 "LngText.text"
 msgid "queen"
-msgstr "қыз"
+msgstr "дама"
 
 #. 🂮 (U+1F0AE), see http://wiki.documentfoundation.org/Emoji
 #. CdrE2
@@ -4132,7 +4132,7 @@ msgctxt ""
 "SUNRISE\n"
 "LngText.text"
 msgid "sunrise"
-msgstr "күн шығуы"
+msgstr "күннің шығуы"
 
 #. 🌆 (U+1F306), see http://wiki.documentfoundation.org/Emoji
 #. EjsTC
@@ -4142,7 +4142,7 @@ msgctxt ""
 "CITYSCAPE_AT_DUSK\n"
 "LngText.text"
 msgid "sunset"
-msgstr "күн батуы"
+msgstr "күннің батуы"
 
 #. 🌇 (U+1F307), see http://wiki.documentfoundation.org/Emoji
 #. 8BthL
@@ -4152,7 +4152,7 @@ msgctxt ""
 "SUNSET_OVER_BUILDINGS\n"
 "LngText.text"
 msgid "sunrise3"
-msgstr "күн шығуы 3"
+msgstr "қаладағы күн батуы"
 
 #. 🌈 (U+1F308), see http://wiki.documentfoundation.org/Emoji
 #. ygxkm
@@ -4202,7 +4202,7 @@ msgctxt ""
 "MILKY_WAY\n"
 "LngText.text"
 msgid "milky way"
-msgstr "құс жолы"
+msgstr "Құс жолы"
 
 #. 🌍 (U+1F30D), see http://wiki.documentfoundation.org/Emoji
 #. f53Lu
@@ -4262,7 +4262,7 @@ msgctxt ""
 "WAXING_CRESCENT_MOON_SYMBOL\n"
 "LngText.text"
 msgid "waxing crescent moon"
-msgstr "өсетін жарты ай"
+msgstr "өсіп келе жатқан ай орағы"
 
 #. 🌓 (U+1F313), see http://wiki.documentfoundation.org/Emoji
 #. pTNhc
@@ -4282,7 +4282,7 @@ msgctxt ""
 "WAXING_GIBBOUS_MOON_SYMBOL\n"
 "LngText.text"
 msgid "waxing gibbous moon"
-msgstr "өсетін ай"
+msgstr "толып келе жатқан ай"
 
 #. 🌕 (U+1F315), see http://wiki.documentfoundation.org/Emoji
 #. MLLvK
@@ -4302,7 +4302,7 @@ msgctxt ""
 "WANING_GIBBOUS_MOON_SYMBOL\n"
 "LngText.text"
 msgid "waning gibbous moon"
-msgstr "азаймалы ай"
+msgstr "кеміп келе жатқан ай"
 
 #. 🌗 (U+1F317), see http://wiki.documentfoundation.org/Emoji
 #. hfGRx
@@ -4322,7 +4322,7 @@ msgctxt ""
 "WANING_CRESCENT_MOON_SYMBOL\n"
 "LngText.text"
 msgid "waning crescent moon"
-msgstr "азаймалы жарты ай"
+msgstr "кеміп келе жатқан ай орағы"
 
 #. 🌙 (U+1F319), see http://wiki.documentfoundation.org/Emoji
 #. tsvS2
@@ -4332,7 +4332,7 @@ msgctxt ""
 "CRESCENT_MOON\n"
 "LngText.text"
 msgid "crescent moon"
-msgstr "жарты ай"
+msgstr "ай орағы"
 
 #. 🌚 (U+1F31A), see http://wiki.documentfoundation.org/Emoji
 #. qCTQy
@@ -4352,7 +4352,7 @@ msgctxt ""
 "FIRST_QUARTER_MOON_WITH_FACE\n"
 "LngText.text"
 msgid "moon"
-msgstr "ай"
+msgstr "беті бар ай"
 
 #. 🌜 (U+1F31C), see http://wiki.documentfoundation.org/Emoji
 #. FhGWY
@@ -4362,7 +4362,7 @@ msgctxt ""
 "LAST_QUARTER_MOON_WITH_FACE\n"
 "LngText.text"
 msgid "moon2"
-msgstr "ай 2"
+msgstr "беті бар ай 2"
 
 #. 🌝 (U+1F31D), see http://wiki.documentfoundation.org/Emoji
 #. 2W3Lv
@@ -4472,7 +4472,7 @@ msgctxt ""
 "TULIP\n"
 "LngText.text"
 msgid "tulip"
-msgstr "тюльпан"
+msgstr "қызғалдақ"
 
 #. 🌸 (U+1F338), see http://wiki.documentfoundation.org/Emoji
 #. eFy7r
@@ -4482,7 +4482,7 @@ msgctxt ""
 "CHERRY_BLOSSOM\n"
 "LngText.text"
 msgid "blossom2"
-msgstr "гүлдену 2"
+msgstr "гүл 2"
 
 #. 🌹 (U+1F339), see http://wiki.documentfoundation.org/Emoji
 #. JCYis
@@ -4522,7 +4522,7 @@ msgctxt ""
 "BLOSSOM\n"
 "LngText.text"
 msgid "blossom"
-msgstr "гүлдену"
+msgstr "ашылған гүл"
 
 #. 🌽 (U+1F33D), see http://wiki.documentfoundation.org/Emoji
 #. wCgXh
@@ -4542,7 +4542,7 @@ msgctxt ""
 "EAR_OF_RICE\n"
 "LngText.text"
 msgid "grass"
-msgstr "шөп"
+msgstr "күріш масағы"
 
 #. 🌿 (U+1F33F), see http://wiki.documentfoundation.org/Emoji
 #. RBhpE
@@ -4562,7 +4562,7 @@ msgctxt ""
 "FOUR_LEAF_CLOVER\n"
 "LngText.text"
 msgid "clover"
-msgstr "жоңышқа"
+msgstr "төрт жапырақты беде"
 
 #. 🍁 (U+1F341), see http://wiki.documentfoundation.org/Emoji
 #. ZtqRt
@@ -4792,7 +4792,7 @@ msgctxt ""
 "POULTRY_LEG\n"
 "LngText.text"
 msgid "poultry leg"
-msgstr "құс аяғы"
+msgstr "піскен құс сирағы"
 
 #. 🍘 (U+1F358), see http://wiki.documentfoundation.org/Emoji
 #. fzFgY
@@ -4842,7 +4842,7 @@ msgctxt ""
 "STEAMING_BOWL\n"
 "LngText.text"
 msgid "ramen"
-msgstr "табақ"
+msgstr "рамен"
 
 #. 🍝 (U+1F35D), see http://wiki.documentfoundation.org/Emoji
 #. dKTwC
@@ -4872,7 +4872,7 @@ msgctxt ""
 "FRENCH_FRIES\n"
 "LngText.text"
 msgid "fries"
-msgstr "фри қартобы"
+msgstr "фри картобы"
 
 #. 🍠 (U+1F360), see http://wiki.documentfoundation.org/Emoji
 #. AZXBc
@@ -4922,7 +4922,7 @@ msgctxt ""
 "FRIED_SHRIMP\n"
 "LngText.text"
 msgid "fried shrimp"
-msgstr "қуырылған асшаяндар"
+msgstr "қуырылған асшаян"
 
 #. 🍥 (U+1F365), see http://wiki.documentfoundation.org/Emoji
 #. GucZQ
@@ -4952,7 +4952,7 @@ msgctxt ""
 "SHAVED_ICE\n"
 "LngText.text"
 msgid "shaved ice"
-msgstr "кернейдегі балмұздақ"
+msgstr "үгітілген мұз"
 
 #. 🍨 (U+1F368), see http://wiki.documentfoundation.org/Emoji
 #. EqFKK
@@ -5012,7 +5012,7 @@ msgctxt ""
 "LOLLIPOP\n"
 "LngText.text"
 msgid "lollipop"
-msgstr "мұз кәмпит"
+msgstr "таяқшадағы кәмпит"
 
 #. 🍮 (U+1F36E), see http://wiki.documentfoundation.org/Emoji
 #. KGCkZ
@@ -5062,7 +5062,7 @@ msgctxt ""
 "POT_OF_FOOD\n"
 "LngText.text"
 msgid "stew"
-msgstr "тамақ"
+msgstr "бұқтырма"
 
 #. 🍳 (U+1F373), see http://wiki.documentfoundation.org/Emoji
 #. YDqMD
@@ -5112,7 +5112,7 @@ msgctxt ""
 "WINE_GLASS\n"
 "LngText.text"
 msgid "glass"
-msgstr "шыны"
+msgstr "шарап бокалы"
 
 #. 🍸 (U+1F378), see http://wiki.documentfoundation.org/Emoji
 #. Ngp7g
@@ -5162,7 +5162,7 @@ msgctxt ""
 "BABY_BOTTLE\n"
 "LngText.text"
 msgid "baby bottle"
-msgstr "құты"
+msgstr "емізікті бөтелке"
 
 #. 🎀 (U+1F380), see http://wiki.documentfoundation.org/Emoji
 #. RhPDQ
@@ -5232,7 +5232,7 @@ msgctxt ""
 "FIREWORKS\n"
 "LngText.text"
 msgid "fireworks"
-msgstr "фейерверктер"
+msgstr "отшашу"
 
 #. 🎇 (U+1F387), see http://wiki.documentfoundation.org/Emoji
 #. ikoAR
@@ -5242,7 +5242,7 @@ msgctxt ""
 "FIREWORK_SPARKLER\n"
 "LngText.text"
 msgid "sparkler"
-msgstr "бенгалдық от"
+msgstr "бенгал оты"
 
 #. 🎈 (U+1F388), see http://wiki.documentfoundation.org/Emoji
 #. xmwGc
@@ -5252,7 +5252,7 @@ msgctxt ""
 "BALLOON\n"
 "LngText.text"
 msgid "balloon"
-msgstr "әуе шары"
+msgstr "үрлемелі шар"
 
 #. 🎉 (U+1F389), see http://wiki.documentfoundation.org/Emoji
 #. 6j7qo
@@ -5332,7 +5332,7 @@ msgctxt ""
 "WIND_CHIME\n"
 "LngText.text"
 msgid "wind chime"
-msgstr "жел дыбысы"
+msgstr "жел қоңырауы"
 
 #. 🎑 (U+1F391), see http://wiki.documentfoundation.org/Emoji
 #. zfHjE
@@ -5372,7 +5372,7 @@ msgctxt ""
 "CAROUSEL_HORSE\n"
 "LngText.text"
 msgid "fair2"
-msgstr "жәрменке2"
+msgstr "әткеншек"
 
 #. 🎡 (U+1F3A1), see http://wiki.documentfoundation.org/Emoji
 #. 3x8hW
@@ -5382,7 +5382,7 @@ msgctxt ""
 "FERRIS_WHEEL\n"
 "LngText.text"
 msgid "fair"
-msgstr "жәрмеңке"
+msgstr "шолу дөңгелегі"
 
 #. 🎢 (U+1F3A2), see http://wiki.documentfoundation.org/Emoji
 #. PD7Cb
@@ -5422,7 +5422,7 @@ msgctxt ""
 "MOVIE_CAMERA\n"
 "LngText.text"
 msgid "movie camera"
-msgstr "видеокамера"
+msgstr "кинокамера"
 
 #. 🎦 (U+1F3A6), see http://wiki.documentfoundation.org/Emoji
 #. 8MDEz
@@ -5492,7 +5492,7 @@ msgctxt ""
 "CLAPPER_BOARD\n"
 "LngText.text"
 msgid "clapper"
-msgstr "шартылдақ-нөмірлеуіш"
+msgstr "кино шапалақшасы"
 
 #. 🎭 (U+1F3AD), see http://wiki.documentfoundation.org/Emoji
 #. BwNeG
@@ -5512,7 +5512,7 @@ msgctxt ""
 "VIDEO_GAME\n"
 "LngText.text"
 msgid "video game"
-msgstr "видео ойын"
+msgstr "видеоойын"
 
 #. 🎯 (U+1F3AF), see http://wiki.documentfoundation.org/Emoji
 #. 8GZTZ
@@ -5582,7 +5582,7 @@ msgctxt ""
 "MUSICAL_NOTE\n"
 "LngText.text"
 msgid "music2"
-msgstr "ноталар 2"
+msgstr "нота"
 
 #. 🎶 (U+1F3B6), see http://wiki.documentfoundation.org/Emoji
 #. PsVfD
@@ -5622,7 +5622,7 @@ msgctxt ""
 "MUSICAL_KEYBOARD\n"
 "LngText.text"
 msgid "piano"
-msgstr "пернелер"
+msgstr "пианино"
 
 #. 🎺 (U+1F3BA), see http://wiki.documentfoundation.org/Emoji
 #. tWZBJ
@@ -5632,7 +5632,7 @@ msgctxt ""
 "TRUMPET\n"
 "LngText.text"
 msgid "trumpet"
-msgstr "труба"
+msgstr "труба аспабы"
 
 #. 🎻 (U+1F3BB), see http://wiki.documentfoundation.org/Emoji
 #. ae8uM
@@ -5652,7 +5652,7 @@ msgctxt ""
 "MUSICAL_SCORE\n"
 "LngText.text"
 msgid "score"
-msgstr "ноталық құжат"
+msgstr "партитура"
 
 #. 🎽 (U+1F3BD), see http://wiki.documentfoundation.org/Emoji
 #. 8zBQp
@@ -5762,7 +5762,7 @@ msgctxt ""
 "AMERICAN_FOOTBALL\n"
 "LngText.text"
 msgid "football"
-msgstr "футбол 2"
+msgstr "америкалық футбол"
 
 #. 🏉 (U+1F3C9), see http://wiki.documentfoundation.org/Emoji
 #. eLmcj
@@ -5872,7 +5872,7 @@ msgctxt ""
 "HOTEL\n"
 "LngText.text"
 msgid "hotel"
-msgstr "мейманхана"
+msgstr "қонақүй"
 
 #. 🏩 (U+1F3E9), see http://wiki.documentfoundation.org/Emoji
 #. BoiNG
@@ -5882,7 +5882,7 @@ msgctxt ""
 "LOVE_HOTEL\n"
 "LngText.text"
 msgid "hotel2"
-msgstr "мейманхана 2"
+msgstr "қонақүй 2"
 
 #. 🏪 (U+1F3EA), see http://wiki.documentfoundation.org/Emoji
 #. AcmZT
@@ -5932,7 +5932,7 @@ msgctxt ""
 "IZAKAYA_LANTERN\n"
 "LngText.text"
 msgid "lantern"
-msgstr "үлкен шам"
+msgstr "қағаз шам"
 
 #. 🏯 (U+1F3EF), see http://wiki.documentfoundation.org/Emoji
 #. ZwF6E
@@ -5942,7 +5942,7 @@ msgctxt ""
 "JAPANESE_CASTLE\n"
 "LngText.text"
 msgid "castle2"
-msgstr "қорған 2"
+msgstr "қамал 2"
 
 #. 🏰 (U+1F3F0), see http://wiki.documentfoundation.org/Emoji
 #. AVnym
@@ -5952,7 +5952,7 @@ msgctxt ""
 "EUROPEAN_CASTLE\n"
 "LngText.text"
 msgid "castle"
-msgstr "қорған"
+msgstr "қамал"
 
 #. 🐀 (U+1F400), see http://wiki.documentfoundation.org/Emoji
 #. iQjEZ
@@ -6032,7 +6032,7 @@ msgctxt ""
 "RABBIT\n"
 "LngText.text"
 msgid "rabbit"
-msgstr "ор қоян"
+msgstr "қоян"
 
 #. 🐈 (U+1F408), see http://wiki.documentfoundation.org/Emoji
 #. 9YBim
@@ -6222,7 +6222,7 @@ msgctxt ""
 "SPIRAL_SHELL\n"
 "LngText.text"
 msgid "shell"
-msgstr "қабыршақ"
+msgstr "бақалшақ"
 
 #. 🐛 (U+1F41B), see http://wiki.documentfoundation.org/Emoji
 #. JVh4w
@@ -6232,7 +6232,7 @@ msgctxt ""
 "BUG\n"
 "LngText.text"
 msgid "bug"
-msgstr "құрт"
+msgstr "жұлдызқұрт"
 
 #. 🐜 (U+1F41C), see http://wiki.documentfoundation.org/Emoji
 #. me5X6
@@ -6442,7 +6442,7 @@ msgctxt ""
 "RABBIT_FACE\n"
 "LngText.text"
 msgid "rabbit2"
-msgstr "ор қояны 2"
+msgstr "қоян 2"
 
 #. 🐱 (U+1F431), see http://wiki.documentfoundation.org/Emoji
 #. umi97
@@ -6582,7 +6582,7 @@ msgctxt ""
 "PAW_PRINTS\n"
 "LngText.text"
 msgid "feet"
-msgstr "табандар"
+msgstr "табан іздері"
 
 #. 👀 (U+1F440), see http://wiki.documentfoundation.org/Emoji
 #. FbAhk
@@ -6622,7 +6622,7 @@ msgctxt ""
 "MOUTH\n"
 "LngText.text"
 msgid "mouth"
-msgstr "еріндер"
+msgstr "ауыз"
 
 #. 👅 (U+1F445), see http://wiki.documentfoundation.org/Emoji
 #. xiZeo
@@ -6692,7 +6692,7 @@ msgctxt ""
 "WAVING_HAND_SIGN\n"
 "LngText.text"
 msgid "wave"
-msgstr "бұлғаңдату"
+msgstr "қол бұлғау"
 
 #. 👌 (U+1F44C), see http://wiki.documentfoundation.org/Emoji
 #. AHXXZ
@@ -6732,7 +6732,7 @@ msgctxt ""
 "CLAPPING_HANDS_SIGN\n"
 "LngText.text"
 msgid "clap"
-msgstr "ду қол шапалақ"
+msgstr "қол шапалақтау"
 
 #. 👐 (U+1F450), see http://wiki.documentfoundation.org/Emoji
 #. xJ53h
@@ -6892,7 +6892,7 @@ msgctxt ""
 "ATHLETIC_SHOE\n"
 "LngText.text"
 msgid "shoe2"
-msgstr "сникер"
+msgstr "спорттық аяқкиім"
 
 #. 👠 (U+1F460), see http://wiki.documentfoundation.org/Emoji
 #. wzPLw
@@ -6942,7 +6942,7 @@ msgctxt ""
 "BUST_IN_SILHOUETTE\n"
 "LngText.text"
 msgid "bust"
-msgstr "мүсін"
+msgstr "адамның сұлбасы"
 
 #. 👥 (U+1F465), see http://wiki.documentfoundation.org/Emoji
 #. UETgU
@@ -6952,7 +6952,7 @@ msgctxt ""
 "BUSTS_IN_SILHOUETTE\n"
 "LngText.text"
 msgid "busts"
-msgstr "мүсіндер"
+msgstr "адамдардың сұлбасы"
 
 #. 👦 (U+1F466), see http://wiki.documentfoundation.org/Emoji
 #. inPSE
@@ -7052,7 +7052,7 @@ msgctxt ""
 "WOMAN_WITH_BUNNY_EARS\n"
 "LngText.text"
 msgid "bunny ears"
-msgstr "ор қоян құлағы"
+msgstr "қоян құлақтары"
 
 #. 👰 (U+1F470), see http://wiki.documentfoundation.org/Emoji
 #. jCsRv
@@ -7102,7 +7102,7 @@ msgctxt ""
 "OLDER_MAN\n"
 "LngText.text"
 msgid "older man"
-msgstr "шал"
+msgstr "егде ер адам"
 
 #. 👵 (U+1F475), see http://wiki.documentfoundation.org/Emoji
 #. cFK28
@@ -7112,7 +7112,7 @@ msgctxt ""
 "OLDER_WOMAN\n"
 "LngText.text"
 msgid "older woman"
-msgstr "кемпір"
+msgstr "егде әйел"
 
 #. 👶 (U+1F476), see http://wiki.documentfoundation.org/Emoji
 #. yCHsd
@@ -7192,7 +7192,7 @@ msgctxt ""
 "EXTRATERRESTRIAL_ALIEN\n"
 "LngText.text"
 msgid "alien"
-msgstr "өзге әлемнен келген"
+msgstr "өзге ғаламшарлық"
 
 #. 👾 (U+1F47E), see http://wiki.documentfoundation.org/Emoji
 #. hTENb
@@ -7202,7 +7202,7 @@ msgctxt ""
 "ALIEN_MONSTER\n"
 "LngText.text"
 msgid "alien2"
-msgstr "өзге әлемнен келген 2"
+msgstr "өзге ғаламшарлық 2"
 
 #. 👿 (U+1F47F), see http://wiki.documentfoundation.org/Emoji
 #. gPRSL
@@ -7322,7 +7322,7 @@ msgctxt ""
 "PILL\n"
 "LngText.text"
 msgid "pill"
-msgstr "домалақ дәрі"
+msgstr "капсула"
 
 #. 💋 (U+1F48B), see http://wiki.documentfoundation.org/Emoji
 #. mEEda
@@ -7382,7 +7382,7 @@ msgctxt ""
 "BOUQUET\n"
 "LngText.text"
 msgid "bouquet"
-msgstr "букет"
+msgstr "гүл шоғы"
 
 #. 💑 (U+1F491), see http://wiki.documentfoundation.org/Emoji
 #. PdyCD
@@ -7472,7 +7472,7 @@ msgctxt ""
 "HEART_WITH_RIBBON\n"
 "LngText.text"
 msgid "gift heart"
-msgstr "сыйлық жүрегі"
+msgstr "таспалы жүрек"
 
 #. 💞 (U+1F49E), see http://wiki.documentfoundation.org/Emoji
 #. mNAJQ
@@ -7542,7 +7542,7 @@ msgctxt ""
 "SLEEPING_SYMBOL\n"
 "LngText.text"
 msgid "zzz"
-msgstr "ұйқы"
+msgstr "ұйқы белгісі"
 
 #. 💥 (U+1F4A5), see http://wiki.documentfoundation.org/Emoji
 #. DSa3b
@@ -7602,7 +7602,7 @@ msgctxt ""
 "FLEXED_BICEPS\n"
 "LngText.text"
 msgid "muscle"
-msgstr "бұлшық"
+msgstr "бұлшықет"
 
 #. 💫 (U+1F4AB), see http://wiki.documentfoundation.org/Emoji
 #. oV6Re
@@ -7612,7 +7612,7 @@ msgctxt ""
 "DIZZY_SYMBOL\n"
 "LngText.text"
 msgid "dizzy"
-msgstr "басты айналдыратын"
+msgstr "бас айналу"
 
 #. 💬 (U+1F4AC), see http://wiki.documentfoundation.org/Emoji
 #. Ja8Zt
@@ -7622,7 +7622,7 @@ msgctxt ""
 "SPEECH_BALLOON\n"
 "LngText.text"
 msgid "speech balloon"
-msgstr "жолма-жол ескерту"
+msgstr "сөйлеу бұлты"
 
 #. 💭 (U+1F4AD), see http://wiki.documentfoundation.org/Emoji
 #. Hqstd
@@ -7632,7 +7632,7 @@ msgctxt ""
 "THOUGHT_BALLOON\n"
 "LngText.text"
 msgid "thought balloon"
-msgstr "ойдың жолма-жол ескертуі"
+msgstr "ой бұлты"
 
 #. 💮 (U+1F4AE), see http://wiki.documentfoundation.org/Emoji
 #. TFLQ3
@@ -7692,7 +7692,7 @@ msgctxt ""
 "CREDIT_CARD\n"
 "LngText.text"
 msgid "credit card"
-msgstr "банк картасы"
+msgstr "кредиттік карта"
 
 #. 💴 (U+1F4B4), see http://wiki.documentfoundation.org/Emoji
 #. XPTnu
@@ -7752,7 +7752,7 @@ msgctxt ""
 "CHART_WITH_UPWARDS_TREND_AND_YEN_SIGN\n"
 "LngText.text"
 msgid "chart4"
-msgstr "график 4"
+msgstr "иена бағамының диаграммасы"
 
 #. 💺 (U+1F4BA), see http://wiki.documentfoundation.org/Emoji
 #. uFG2p
@@ -7852,7 +7852,7 @@ msgctxt ""
 "PAGE_WITH_CURL\n"
 "LngText.text"
 msgid "page3"
-msgstr "парақ 3"
+msgstr "иілген бет"
 
 #. 📄 (U+1F4C4), see http://wiki.documentfoundation.org/Emoji
 #. nHJbH
@@ -7862,7 +7862,7 @@ msgctxt ""
 "PAGE_FACING_UP\n"
 "LngText.text"
 msgid "page"
-msgstr "парақ"
+msgstr "бет"
 
 #. 📅 (U+1F4C5), see http://wiki.documentfoundation.org/Emoji
 #. 3357F
@@ -7902,7 +7902,7 @@ msgctxt ""
 "CHART_WITH_UPWARDS_TREND\n"
 "LngText.text"
 msgid "chart"
-msgstr "график"
+msgstr "өсу диаграммасы"
 
 #. 📉 (U+1F4C9), see http://wiki.documentfoundation.org/Emoji
 #. n2X5h
@@ -7912,7 +7912,7 @@ msgctxt ""
 "CHART_WITH_DOWNWARDS_TREND\n"
 "LngText.text"
 msgid "chart2"
-msgstr "график 2"
+msgstr "кему диаграммасы"
 
 #. 📊 (U+1F4CA), see http://wiki.documentfoundation.org/Emoji
 #. A2YxF
@@ -7922,7 +7922,7 @@ msgctxt ""
 "BAR_CHART\n"
 "LngText.text"
 msgid "chart3"
-msgstr "график 3"
+msgstr "бағандық диаграмма"
 
 #. 📋 (U+1F4CB), see http://wiki.documentfoundation.org/Emoji
 #. rd9qJ
@@ -7932,7 +7932,7 @@ msgctxt ""
 "CLIPBOARD\n"
 "LngText.text"
 msgid "clipboard"
-msgstr "алмасу буфері"
+msgstr "қысқышты тақта"
 
 #. 📌 (U+1F4CC), see http://wiki.documentfoundation.org/Emoji
 #. rvk5G
@@ -7942,7 +7942,7 @@ msgctxt ""
 "PUSHPIN\n"
 "LngText.text"
 msgid "pushpin"
-msgstr "жапсырма шегесі"
+msgstr "түйреуіш"
 
 #. 📍 (U+1F4CD), see http://wiki.documentfoundation.org/Emoji
 #. qvHXp
@@ -7952,7 +7952,7 @@ msgctxt ""
 "ROUND_PUSHPIN\n"
 "LngText.text"
 msgid "round pushpin"
-msgstr "дөңгелек жапсырма шегесі"
+msgstr "дөңгелек түйреуіш"
 
 #. 📎 (U+1F4CE), see http://wiki.documentfoundation.org/Emoji
 #. QnxVB
@@ -8082,7 +8082,7 @@ msgctxt ""
 "MEMO\n"
 "LngText.text"
 msgid "memo"
-msgstr "естелік"
+msgstr "қысқа жазба"
 
 #. 📞 (U+1F4DE), see http://wiki.documentfoundation.org/Emoji
 #. w7Sqx
@@ -8152,7 +8152,7 @@ msgctxt ""
 "OUTBOX_TRAY\n"
 "LngText.text"
 msgid "tray"
-msgstr "лоток"
+msgstr "шығыс науасы"
 
 #. 📥 (U+1F4E5), see http://wiki.documentfoundation.org/Emoji
 #. f8tnA
@@ -8162,7 +8162,7 @@ msgctxt ""
 "INBOX_TRAY\n"
 "LngText.text"
 msgid "tray2"
-msgstr "лоток 2"
+msgstr "кіріс науасы"
 
 #. 📦 (U+1F4E6), see http://wiki.documentfoundation.org/Emoji
 #. 8uDGB
@@ -8172,7 +8172,7 @@ msgctxt ""
 "PACKAGE\n"
 "LngText.text"
 msgid "package"
-msgstr "пакет"
+msgstr "десте"
 
 #. 📧 (U+1F4E7), see http://wiki.documentfoundation.org/Emoji
 #. tLYTu
@@ -8282,7 +8282,7 @@ msgctxt ""
 "MOBILE_PHONE\n"
 "LngText.text"
 msgid "mobile"
-msgstr "мобильді телефон"
+msgstr "ұялы телефон"
 
 #. 📲 (U+1F4F2), see http://wiki.documentfoundation.org/Emoji
 #. wLbiN
@@ -8312,7 +8312,7 @@ msgctxt ""
 "MOBILE_PHONE_OFF\n"
 "LngText.text"
 msgid "mobile phone off"
-msgstr "сөндірілген мобильді телефон"
+msgstr "сөндірілген ұялы телефон"
 
 #. 📵 (U+1F4F5), see http://wiki.documentfoundation.org/Emoji
 #. s4cxU
@@ -8322,7 +8322,7 @@ msgctxt ""
 "NO_MOBILE_PHONES\n"
 "LngText.text"
 msgid "no mobile"
-msgstr "мобильді телефонды қолдануға болмайды"
+msgstr "ұялы телефонға тыйым салынған"
 
 #. 📶 (U+1F4F6), see http://wiki.documentfoundation.org/Emoji
 #. CjdGu
@@ -8392,7 +8392,7 @@ msgctxt ""
 "LOW_BRIGHTNESS_SYMBOL\n"
 "LngText.text"
 msgid "brightness"
-msgstr "жарықтылық"
+msgstr "жарықтық"
 
 #. 🔆 (U+1F506), see http://wiki.documentfoundation.org/Emoji
 #. Kk8CH
@@ -8402,7 +8402,7 @@ msgctxt ""
 "HIGH_BRIGHTNESS_SYMBOL\n"
 "LngText.text"
 msgid "brightness2"
-msgstr "жарықтылық 2"
+msgstr "жарықтық 2"
 
 #. 🔇 (U+1F507), see http://wiki.documentfoundation.org/Emoji
 #. gCXWY
@@ -8412,7 +8412,7 @@ msgctxt ""
 "SPEAKER_WITH_CANCELLATION_STROKE\n"
 "LngText.text"
 msgid "mute"
-msgstr "сөнд"
+msgstr "дыбыс сөндірілген"
 
 #. 🔈 (U+1F508), see http://wiki.documentfoundation.org/Emoji
 #. zBDGG
@@ -8472,7 +8472,7 @@ msgctxt ""
 "LEFT-POINTING_MAGNIFYING_GLASS\n"
 "LngText.text"
 msgid "mag"
-msgstr "лупа"
+msgstr "үлкейткіш әйнек"
 
 #. 🔎 (U+1F50E), see http://wiki.documentfoundation.org/Emoji
 #. ruAUv
@@ -8482,7 +8482,7 @@ msgctxt ""
 "RIGHT-POINTING_MAGNIFYING_GLASS\n"
 "LngText.text"
 msgid "mag2"
-msgstr "лупа 2"
+msgstr "үлкейткіш әйнек 2"
 
 #. 🔏 (U+1F50F), see http://wiki.documentfoundation.org/Emoji
 #. 8ZUNE
@@ -8492,7 +8492,7 @@ msgctxt ""
 "LOCK_WITH_INK_PEN\n"
 "LngText.text"
 msgid "lock2"
-msgstr "блоктау 2"
+msgstr "қаламы бар құлып"
 
 #. 🔐 (U+1F510), see http://wiki.documentfoundation.org/Emoji
 #. 4g77k
@@ -8502,7 +8502,7 @@ msgctxt ""
 "CLOSED_LOCK_WITH_KEY\n"
 "LngText.text"
 msgid "lock3"
-msgstr "блоктау 3"
+msgstr "кілті бар құлып"
 
 #. 🔑 (U+1F511), see http://wiki.documentfoundation.org/Emoji
 #. vkQ8o
@@ -8522,7 +8522,7 @@ msgctxt ""
 "LOCK\n"
 "LngText.text"
 msgid "lock"
-msgstr "блоктау"
+msgstr "құлып"
 
 #. 🔓 (U+1F513), see http://wiki.documentfoundation.org/Emoji
 #. vRAcY
@@ -8532,7 +8532,7 @@ msgctxt ""
 "OPEN_LOCK\n"
 "LngText.text"
 msgid "unlock"
-msgstr "ашу"
+msgstr "ашық құлып"
 
 #. 🔔 (U+1F514), see http://wiki.documentfoundation.org/Emoji
 #. TjiAa
@@ -8552,7 +8552,7 @@ msgctxt ""
 "BELL_WITH_CANCELLATION_STROKE\n"
 "LngText.text"
 msgid "no bell"
-msgstr "қоңырау рұқсат етілмеген"
+msgstr "сөндірілген қоңырау"
 
 #. 🔖 (U+1F516), see http://wiki.documentfoundation.org/Emoji
 #. R7oDp
@@ -8582,7 +8582,7 @@ msgctxt ""
 "RADIO_BUTTON\n"
 "LngText.text"
 msgid "radio button"
-msgstr "қосқыш"
+msgstr "ауыстырғыш"
 
 #. 🔞 (U+1F51E), see http://wiki.documentfoundation.org/Emoji
 #. omtTU
@@ -8592,7 +8592,7 @@ msgctxt ""
 "NO_ONE_UNDER_EIGHTEEN_SYMBOL\n"
 "LngText.text"
 msgid "underage"
-msgstr "кәмелетке толмаған"
+msgstr "18 жасқа толмағандарға болмайды"
 
 #. 🔤 (U+1F524), see http://wiki.documentfoundation.org/Emoji
 #. 63uY8
@@ -8622,7 +8622,7 @@ msgctxt ""
 "ELECTRIC_TORCH\n"
 "LngText.text"
 msgid "flashlight"
-msgstr "қалта шам"
+msgstr "қалта шамы"
 
 #. 🔧 (U+1F527), see http://wiki.documentfoundation.org/Emoji
 #. yiTrG
@@ -8632,7 +8632,7 @@ msgctxt ""
 "WRENCH\n"
 "LngText.text"
 msgid "wrench"
-msgstr "сомынды бұрайтын кілт"
+msgstr "сомын кілті"
 
 #. 🔨 (U+1F528), see http://wiki.documentfoundation.org/Emoji
 #. xkGE3
@@ -8702,7 +8702,7 @@ msgctxt ""
 "CRYSTAL_BALL\n"
 "LngText.text"
 msgid "crystal ball"
-msgstr "хрустальді шар"
+msgstr "хрусталь шар"
 
 #. 🔰 (U+1F530), see http://wiki.documentfoundation.org/Emoji
 #. 6mztF
@@ -8712,7 +8712,7 @@ msgctxt ""
 "JAPANESE_SYMBOL_FOR_BEGINNER\n"
 "LngText.text"
 msgid "beginner"
-msgstr "бастауыш"
+msgstr "бастаушы"
 
 #. 🔱 (U+1F531), see http://wiki.documentfoundation.org/Emoji
 #. w7pSw
@@ -8972,7 +8972,7 @@ msgctxt ""
 "CLOCK_FACE_ELEVEN-THIRTY\n"
 "LngText.text"
 msgid "11.30"
-msgstr "11:30"
+msgstr "11-30"
 
 #. 🕧 (U+1F567), see http://wiki.documentfoundation.org/Emoji
 #. PGjbq
@@ -9012,7 +9012,7 @@ msgctxt ""
 "STATUE_OF_LIBERTY\n"
 "LngText.text"
 msgid "liberty"
-msgstr "еркіндік"
+msgstr "Бостандық мүсіні"
 
 #. 🗾 (U+1F5FE), see http://wiki.documentfoundation.org/Emoji
 #. vtyHr
@@ -9052,7 +9052,7 @@ msgctxt ""
 "GRINNING_FACE_WITH_SMILING_EYES\n"
 "LngText.text"
 msgid "grin"
-msgstr "жымию"
+msgstr "тісін көрсетіп күлу"
 
 #. 😂 (U+1F602), see http://wiki.documentfoundation.org/Emoji
 #. DRNjV
@@ -9092,7 +9092,7 @@ msgctxt ""
 "SMILING_FACE_WITH_OPEN_MOUTH_AND_COLD_SWEAT\n"
 "LngText.text"
 msgid "sweat smile"
-msgstr "жасты төгіп күлу"
+msgstr "терлеп күлу"
 
 #. 😆 (U+1F606), see http://wiki.documentfoundation.org/Emoji
 #. RLsCo
@@ -9132,7 +9132,7 @@ msgctxt ""
 "WINKING_FACE\n"
 "LngText.text"
 msgid "wink"
-msgstr "ымдау"
+msgstr "көз қысу"
 
 #. 😊 (U+1F60A), see http://wiki.documentfoundation.org/Emoji
 #. xPZW8
@@ -9172,7 +9172,7 @@ msgctxt ""
 "SMILING_FACE_WITH_HEART-SHAPED_EYES\n"
 "LngText.text"
 msgid "heart eyes"
-msgstr "махаббат көздері"
+msgstr "көздері жүрек пішінді"
 
 #. 😎 (U+1F60E), see http://wiki.documentfoundation.org/Emoji
 #. ybcju
@@ -9192,7 +9192,7 @@ msgctxt ""
 "SMIRKING_FACE\n"
 "LngText.text"
 msgid "smirk"
-msgstr "жымию"
+msgstr "мырс ету"
 
 #. 😐 (U+1F610), see http://wiki.documentfoundation.org/Emoji
 #. KsfGz
@@ -9232,7 +9232,7 @@ msgctxt ""
 "FACE_WITH_COLD_SWEAT\n"
 "LngText.text"
 msgid "sweat"
-msgstr "абыржыған"
+msgstr "терлеген бет"
 
 #. 😔 (U+1F614), see http://wiki.documentfoundation.org/Emoji
 #. AEuYX
@@ -9242,7 +9242,7 @@ msgctxt ""
 "PENSIVE_FACE\n"
 "LngText.text"
 msgid "pensive"
-msgstr "қайғылы"
+msgstr "ойлы"
 
 #. 😕 (U+1F615), see http://wiki.documentfoundation.org/Emoji
 #. ZB5DT
@@ -9252,7 +9252,7 @@ msgctxt ""
 "CONFUSED_FACE\n"
 "LngText.text"
 msgid "confused"
-msgstr "қымсынған"
+msgstr "аң-таң"
 
 #. 😖 (U+1F616), see http://wiki.documentfoundation.org/Emoji
 #. gFEjA
@@ -9262,7 +9262,7 @@ msgctxt ""
 "CONFOUNDED_FACE\n"
 "LngText.text"
 msgid "confounded"
-msgstr "қатты жабырқау"
+msgstr "абыржыған"
 
 #. 😗 (U+1F617), see http://wiki.documentfoundation.org/Emoji
 #. Wu9JJ
@@ -9352,7 +9352,7 @@ msgctxt ""
 "WORRIED_FACE\n"
 "LngText.text"
 msgid "worried"
-msgstr "абыржыған"
+msgstr "алаңдаған"
 
 #. 😠 (U+1F620), see http://wiki.documentfoundation.org/Emoji
 #. oCCny
@@ -9402,7 +9402,7 @@ msgctxt ""
 "FACE_WITH_LOOK_OF_TRIUMPH\n"
 "LngText.text"
 msgid "triumph"
-msgstr "триумф"
+msgstr "жеңіс"
 
 #. 😥 (U+1F625), see http://wiki.documentfoundation.org/Emoji
 #. 5hFMz
@@ -9412,7 +9412,7 @@ msgctxt ""
 "DISAPPOINTED_BUT_RELIEVED_FACE\n"
 "LngText.text"
 msgid "disappointed relieved"
-msgstr "жеңілдікпен көңілі қалған"
+msgstr "көңілі қалғанымен жеңілдеген"
 
 #. 😦 (U+1F626), see http://wiki.documentfoundation.org/Emoji
 #. Kerje
@@ -9432,7 +9432,7 @@ msgctxt ""
 "ANGUISHED_FACE\n"
 "LngText.text"
 msgid "anguished"
-msgstr "азап шегуші"
+msgstr "қиналған"
 
 #. 😨 (U+1F628), see http://wiki.documentfoundation.org/Emoji
 #. bu62A
@@ -9492,7 +9492,7 @@ msgctxt ""
 "LOUDLY_CRYING_FACE\n"
 "LngText.text"
 msgid "sob"
-msgstr "жылау"
+msgstr "өкіріп жылау"
 
 #. 😮 (U+1F62E), see http://wiki.documentfoundation.org/Emoji
 #. D6iTF
@@ -9502,7 +9502,7 @@ msgctxt ""
 "FACE_WITH_OPEN_MOUTH\n"
 "LngText.text"
 msgid "open mouth"
-msgstr "қатты таңғалған"
+msgstr "аузы ашылған"
 
 #. 😯 (U+1F62F), see http://wiki.documentfoundation.org/Emoji
 #. uMReg
@@ -9512,7 +9512,7 @@ msgctxt ""
 "HUSHED_FACE\n"
 "LngText.text"
 msgid "hushed"
-msgstr "таңғалу"
+msgstr "үнсіз қалған"
 
 #. 😰 (U+1F630), see http://wiki.documentfoundation.org/Emoji
 #. tavtt
@@ -9572,7 +9572,7 @@ msgctxt ""
 "DIZZY_FACE\n"
 "LngText.text"
 msgid "dizzy face"
-msgstr "абдыраған"
+msgstr "басы айналған"
 
 #. 😶 (U+1F636), see http://wiki.documentfoundation.org/Emoji
 #. NYdBC
@@ -9582,7 +9582,7 @@ msgctxt ""
 "FACE_WITHOUT_MOUTH\n"
 "LngText.text"
 msgid "no mouth"
-msgstr "ауызы жоқ"
+msgstr "аузы жоқ"
 
 #. 😷 (U+1F637), see http://wiki.documentfoundation.org/Emoji
 #. 9E7g6
@@ -9632,7 +9632,7 @@ msgctxt ""
 "SMILING_CAT_FACE_WITH_HEART-SHAPED_EYES\n"
 "LngText.text"
 msgid "heart eyes cat"
-msgstr "сүйген мысық"
+msgstr "ғашық мысық"
 
 #. 😼 (U+1F63C), see http://wiki.documentfoundation.org/Emoji
 #. FuB4S
@@ -9652,7 +9652,7 @@ msgctxt ""
 "KISSING_CAT_FACE_WITH_CLOSED_EYES\n"
 "LngText.text"
 msgid "kissing cat"
-msgstr "сүйісетін мысық"
+msgstr "сүйіп тұрған мысық"
 
 #. 😾 (U+1F63E), see http://wiki.documentfoundation.org/Emoji
 #. NyFCw
@@ -9682,7 +9682,7 @@ msgctxt ""
 "WEARY_CAT_FACE\n"
 "LngText.text"
 msgid "scream cat"
-msgstr "шоктағы мысық"
+msgstr "шошыған мысық"
 
 #. 🙅 (U+1F645), see http://wiki.documentfoundation.org/Emoji
 #. F5Acu
@@ -9712,7 +9712,7 @@ msgctxt ""
 "PERSON_BOWING_DEEPLY\n"
 "LngText.text"
 msgid "prostration"
-msgstr "прострация"
+msgstr "иілу"
 
 #. 🙈 (U+1F648), see http://wiki.documentfoundation.org/Emoji
 #. fB5uj
@@ -9722,7 +9722,7 @@ msgctxt ""
 "SEE-NO-EVIL_MONKEY\n"
 "LngText.text"
 msgid "see no evil"
-msgstr "қастықты көрмеймін"
+msgstr "жамандықты көрмеймін"
 
 #. 🙉 (U+1F649), see http://wiki.documentfoundation.org/Emoji
 #. Ja8yE
@@ -9732,7 +9732,7 @@ msgctxt ""
 "HEAR-NO-EVIL_MONKEY\n"
 "LngText.text"
 msgid "hear no evil"
-msgstr "қастықты естімеймін"
+msgstr "жамандықты естімеймін"
 
 #. 🙊 (U+1F64A), see http://wiki.documentfoundation.org/Emoji
 #. e3zGe
@@ -9742,7 +9742,7 @@ msgctxt ""
 "SPEAK-NO-EVIL_MONKEY\n"
 "LngText.text"
 msgid "speak no evil"
-msgstr "қастықты сөйлемеймін"
+msgstr "жамандық айтпаймын"
 
 #. 🙋 (U+1F64B), see http://wiki.documentfoundation.org/Emoji
 #. Pwpxw
@@ -9752,7 +9752,7 @@ msgctxt ""
 "HAPPY_PERSON_RAISING_ONE_HAND\n"
 "LngText.text"
 msgid "happiness"
-msgstr "бақыт"
+msgstr "қол көтеру"
 
 #. 🙌 (U+1F64C), see http://wiki.documentfoundation.org/Emoji
 #. hTJ9z
@@ -9802,7 +9802,7 @@ msgctxt ""
 "ROCKET\n"
 "LngText.text"
 msgid "rocket"
-msgstr "ракета"
+msgstr "зымыран"
 
 #. 🚁 (U+1F681), see http://wiki.documentfoundation.org/Emoji
 #. hADct
@@ -9982,7 +9982,7 @@ msgctxt ""
 "FIRE_ENGINE\n"
 "LngText.text"
 msgid "fire engine"
-msgstr "өрт сөндіру машинасы"
+msgstr "өрт сөндіру көлігі"
 
 #. 🚓 (U+1F693), see http://wiki.documentfoundation.org/Emoji
 #. bgbGa
@@ -9992,7 +9992,7 @@ msgctxt ""
 "POLICE_CAR\n"
 "LngText.text"
 msgid "police car"
-msgstr "полиция машинасы"
+msgstr "полиция көлігі"
 
 #. 🚔 (U+1F694), see http://wiki.documentfoundation.org/Emoji
 #. wMPG9
@@ -10002,7 +10002,7 @@ msgctxt ""
 "ONCOMING_POLICE_CAR\n"
 "LngText.text"
 msgid "police car2"
-msgstr "полиция машинасы 2"
+msgstr "полиция көлігі 2"
 
 #. 🚕 (U+1F695), see http://wiki.documentfoundation.org/Emoji
 #. xVRoq
@@ -10062,7 +10062,7 @@ msgctxt ""
 "DELIVERY_TRUCK\n"
 "LngText.text"
 msgid "truck2"
-msgstr "жүк автомобилі 2"
+msgstr "жүк көлігі 2"
 
 #. 🚛 (U+1F69B), see http://wiki.documentfoundation.org/Emoji
 #. 8soAF
@@ -10102,7 +10102,7 @@ msgctxt ""
 "MOUNTAIN_RAILWAY\n"
 "LngText.text"
 msgid "mountain railway"
-msgstr "таулы теміржол"
+msgstr "таудағы теміржол"
 
 #. 🚟 (U+1F69F), see http://wiki.documentfoundation.org/Emoji
 #. BFS7w
@@ -10132,7 +10132,7 @@ msgctxt ""
 "AERIAL_TRAMWAY\n"
 "LngText.text"
 msgid "aerial tramway"
-msgstr "фуникулёр"
+msgstr "аспалы арқанжол"
 
 #. 🚢 (U+1F6A2), see http://wiki.documentfoundation.org/Emoji
 #. iT3XR
@@ -10202,7 +10202,7 @@ msgctxt ""
 "POLICE_CARS_REVOLVING_LIGHT\n"
 "LngText.text"
 msgid "rotating light"
-msgstr "сирена"
+msgstr "жарқылдауық шам"
 
 #. 🚩 (U+1F6A9), see http://wiki.documentfoundation.org/Emoji
 #. AGDmx
@@ -10232,7 +10232,7 @@ msgctxt ""
 "NO_ENTRY_SIGN\n"
 "LngText.text"
 msgid "no entry sign"
-msgstr "кіріс жоқ белгісі"
+msgstr "кіруге тыйым салу белгісі"
 
 #. 🚬 (U+1F6AC), see http://wiki.documentfoundation.org/Emoji
 #. H2dFa
@@ -10262,7 +10262,7 @@ msgctxt ""
 "PUT_LITTER_IN_ITS_PLACE_SYMBOL\n"
 "LngText.text"
 msgid "litter"
-msgstr "қоқыс үшін орын"
+msgstr "қоқыс жәшігі"
 
 #. 🚯 (U+1F6AF), see http://wiki.documentfoundation.org/Emoji
 #. 4qXxK
@@ -10272,7 +10272,7 @@ msgctxt ""
 "DO_NOT_LITTER_SYMBOL\n"
 "LngText.text"
 msgid "do not litter"
-msgstr "қоқысты тастауға болмайды"
+msgstr "қоқыс тастауға болмайды"
 
 #. 🚰 (U+1F6B0), see http://wiki.documentfoundation.org/Emoji
 #. ZjTkh
@@ -10282,7 +10282,7 @@ msgctxt ""
 "POTABLE_WATER_SYMBOL\n"
 "LngText.text"
 msgid "potable water"
-msgstr "ішетін су"
+msgstr "ауыз су"
 
 #. 🚱 (U+1F6B1), see http://wiki.documentfoundation.org/Emoji
 #. sbTAA
@@ -10292,7 +10292,7 @@ msgctxt ""
 "NON-POTABLE_WATER_SYMBOL\n"
 "LngText.text"
 msgid "non-potable water"
-msgstr "ішетін емес су"
+msgstr "ішуге жарамсыз су"
 
 #. 🚲 (U+1F6B2), see http://wiki.documentfoundation.org/Emoji
 #. KZmCA
@@ -10312,7 +10312,7 @@ msgctxt ""
 "NO_BICYCLES\n"
 "LngText.text"
 msgid "no bicycles"
-msgstr "велосипедтер үшін емес"
+msgstr "велосипедке тыйым салынған"
 
 #. 🚴 (U+1F6B4), see http://wiki.documentfoundation.org/Emoji
 #. FGCMF
@@ -10352,7 +10352,7 @@ msgctxt ""
 "NO_PEDESTRIANS\n"
 "LngText.text"
 msgid "no pedestrians"
-msgstr "жаяу жүргіншілер рұқсат етілмеген"
+msgstr "жаяу жүргіншілерге тыйым салынған"
 
 #. 🚸 (U+1F6B8), see http://wiki.documentfoundation.org/Emoji
 #. tfRvX
@@ -10372,7 +10372,7 @@ msgctxt ""
 "MENS_SYMBOL\n"
 "LngText.text"
 msgid "mens"
-msgstr "ер адамдар үшін"
+msgstr "ерлерге арналған"
 
 #. 🚺 (U+1F6BA), see http://wiki.documentfoundation.org/Emoji
 #. DkTJE
@@ -10382,7 +10382,7 @@ msgctxt ""
 "WOMENS_SYMBOL\n"
 "LngText.text"
 msgid "womens"
-msgstr "әйел адамдар үшін"
+msgstr "әйелдерге арналған"
 
 #. 🚻 (U+1F6BB), see http://wiki.documentfoundation.org/Emoji
 #. fyZ5J
@@ -10392,7 +10392,7 @@ msgctxt ""
 "RESTROOM\n"
 "LngText.text"
 msgid "restroom"
-msgstr "демалу бөлмесі"
+msgstr "дәретхана белгісі"
 
 #. 🚼 (U+1F6BC), see http://wiki.documentfoundation.org/Emoji
 #. waXZA
@@ -10442,7 +10442,7 @@ msgctxt ""
 "BATH\n"
 "LngText.text"
 msgid "bath"
-msgstr "ванна бөлмесі"
+msgstr "ванна қабылдау"
 
 #. 🛁 (U+1F6C1), see http://wiki.documentfoundation.org/Emoji
 #. miVDJ
@@ -10492,7 +10492,7 @@ msgctxt ""
 "LEFT_LUGGAGE\n"
 "LngText.text"
 msgid "left luggage"
-msgstr "жолжүк орны"
+msgstr "жүк сақтау орны"
 
 #. 🕃 (U+1F543), see http://wiki.documentfoundation.org/Emoji
 #. LZEAD
@@ -10582,7 +10582,7 @@ msgctxt ""
 "WEIGHT_LIFTER\n"
 "LngText.text"
 msgid "weight lifter"
-msgstr "ауыр атлетика"
+msgstr "ауыр атлет"
 
 #. 🏎 (U+1F3CE), see http://wiki.documentfoundation.org/Emoji
 #. bDCyA
@@ -10592,7 +10592,7 @@ msgctxt ""
 "RACING_CAR\n"
 "LngText.text"
 msgid "car4"
-msgstr "машина4"
+msgstr "жарыс көлігі"
 
 #. 🏍 (U+1F3CD), see http://wiki.documentfoundation.org/Emoji
 #. 2MoqD
@@ -10612,7 +10612,7 @@ msgctxt ""
 "REVERSED_HAND_WITH_MIDDLE_FINGER_EXTENDED\n"
 "LngText.text"
 msgid "finger"
-msgstr "саусақ"
+msgstr "ортаңғы саусақ"
 
 #. 🖖 (U+1F596), Mr. Spock's Vulcan salute from Star Trek, see also http://wiki.documentfoundation.org/Emoji
 #. AHWD9
@@ -10692,7 +10692,7 @@ msgctxt ""
 "SHOPPING_BAGS\n"
 "LngText.text"
 msgid "shop"
-msgstr "дүкен"
+msgstr "сауда сөмкелері"
 
 #. 🐿 (U+1F43F), see http://wiki.documentfoundation.org/Emoji
 #. eQaW4
@@ -10732,7 +10732,7 @@ msgctxt ""
 "SPIDER_WEB\n"
 "LngText.text"
 msgid "web"
-msgstr "өрмек"
+msgstr "өрмекшінің торы"
 
 #. 🏵 (U+1F3F5), see http://wiki.documentfoundation.org/Emoji
 #. UaQDN
@@ -10742,7 +10742,7 @@ msgctxt ""
 "ROSETTE\n"
 "LngText.text"
 msgid "rosette"
-msgstr "розетка"
+msgstr "гүл өрнекті әшекей"
 
 #. 🌶 (U+1F336), see http://wiki.documentfoundation.org/Emoji
 #. SAxJc
@@ -10752,7 +10752,7 @@ msgctxt ""
 "HOT_PEPPER\n"
 "LngText.text"
 msgid "pepper"
-msgstr "бұрыш"
+msgstr "ащы бұрыш"
 
 #. 🍽 (U+1F37D), see http://wiki.documentfoundation.org/Emoji
 #. 3WpkF
@@ -10792,7 +10792,7 @@ msgctxt ""
 "CAMPING\n"
 "LngText.text"
 msgid "camping"
-msgstr "кэмпинг"
+msgstr "кемпинг"
 
 #. 🏖 (U+1F3D6), see http://wiki.documentfoundation.org/Emoji
 #. QQU86
@@ -10912,7 +10912,7 @@ msgctxt ""
 "RAILWAY_TRACK\n"
 "LngText.text"
 msgid "track"
-msgstr "теміржол жолы"
+msgstr "теміржол"
 
 #. 🛢 (U+1F6E2), see http://wiki.documentfoundation.org/Emoji
 #. JDKF2
@@ -10992,7 +10992,7 @@ msgctxt ""
 "BELLHOP_BELL\n"
 "LngText.text"
 msgid "bell2"
-msgstr "коңырау2"
+msgstr "қоңырау 2"
 
 #. 🕰 (U+1F570), see http://wiki.documentfoundation.org/Emoji
 #. N3XKK
@@ -11002,7 +11002,7 @@ msgctxt ""
 "MANTELPIECE_CLOCK\n"
 "LngText.text"
 msgid "clock"
-msgstr "сағат"
+msgstr "үстел сағаты"
 
 #. 🌡 (U+1F321), see http://wiki.documentfoundation.org/Emoji
 #. vC2BF
@@ -11182,7 +11182,7 @@ msgctxt ""
 "LEVEL_SLIDER\n"
 "LngText.text"
 msgid "slider"
-msgstr "слайдер"
+msgstr "деңгей реттегіші"
 
 #. 🎛 (U+1F39B), see http://wiki.documentfoundation.org/Emoji
 #. HRvG2
@@ -11242,7 +11242,7 @@ msgctxt ""
 "FILM_FRAMES\n"
 "LngText.text"
 msgid "film"
-msgstr "таспа"
+msgstr "кинотаспа"
 
 #. 📽 (U+1F4FD), see http://wiki.documentfoundation.org/Emoji
 #. 5XEHv
@@ -11262,7 +11262,7 @@ msgctxt ""
 "CAMERA_WITH_FLASH\n"
 "LngText.text"
 msgid "flash"
-msgstr "жарқылдау"
+msgstr "жарқыл"
 
 #. 🕯 (U+1F56F), see http://wiki.documentfoundation.org/Emoji
 #. 85ZZG
@@ -11282,7 +11282,7 @@ msgctxt ""
 "ROLLED-UP_NEWSPAPER\n"
 "LngText.text"
 msgid "newspaper2"
-msgstr "газета2"
+msgstr "газет 2"
 
 #. 🏷 (U+1F3F7), see http://wiki.documentfoundation.org/Emoji
 #. KGGrV
@@ -11292,7 +11292,7 @@ msgctxt ""
 "LABEL\n"
 "LngText.text"
 msgid "label"
-msgstr "белгі"
+msgstr "жапсырма"
 
 #. 🗳 (U+1F5F3), see http://wiki.documentfoundation.org/Emoji
 #. MtcT9
@@ -11332,7 +11332,7 @@ msgctxt ""
 "LOWER_LEFT_PAINTBRUSH\n"
 "LngText.text"
 msgid "paintbrush"
-msgstr "бояу щеткасы"
+msgstr "бояу қылқаламы"
 
 #. 🖍 (U+1F58D), see http://wiki.documentfoundation.org/Emoji
 #. oj4qT
@@ -11342,7 +11342,7 @@ msgctxt ""
 "LOWER_LEFT_CRAYON\n"
 "LngText.text"
 msgid "crayon"
-msgstr "қарындаш"
+msgstr "балауыз қарындаш"
 
 #. 🗂 (U+1F5C2), see http://wiki.documentfoundation.org/Emoji
 #. 6mFoM
@@ -11352,7 +11352,7 @@ msgctxt ""
 "CARD_INDEX_DIVIDERS\n"
 "LngText.text"
 msgid "index"
-msgstr "нұсқағыш"
+msgstr "картотека бөлгіштері"
 
 #. 🗒 (U+1F5D2), see http://wiki.documentfoundation.org/Emoji
 #. 4vrvA
@@ -11362,7 +11362,7 @@ msgctxt ""
 "SPIRAL_NOTE_PAD\n"
 "LngText.text"
 msgid "notepad"
-msgstr "блокнот"
+msgstr "жазба дәптері"
 
 #. 🗓 (U+1F5D3), see http://wiki.documentfoundation.org/Emoji
 #. fjcB6
@@ -11382,7 +11382,7 @@ msgctxt ""
 "LINKED_PAPERCLIPS\n"
 "LngText.text"
 msgid "paperclip2"
-msgstr "қағаз түйрегіш2"
+msgstr "қағаз қыстырғыш 2"
 
 #. 🗃 (U+1F5C3), see http://wiki.documentfoundation.org/Emoji
 #. zm6R6
@@ -11432,7 +11432,7 @@ msgctxt ""
 "HAMMER_AND_WRENCH\n"
 "LngText.text"
 msgid "hammer and wrench"
-msgstr "балға және кілт"
+msgstr "балға мен сомын кілті"
 
 #. 🗡 (U+1F5E1), see http://wiki.documentfoundation.org/Emoji
 #. qnaCC
@@ -11442,7 +11442,7 @@ msgctxt ""
 "DAGGER_KNIFE\n"
 "LngText.text"
 msgid "knife2"
-msgstr "пышақ2"
+msgstr "қанжар"
 
 #. 🛡 (U+1F6E1), see http://wiki.documentfoundation.org/Emoji
 #. QCXRd
@@ -11502,7 +11502,7 @@ msgctxt ""
 "DOUBLE_VERTICAL_BAR\n"
 "LngText.text"
 msgid "pause"
-msgstr "аялдату"
+msgstr "кідірту"
 
 #. ⏹ (U+23F9), see http://wiki.documentfoundation.org/Emoji
 #. 6Fkq7
@@ -11512,7 +11512,7 @@ msgctxt ""
 "BLACK_SQUARE_FOR_STOP\n"
 "LngText.text"
 msgid "stop2"
-msgstr "тоқтау2"
+msgstr "тоқтату"
 
 #. ⏺ (U+23FA), see http://wiki.documentfoundation.org/Emoji
 #. PApbW
@@ -11522,7 +11522,7 @@ msgctxt ""
 "BLACK_CIRCLE_FOR_RECORD\n"
 "LngText.text"
 msgid "record"
-msgstr "жазба"
+msgstr "жазуды бастау"
 
 #. 🏴 (U+1F3F4), see http://wiki.documentfoundation.org/Emoji
 #. hytrL
@@ -11622,7 +11622,7 @@ msgctxt ""
 "ONCOMING_FIRE_ENGINE\n"
 "LngText.text"
 msgid "fire engine2"
-msgstr "өрт машинасы2"
+msgstr "өрт сөндіру көлігі 2"
 
 #. 🛦 (U+1F6E6), see http://wiki.documentfoundation.org/Emoji
 #. 5E5qt
@@ -11682,7 +11682,7 @@ msgctxt ""
 "STOCK_CHART\n"
 "LngText.text"
 msgid "chart5"
-msgstr "график5"
+msgstr "диаграмма 5"
 
 #. 🗟 (U+1F5DF), see http://wiki.documentfoundation.org/Emoji
 #. LNFqr
@@ -11802,7 +11802,7 @@ msgctxt ""
 "LEFT_HAND_TELEPHONE_RECEIVER\n"
 "LngText.text"
 msgid "receiver2"
-msgstr "қабылдағыш2"
+msgstr "телефон тұтқасы 2"
 
 #. 🕾 (U+1F57E), see http://wiki.documentfoundation.org/Emoji
 #. EgspW
@@ -11822,7 +11822,7 @@ msgctxt ""
 "TELEPHONE_RECEIVER_WITH_PAGE\n"
 "LngText.text"
 msgid "receiver4"
-msgstr "қабылдағыш4"
+msgstr "телефон тұтқасы 4"
 
 #. 🕽 (U+1F57D), see http://wiki.documentfoundation.org/Emoji
 #. emFc7
@@ -11832,7 +11832,7 @@ msgctxt ""
 "RIGHT_HAND_TELEPHONE_RECEIVER\n"
 "LngText.text"
 msgid "receiver3"
-msgstr "қабылдағыш3"
+msgstr "телефон тұтқасы 3"
 
 #. 🕿 (U+1F57F), see http://wiki.documentfoundation.org/Emoji
 #. HdoYh
@@ -11942,7 +11942,7 @@ msgctxt ""
 "BOUQUET_OF_FLOWERS\n"
 "LngText.text"
 msgid "bouquet2"
-msgstr "букет2"
+msgstr "гүл шоғы 2"
 
 #. 🎔 (U+1F394), see http://wiki.documentfoundation.org/Emoji
 #. kBDE9
@@ -11982,7 +11982,7 @@ msgctxt ""
 "NO_PIRACY\n"
 "LngText.text"
 msgid "no piracy"
-msgstr "қарақшылық жоқ"
+msgstr "қарақшылыққа тыйым салынған"
 
 #. 🕅 (U+1F545), see http://wiki.documentfoundation.org/Emoji
 #. MngCK
@@ -11992,7 +11992,7 @@ msgctxt ""
 "SYMBOL_FOR_MARKS_CHAPTER\n"
 "LngText.text"
 msgid "marks chapter"
-msgstr "тарауды белгілейді"
+msgstr "тарау белгісі"
 
 #. 🕈 (U+1F548), see http://wiki.documentfoundation.org/Emoji
 #. tA9Nr
@@ -12002,7 +12002,7 @@ msgctxt ""
 "CELTIC_CROSS\n"
 "LngText.text"
 msgid "Celtic cross"
-msgstr "Кельттік кресті"
+msgstr "кельт кресті"
 
 #. 🖗 (U+1F597), see http://wiki.documentfoundation.org/Emoji
 #. TbsbW
@@ -12072,7 +12072,7 @@ msgctxt ""
 "BLACK_PUSHPIN\n"
 "LngText.text"
 msgid "tack"
-msgstr "шеге"
+msgstr "кеңсе түймесі"
 
 #. 🖄 (U+1F584), see http://wiki.documentfoundation.org/Emoji
 #. KE6gJ
@@ -12092,7 +12092,7 @@ msgctxt ""
 "CLAMSHELL_MOBILE_PHONE\n"
 "LngText.text"
 msgid "mobile2"
-msgstr "мобильді2"
+msgstr "ұялы телефон 2"
 
 #. 🖅 (U+1F585), see http://wiki.documentfoundation.org/Emoji
 #. GoddF
@@ -12132,7 +12132,7 @@ msgctxt ""
 "MAXIMIZE\n"
 "LngText.text"
 msgid "maximize"
-msgstr "жазық қылу"
+msgstr "терезені үлкейту"
 
 #. 🗗 (U+1F5D7), see http://wiki.documentfoundation.org/Emoji
 #. a8Ton
@@ -12142,7 +12142,7 @@ msgctxt ""
 "OVERLAP\n"
 "LngText.text"
 msgid "overlap"
-msgstr "үстінен басу"
+msgstr "қабаттасу"
 
 #. 🗏 (U+1F5CF), see http://wiki.documentfoundation.org/Emoji
 #. jZs9w
@@ -12192,7 +12192,7 @@ msgctxt ""
 "MINIMIZE\n"
 "LngText.text"
 msgid "minimize"
-msgstr "қайыру"
+msgstr "терезені кішірейту"
 
 #. 🗙 (U+1F5D9), see http://wiki.documentfoundation.org/Emoji
 #. cWAh4
@@ -12262,7 +12262,7 @@ msgctxt ""
 "EMPTY_NOTE_PAGE\n"
 "LngText.text"
 msgid "empty note page"
-msgstr "бос естелік беті"
+msgstr "бос жазба беті"
 
 #. 🗊 (U+1F5CA), see http://wiki.documentfoundation.org/Emoji
 #. 7w4gh
@@ -12272,7 +12272,7 @@ msgctxt ""
 "NOTE_PAD\n"
 "LngText.text"
 msgid "note pad"
-msgstr "блокнот"
+msgstr "қойындәптер"
 
 #. 🗈 (U+1F5C8), see http://wiki.documentfoundation.org/Emoji
 #. AE3mL
@@ -12282,7 +12282,7 @@ msgctxt ""
 "NOTE\n"
 "LngText.text"
 msgid "note3"
-msgstr "естелік3"
+msgstr "жазба 3"
 
 #. 🗇 (U+1F5C7), see http://wiki.documentfoundation.org/Emoji
 #. 5aCDm
@@ -12292,7 +12292,7 @@ msgctxt ""
 "EMPTY_NOTE_PAD\n"
 "LngText.text"
 msgid "empty note pad"
-msgstr "бос естелік"
+msgstr "бос қойындәптер"
 
 #. 🗉 (U+1F5C9), see http://wiki.documentfoundation.org/Emoji
 #. bDRqr
@@ -12302,7 +12302,7 @@ msgctxt ""
 "NOTE_PAGE\n"
 "LngText.text"
 msgid "note page"
-msgstr "блокнот беті"
+msgstr "жазба беті"
 
 #. 🖸 (U+1F5B8), see http://wiki.documentfoundation.org/Emoji
 #. FdBv4
@@ -12312,7 +12312,7 @@ msgctxt ""
 "OPTICAL_DISC_ICON\n"
 "LngText.text"
 msgid "optical disc"
-msgstr "оптикалық дискі"
+msgstr "оптикалық диск"
 
 #. 🗀 (U+1F5C0), see http://wiki.documentfoundation.org/Emoji
 #. Ghxv6
@@ -12352,7 +12352,7 @@ msgctxt ""
 "EMPTY_NOTE\n"
 "LngText.text"
 msgid "empty note"
-msgstr "бос естелік"
+msgstr "бос жазба"
 
 #. 🖿 (U+1F5BF), see http://wiki.documentfoundation.org/Emoji
 #. 2DTcZ
@@ -12372,7 +12372,7 @@ msgctxt ""
 "FRAME_WITH_AN_X\n"
 "LngText.text"
 msgid "frame"
-msgstr "рамка"
+msgstr "жақтау"
 
 #. 🖽 (U+1F5BD), see http://wiki.documentfoundation.org/Emoji
 #. 2zYBL
@@ -12382,7 +12382,7 @@ msgctxt ""
 "FRAME_WITH_TILES\n"
 "LngText.text"
 msgid "frame2"
-msgstr "рамка2"
+msgstr "жақтау 2"
 
 #. 🖹 (U+1F5B9), see http://wiki.documentfoundation.org/Emoji
 #. CWPgm
@@ -12482,7 +12482,7 @@ msgctxt ""
 "HARD_DISK\n"
 "LngText.text"
 msgid "hard disk"
-msgstr "қатты дискі"
+msgstr "қатты диск"
 
 #. 🖩 (U+1F5A9), see http://wiki.documentfoundation.org/Emoji
 #. zVUTo
@@ -12512,7 +12512,7 @@ msgctxt ""
 "SOFT_SHELL_FLOPPY_DISK\n"
 "LngText.text"
 msgid "floppy2"
-msgstr "флоппи дискі2"
+msgstr "иілгіш диск 2"
 
 #. 🖫 (U+1F5AB), see http://wiki.documentfoundation.org/Emoji
 #. SxL8M
@@ -12522,7 +12522,7 @@ msgctxt ""
 "WHITE_HARD_SHELL_FLOPPY_DISK\n"
 "LngText.text"
 msgid "floppy3"
-msgstr "флоппи дискі3"
+msgstr "иілгіш диск 3"
 
 #. 🖮 (U+1F5AE), see http://wiki.documentfoundation.org/Emoji
 #. LYzF5
@@ -12562,7 +12562,7 @@ msgctxt ""
 "BLACK_HARD_SHELL_FLOPPY_DISK\n"
 "LngText.text"
 msgid "floppy4"
-msgstr "флоппи дискі4"
+msgstr "иілгіш диск 4"
 
 #. 🗢 (U+1F5E2), see http://wiki.documentfoundation.org/Emoji
 #. cK4DP
@@ -12622,7 +12622,7 @@ msgctxt ""
 "BLACK_ROSETTE\n"
 "LngText.text"
 msgid "rosette2"
-msgstr "розетка2"
+msgstr "гүл өрнекті әшекей 2"
 
 #. 🏲 (U+1F3F2), see http://wiki.documentfoundation.org/Emoji
 #. i4YCp
@@ -12792,7 +12792,7 @@ msgctxt ""
 "THREE_SPEECH_BUBBLES\n"
 "LngText.text"
 msgid "bubble3"
-msgstr "көпіпшік3"
+msgstr "көпіршік 3"
 
 #. 🕪 (U+1F56A), see http://wiki.documentfoundation.org/Emoji
 #. ccFjf
@@ -12962,7 +12962,7 @@ msgctxt ""
 "UPSIDE-DOWN_FACE\n"
 "LngText.text"
 msgid "upside-down"
-msgstr "аяғымен жоғары"
+msgstr "төңкерілген бет"
 
 #. 🤑 (U+1F911), see http://wiki.documentfoundation.org/Emoji
 #. NHvD5
@@ -13002,7 +13002,7 @@ msgctxt ""
 "NERD_FACE\n"
 "LngText.text"
 msgid "nerd"
-msgstr "нерд"
+msgstr "көзілдірікті білгіш"
 
 #. 🤖 (U+1F916), see http://wiki.documentfoundation.org/Emoji
 #. GdDbE
@@ -13082,7 +13082,7 @@ msgctxt ""
 "PRAYER_BEADS\n"
 "LngText.text"
 msgid "beads"
-msgstr "бисер"
+msgstr "тәспі"
 
 #. 🦁 (U+1F981), see http://wiki.documentfoundation.org/Emoji
 #. XwHn4
@@ -13102,7 +13102,7 @@ msgctxt ""
 "UNICORN_FACE\n"
 "LngText.text"
 msgid "unicorn"
-msgstr "жалғыз мүйіз"
+msgstr "бірмүйіз"
 
 #. 🦃 (U+1F983), see http://wiki.documentfoundation.org/Emoji
 #. wE3ZV
@@ -13112,7 +13112,7 @@ msgctxt ""
 "TURKEY\n"
 "LngText.text"
 msgid "turkey"
-msgstr "күрке тауық"
+msgstr "күркетауық"
 
 #. 🦀 (U+1F980), see http://wiki.documentfoundation.org/Emoji
 #. ygHYG
@@ -13132,7 +13132,7 @@ msgctxt ""
 "SCORPION\n"
 "LngText.text"
 msgid "scorpion"
-msgstr "шаян"
+msgstr "сарышаян жәндігі"
 
 #. 🧀 (U+1F9C0), see http://wiki.documentfoundation.org/Emoji
 #. 7Rapv
@@ -13152,7 +13152,7 @@ msgctxt ""
 "HOT_DOG\n"
 "LngText.text"
 msgid "hot dog"
-msgstr "хотдог"
+msgstr "хот-дог"
 
 #. 🌮 (U+1F32E), see http://wiki.documentfoundation.org/Emoji
 #. adkNd
@@ -13232,7 +13232,7 @@ msgctxt ""
 "KAABA\n"
 "LngText.text"
 msgid "Kaaba"
-msgstr "Кааба"
+msgstr "Қағба"
 
 #. 🏐 (U+1F3D0), see http://wiki.documentfoundation.org/Emoji
 #. JnWWX
@@ -13282,7 +13282,7 @@ msgctxt ""
 "TABLE_TENNIS_PADDLE_AND_BALL\n"
 "LngText.text"
 msgid "ping pong"
-msgstr "пинг понг"
+msgstr "үстел теннисі"
 
 #. 🏸 (U+1F3F8), see http://wiki.documentfoundation.org/Emoji
 #. qCCrH
@@ -13342,7 +13342,7 @@ msgctxt ""
 "DROOLING_FACE\n"
 "LngText.text"
 msgid "drool"
-msgstr "сілекейі ағу"
+msgstr "сілекей ағу"
 
 #. 🤢 (U+1F922), see http://wiki.documentfoundation.org/Emoji
 #. BFDoH
@@ -13412,7 +13412,7 @@ msgctxt ""
 "MAN_IN_TUXEDO\n"
 "LngText.text"
 msgid "groom"
-msgstr "күйеу бала"
+msgstr "күйеу жігіт"
 
 #. 🤰 (U+1F930), see http://wiki.documentfoundation.org/Emoji
 #. 2z7dc
@@ -13422,7 +13422,7 @@ msgctxt ""
 "PREGNANT_WOMAN\n"
 "LngText.text"
 msgid "pregnant"
-msgstr "екіқабат"
+msgstr "жүкті әйел"
 
 #. 🤶 (U+1F936), see http://wiki.documentfoundation.org/Emoji
 #. 2G73S
@@ -13432,7 +13432,7 @@ msgctxt ""
 "MRS._CLAUS\n"
 "LngText.text"
 msgid "mrs. claus"
-msgstr "клаус ханым"
+msgstr "Клаус ханым"
 
 #. 🤦 (U+1F926), see http://wiki.documentfoundation.org/Emoji
 #. DMAKw
@@ -13502,7 +13502,7 @@ msgctxt ""
 "PERSON_PLAYING_WATER_POLO\n"
 "LngText.text"
 msgid "water polo"
-msgstr "су полосы"
+msgstr "су добы"
 
 #. 🤾 (U+1F93E), see http://wiki.documentfoundation.org/Emoji
 #. CUX53
@@ -13772,7 +13772,7 @@ msgctxt ""
 "POTATO\n"
 "LngText.text"
 msgid "potato"
-msgstr "қартоп"
+msgstr "картоп"
 
 #. 🥕 (U+1F955), see http://wiki.documentfoundation.org/Emoji
 #. Ym3pa
@@ -13852,7 +13852,7 @@ msgctxt ""
 "STUFFED_FLATBREAD\n"
 "LngText.text"
 msgid "flatbread"
-msgstr "тегіс нан"
+msgstr "жайпақ нан"
 
 #. 🥚 (U+1F95A), see http://wiki.documentfoundation.org/Emoji
 #. ogxKP
@@ -13932,7 +13932,7 @@ msgctxt ""
 "SCOOTER\n"
 "LngText.text"
 msgid "scooter"
-msgstr "скутер"
+msgstr "самокат"
 
 #. 🛵 (U+1F6F5), see http://wiki.documentfoundation.org/Emoji
 #. qNJVu
@@ -13942,7 +13942,7 @@ msgctxt ""
 "MOTOR_SCOOTER\n"
 "LngText.text"
 msgid "scooter2"
-msgstr "скутер2"
+msgstr "мотороллер"
 
 #. 🛑 (U+1F6D1), see http://wiki.documentfoundation.org/Emoji
 #. aFYby
@@ -14082,7 +14082,7 @@ msgctxt ""
 "GRINNING_FACE_WITH_ONE_LARGE_AND_ONE_SMALL_EYE\n"
 "LngText.text"
 msgid "zany"
-msgstr "ебедейсіз"
+msgstr "қалжыңбас"
 
 #. 🤬 (U+1F92C), see http://wiki.documentfoundation.org/Emoji
 #. h2dHg
@@ -14112,7 +14112,7 @@ msgctxt ""
 "FACE_WITH_FINGER_COVERING_CLOSED_LIPS\n"
 "LngText.text"
 msgid "hush"
-msgstr "тыныштандыру"
+msgstr "тыныштық"
 
 #. 🤭 (U+1F92D), see http://wiki.documentfoundation.org/Emoji
 #. n5YYY
@@ -14162,7 +14162,7 @@ msgctxt ""
 "OLDER_ADULT\n"
 "LngText.text"
 msgid "old"
-msgstr "кәрі"
+msgstr "қарт адам"
 
 #. 🧕 (U+1F9D5), see http://wiki.documentfoundation.org/Emoji
 #. a4XKd
@@ -14192,7 +14192,7 @@ msgctxt ""
 "BREAST-FEEDING\n"
 "LngText.text"
 msgid "baby3"
-msgstr "бала3"
+msgstr "бала емізу"
 
 #. 🧙 (U+1F9D9), see http://wiki.documentfoundation.org/Emoji
 #. AiBBt
@@ -14232,7 +14232,7 @@ msgctxt ""
 "MERPERSON\n"
 "LngText.text"
 msgid "merperson"
-msgstr "ер су перісі"
+msgstr "су перісі"
 
 #. 🧝 (U+1F9DD), see http://wiki.documentfoundation.org/Emoji
 #. 7WZ3s
@@ -14442,7 +14442,7 @@ msgctxt ""
 "CRICKET\n"
 "LngText.text"
 msgid "cricket2"
-msgstr "шырылдауық шегіртке2"
+msgstr "шырылдауық шегіртке"
 
 #. 🥥 (U+1F965), see http://wiki.documentfoundation.org/Emoji
 #. F6DcD
@@ -14502,7 +14502,7 @@ msgctxt ""
 "BOWL_WITH_SPOON\n"
 "LngText.text"
 msgid "bowl"
-msgstr "таба"
+msgstr "тостаған"
 
 #. 🥫 (U+1F96B), see http://wiki.documentfoundation.org/Emoji
 #. ruvC5
@@ -14512,7 +14512,7 @@ msgctxt ""
 "CANNED_FOOD\n"
 "LngText.text"
 msgid "can"
-msgstr "консерв құтысы"
+msgstr "консерві құтысы"
 
 #. 🥟 (U+1F95F), see http://wiki.documentfoundation.org/Emoji
 #. TZV8E
@@ -14562,7 +14562,7 @@ msgctxt ""
 "CUP_WITH_STRAW\n"
 "LngText.text"
 msgid "drink"
-msgstr "ішімдік"
+msgstr "түтікшелі стақан"
 
 #. 🥢 (U+1F962), see http://wiki.documentfoundation.org/Emoji
 #. 3KB5F
@@ -14572,7 +14572,7 @@ msgctxt ""
 "CHOPSTICKS\n"
 "LngText.text"
 msgid "chopsticks"
-msgstr "таяқшалар"
+msgstr "ас таяқшалары"
 
 #. 🛸 (U+1F6F8), see http://wiki.documentfoundation.org/Emoji
 #. QmGAB

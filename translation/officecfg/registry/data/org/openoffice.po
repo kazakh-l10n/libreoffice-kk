@@ -32,7 +32,7 @@ msgctxt ""
 "ooSetupFactoryUIName\n"
 "value.text"
 msgid "Base: Report Design"
-msgstr "Base: Есептеме дизайны"
+msgstr "Base: Есеп дизайны"
 
 #. UDTcx
 #: Setup.xcu
@@ -42,7 +42,7 @@ msgctxt ""
 "ooSetupFactoryUIName\n"
 "value.text"
 msgid "XML Form Document"
-msgstr "XML пішіні құжаты"
+msgstr "XML форма құжаты"
 
 #. GwFDf
 #: Setup.xcu
@@ -62,7 +62,7 @@ msgctxt ""
 "ooSetupFactoryUIName\n"
 "value.text"
 msgid "Base: Query Design"
-msgstr "Base: Сұранымдар дизайны"
+msgstr "Base: Сұраным дизайны"
 
 #. X5S6E
 #: Setup.xcu
@@ -102,7 +102,7 @@ msgctxt ""
 "ooSetupFactoryUIName\n"
 "value.text"
 msgid "Base: Table Data View"
-msgstr "Base: Кестелік деректер көрінісі"
+msgstr "Base: Кесте деректерінің көрінісі"
 
 #. aienR
 #: Setup.xcu
@@ -112,4 +112,4 @@ msgctxt ""
 "ooSetupFactoryUIName\n"
 "value.text"
 msgid "Base: Report Builder"
-msgstr "Base: Есептеме жасаушы"
+msgstr "Base: Есеп құрастырушы"

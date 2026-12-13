@@ -21,7 +21,7 @@ msgctxt ""
 "STR_NAME_MODULE_OPTIONAL_XSLTFILTERSAMPLES\n"
 "LngText.text"
 msgid "XSLT Sample Filters"
-msgstr "XSLT сүзгі үлгілері"
+msgstr "XSLT үлгі сүзгілері"
 
 #. QqGa5
 #: module_xsltfilter.ulf
@@ -30,4 +30,4 @@ msgctxt ""
 "STR_DESC_MODULE_OPTIONAL_XSLTFILTERSAMPLES\n"
 "LngText.text"
 msgid "XSLT Sample Filters"
-msgstr "XSLT сүзгі үлгілері"
+msgstr "XSLT үлгі сүзгілері"

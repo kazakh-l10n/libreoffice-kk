@@ -22,7 +22,7 @@ msgctxt ""
 "DriverTypeDisplayName\n"
 "value.text"
 msgid "Text/CSV"
-msgstr "Text/CSV"
+msgstr "Мәтін/CSV"
 
 #~ msgctxt ""
 #~ "Drivers.xcu\n"

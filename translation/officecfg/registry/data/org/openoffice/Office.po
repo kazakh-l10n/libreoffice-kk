@@ -62,7 +62,7 @@ msgctxt ""
 "Title\n"
 "value.text"
 msgid "Start Logo program (text or selected text of the documents) or an example (in empty documents)"
-msgstr "Logo бағдарламасын (мәтін не құжаттағы таңдалған мәтін) немесе мысалды (бос құжаттарда) жөнелту"
+msgstr "Logo бағдарламасын құжат мәтінінен не таңдалған мәтіннен іске қосады. Бос құжатта мысалды іске қосады"
 
 #. heFEM
 #: Addons.xcu
@@ -72,7 +72,7 @@ msgctxt ""
 "Title\n"
 "value.text"
 msgid "STOP"
-msgstr "ТОҚТАУ"
+msgstr "ТОҚТАТУ"
 
 #. TcCmB
 #: Addons.xcu
@@ -82,7 +82,7 @@ msgctxt ""
 "Title\n"
 "value.text"
 msgid "HOME"
-msgstr "ҮЙГЕ"
+msgstr "БАСЫ"
 
 #. odHjy
 #: Addons.xcu
@@ -92,7 +92,7 @@ msgctxt ""
 "Title\n"
 "value.text"
 msgid "CLEARSCREEN"
-msgstr "ЭКРАНДЫТАЗАРТУ"
+msgstr "ЭКРАНДЫ_ТАЗАРТУ"
 
 #. 6BbAU
 #: Addons.xcu
@@ -102,7 +102,7 @@ msgctxt ""
 "Title\n"
 "value.text"
 msgid "Logo command line (press Enter for command execution or F1 for help)"
-msgstr "Logo командалық жолы (Enter команданы орындайды, F1 көмекті шақырады)"
+msgstr "Logo командалық жолы (орындау үшін Enter, көмек үшін F1 пернесін басыңыз)"
 
 #. CXFcL
 #: Addons.xcu
@@ -112,7 +112,7 @@ msgctxt ""
 "Title\n"
 "value.text"
 msgid "Set editing layout, format program or translate it into the language of the document"
-msgstr "Жайманы түзету, бағдарламаны пішімдеу немесе оны құжат тіліне аудару"
+msgstr "Түзету жаймасын орнату, бағдарламаны пішімдеу немесе оны құжат тіліне аудару"
 
 #. uBoUb
 #: Common.xcu
@@ -152,7 +152,7 @@ msgctxt ""
 "Title\n"
 "value.text"
 msgid "~Drawing"
-msgstr "~Сурет"
+msgstr "~Сызба"
 
 #. ANu2C
 #: Common.xcu
@@ -192,7 +192,7 @@ msgctxt ""
 "Title\n"
 "value.text"
 msgid "~XML Form Document"
-msgstr "~XML Form құжаты"
+msgstr "XML ф~орма құжаты"
 
 #. WDLdc
 #: Common.xcu
@@ -202,7 +202,7 @@ msgctxt ""
 "Title\n"
 "value.text"
 msgid "~Labels"
-msgstr "~Белгілер..."
+msgstr "~Жапсырмалар"
 
 #. fD6ro
 #: Common.xcu
@@ -212,7 +212,7 @@ msgctxt ""
 "Title\n"
 "value.text"
 msgid "B~usiness Cards"
-msgstr "~Бизнес карточкалары"
+msgstr "~Визиткалар"
 
 #. JPTt8
 #: Common.xcu
@@ -222,7 +222,7 @@ msgctxt ""
 "Title\n"
 "value.text"
 msgid "M~aster Document"
-msgstr "Құра~ма құжаты"
+msgstr "Құрама құжа~т"
 
 #. vVFd6
 #: Common.xcu
@@ -272,7 +272,7 @@ msgctxt ""
 "Title\n"
 "value.text"
 msgid "Document ~Converter..."
-msgstr "Құжаттар ~түрлендірушісі..."
+msgstr "Құжаттарды ~түрлендіру..."
 
 #. Fcxxv
 #: Common.xcu
@@ -282,7 +282,7 @@ msgctxt ""
 "Title\n"
 "value.text"
 msgid "Address Data Source..."
-msgstr "Адрестік деректер көздері..."
+msgstr "Адрестердің деректер көзі..."
 
 #. 3EBC4
 #: Embedding.xcu
@@ -312,7 +312,7 @@ msgctxt ""
 "VerbUIName\n"
 "value.text"
 msgid "Propert~ies..."
-msgstr "Қасиет~тері..."
+msgstr "Қас~иеттері..."
 
 #. z43X7
 #: Embedding.xcu
@@ -322,7 +322,7 @@ msgctxt ""
 "VerbUIName\n"
 "value.text"
 msgid "Save Copy ~as..."
-msgstr "Көшірмені қала~йша сақтау..."
+msgstr "Көші~рмесін басқаша сақтау..."
 
 #. AhAtr
 #: Embedding.xcu
@@ -352,7 +352,7 @@ msgctxt ""
 "ObjectUIName\n"
 "value.text"
 msgid "%PRODUCTNAME %PRODUCTVERSION Drawing"
-msgstr "%PRODUCTNAME %PRODUCTVERSION бейнесі"
+msgstr "%PRODUCTNAME %PRODUCTVERSION сызбасы"
 
 #. oKLFF
 #: Embedding.xcu
@@ -392,7 +392,7 @@ msgctxt ""
 "DisplayName\n"
 "value.text"
 msgid "Report Builder"
-msgstr "Есептеме жасаушы"
+msgstr "Есеп құрастырушы"
 
 #. iE8oL
 #: ExtendedColorScheme.xcu
@@ -402,7 +402,7 @@ msgctxt ""
 "DisplayName\n"
 "value.text"
 msgid "Report Header"
-msgstr "Есептеменің жоғарғы колонтитулы"
+msgstr "Есептің жоғарғы колонтитулы"
 
 #. Dntv2
 #: ExtendedColorScheme.xcu
@@ -412,7 +412,7 @@ msgctxt ""
 "DisplayName\n"
 "value.text"
 msgid "Report Footer"
-msgstr "Есептеменің төменгі колонтитулы"
+msgstr "Есептің төменгі колонтитулы"
 
 #. u4iAE
 #: ExtendedColorScheme.xcu
@@ -482,7 +482,7 @@ msgctxt ""
 "DisplayName\n"
 "value.text"
 msgid "Detail"
-msgstr "Ақпараты"
+msgstr "Мәліметтер"
 
 #. RMFbR
 #: ExtendedColorScheme.xcu
@@ -492,7 +492,7 @@ msgctxt ""
 "DisplayName\n"
 "value.text"
 msgid "Overlapped Control"
-msgstr "Үстін басатын басқару элементі"
+msgstr "Қабаттасқан басқару элементі"
 
 #. h4QFJ
 #: ExtendedColorScheme.xcu
@@ -502,7 +502,7 @@ msgctxt ""
 "DisplayName\n"
 "value.text"
 msgid "Text Box Bound Content"
-msgstr "Байланысқан мәтіндік блоктың құрамы"
+msgstr "Мәтін өрісіне байланыстырылған мазмұн"
 
 #. TRX6V
 #: FormWizard.xcu
@@ -512,7 +512,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "Beige"
-msgstr "Сарғылт"
+msgstr "Сарғыш"
 
 #. HrC8a
 #: FormWizard.xcu
@@ -542,7 +542,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "Dark"
-msgstr "Күңгірт түсті"
+msgstr "Қою"
 
 #. kjU9e
 #: FormWizard.xcu
@@ -562,7 +562,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "Ice Blue"
-msgstr "Көгілдір көк"
+msgstr "Мұздай көгілдір"
 
 #. BakAN
 #: FormWizard.xcu
@@ -612,7 +612,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "Projector optimized"
-msgstr "Проектор үшін ыңғайлатылған"
+msgstr "Проекторға бейімделген"
 
 #. MJBbc
 #: PresentationMinimizer.xcu
@@ -622,7 +622,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "Email (96 DPI): minimize document size for sharing"
-msgstr "Эл. пошта (96 DPI): бөлісу үшін құжат өлшемін минималды қылу"
+msgstr "Эл. пошта (96 DPI): бөлісу үшін құжатты ықшамдайды"
 
 #. mzFCD
 #: PresentationMinimizer.xcu
@@ -632,7 +632,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "Web (150 DPI): good for web pages and projectors"
-msgstr "Web (150 DPI): веб-парақтары және проекторлар үшін жақсы"
+msgstr "Веб (150 DPI): веб-беттер мен проекторларға қолайлы"
 
 #. wageX
 #: PresentationMinimizer.xcu
@@ -642,7 +642,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "Print (300 DPI): excellent quality on most printers and screens"
-msgstr "Print (300 DPI): принтер мен экрандардың көбі үшін тамаша сапа"
+msgstr "Басып шығару (300 DPI): принтерлер мен экрандардың көпшілігінде өте жоғары сапа"
 
 #. 5BgC2
 #: PresentationMinimizer.xcu
@@ -702,7 +702,7 @@ msgctxt ""
 "Text\n"
 "value.text"
 msgid "Pause"
-msgstr "Аялдату"
+msgstr "Кідірту"
 
 #. KHiJj
 #: PresenterScreen.xcu
@@ -732,7 +732,7 @@ msgctxt ""
 "Text\n"
 "value.text"
 msgid "Restart"
-msgstr "Қайта қосу"
+msgstr "Қайта іске қосу"
 
 #. zYCFa
 #: PresenterScreen.xcu
@@ -742,7 +742,7 @@ msgctxt ""
 "Text\n"
 "value.text"
 msgid "Exchange"
-msgstr "Айырбастау"
+msgstr "Алмастыру"
 
 #. hAAEf
 #: PresenterScreen.xcu
@@ -822,7 +822,7 @@ msgctxt ""
 "AccessibleTitle\n"
 "value.text"
 msgid "Current Slide (%CURRENT_SLIDE_NUMBER% of %SLIDE_COUNT%), %CURRENT_SLIDE_NAME%"
-msgstr "Ағымдағы слайд (%SLIDE_COUNT% ішінен %CURRENT_SLIDE_NUMBER%), %CURRENT_SLIDE_NAME%"
+msgstr "Ағымдағы слайд (%CURRENT_SLIDE_NUMBER%, барлығы %SLIDE_COUNT%), %CURRENT_SLIDE_NAME%"
 
 #. A2DnM
 #: PresenterScreen.xcu
@@ -852,7 +852,7 @@ msgctxt ""
 "AccessibleTitle\n"
 "value.text"
 msgid "Slide Overview, %CURRENT_SLIDE_NAME%, %CURRENT_SLIDE_NUMBER% of %SLIDE_COUNT%"
-msgstr "Слайдтың кіші көрінісі, %CURRENT_SLIDE_NAME%, %CURRENT_SLIDE_NUMBER%, барлығы %SLIDE_COUNT%"
+msgstr "Слайдтарға шолу, %CURRENT_SLIDE_NAME%, %CURRENT_SLIDE_NUMBER%, барлығы %SLIDE_COUNT%"
 
 #. BLFmh
 #: PresenterScreen.xcu
@@ -922,7 +922,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "CategName"
-msgstr "СанАтауы"
+msgstr "СанатАтауы"
 
 #. WDrG3
 #: TableWizard.xcu
@@ -962,7 +962,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "ProductName"
-msgstr "ӨнімніңАтауы"
+msgstr "ӨнімАтауы"
 
 #. zraYR
 #: TableWizard.xcu
@@ -972,7 +972,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "ProdName"
-msgstr "ӨнімніңАтауы"
+msgstr "ӨнімАтауы"
 
 #. g3BsG
 #: TableWizard.xcu
@@ -982,7 +982,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "ProductDescription"
-msgstr "ӨнімніңСипаттамасы"
+msgstr "ӨнімСипаттамасы"
 
 #. CJXCi
 #: TableWizard.xcu
@@ -1022,7 +1022,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "SupplierID"
-msgstr "ЖабдықтаушыКоды"
+msgstr "ЖеткізушіКоды"
 
 #. dBDCQ
 #: TableWizard.xcu
@@ -1032,7 +1032,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "SupplierID"
-msgstr "ЖабдықтаушыКоды"
+msgstr "ЖеткізКод"
 
 #. tZWpm
 #: TableWizard.xcu
@@ -1052,7 +1052,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "SerialNo"
-msgstr "СериялықНөм"
+msgstr "СерияНөм"
 
 #. AZojE
 #: TableWizard.xcu
@@ -1162,7 +1162,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "LeadTime"
-msgstr "БітіруУақыты"
+msgstr "ОрындауМерзімі"
 
 #. A9FA8
 #: TableWizard.xcu
@@ -1172,7 +1172,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "LeadTime"
-msgstr "БітіруУақыты"
+msgstr "ОрындМерз"
 
 #. Q7q7T
 #: TableWizard.xcu
@@ -1192,7 +1192,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "SupplierID"
-msgstr "ЖабдықтаушыКоды"
+msgstr "ЖеткізушіКоды"
 
 #. 9zuNX
 #: TableWizard.xcu
@@ -1202,7 +1202,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "SupplierID"
-msgstr "ЖабдықтаушыКоды"
+msgstr "ЖеткізКод"
 
 #. 3cftq
 #: TableWizard.xcu
@@ -1212,7 +1212,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "SupplierName"
-msgstr "ЖеткізушіАты"
+msgstr "ЖеткізушіАтауы"
 
 #. gy5rG
 #: TableWizard.xcu
@@ -1222,7 +1222,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "SupplName"
-msgstr "ЖеткАты"
+msgstr "ЖеткАтауы"
 
 #. vTPJj
 #: TableWizard.xcu
@@ -1232,7 +1232,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "ContactName"
-msgstr "КонтактТұлғасы"
+msgstr "БайланысТұлғасы"
 
 #. wGpqC
 #: TableWizard.xcu
@@ -1242,7 +1242,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "ContctName"
-msgstr "КонтТұлғ"
+msgstr "БайлТұлға"
 
 #. VP49N
 #: TableWizard.xcu
@@ -1252,7 +1252,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "ContactTitle"
-msgstr "КонтактТұлғасысыңЛауазымы"
+msgstr "БайланысТұлғасыныңЛауазымы"
 
 #. ZHx9j
 #: TableWizard.xcu
@@ -1262,7 +1262,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "ContctTitl"
-msgstr "КонтЛауаз"
+msgstr "БайлЛауаз"
 
 #. tsUqe
 #: TableWizard.xcu
@@ -1272,7 +1272,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "Address"
-msgstr "Мекенжайы"
+msgstr "Адрес"
 
 #. AbcXh
 #: TableWizard.xcu
@@ -1282,7 +1282,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "Address"
-msgstr "Мекенжайы"
+msgstr "Адрес"
 
 #. XTvFe
 #: TableWizard.xcu
@@ -1322,7 +1322,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "PostalCode"
-msgstr "ПоштаИндексі"
+msgstr "ПоштИндекс"
 
 #. Pb9ix
 #: TableWizard.xcu
@@ -1332,7 +1332,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "StateOrProvince"
-msgstr "ОблысАймақ"
+msgstr "ОблысНеАймақ"
 
 #. L2kTq
 #: TableWizard.xcu
@@ -1352,7 +1352,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "CountryOrRegion"
-msgstr "Ел"
+msgstr "ЕлНеАймақ"
 
 #. DD6BN
 #: TableWizard.xcu
@@ -1362,7 +1362,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "CountryReg"
-msgstr "Ел"
+msgstr "ЕлАймақ"
 
 #. S54BS
 #: TableWizard.xcu
@@ -1432,7 +1432,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "EmailAddress"
-msgstr "ЭлектрондыПоштаАдресі"
+msgstr "ЭлектрондықПоштаАдресі"
 
 #. zwHpn
 #: TableWizard.xcu
@@ -1492,7 +1492,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "MailingID"
-msgstr "ТаратуТізКоды"
+msgstr "ТарТізКоды"
 
 #. pyP93
 #: TableWizard.xcu
@@ -1552,7 +1552,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "MiddleName"
-msgstr "ӘкесініңАты"
+msgstr "ӘкеАты"
 
 #. Es6Cc
 #: TableWizard.xcu
@@ -1562,7 +1562,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "LastName"
-msgstr "Фамилия"
+msgstr "Тегі"
 
 #. bmrdH
 #: TableWizard.xcu
@@ -1572,7 +1572,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "LastName"
-msgstr "Фамилия"
+msgstr "Тегі"
 
 #. yjZCw
 #: TableWizard.xcu
@@ -1642,7 +1642,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "Address"
-msgstr "Адресі"
+msgstr "Адрес"
 
 #. 2BXUh
 #: TableWizard.xcu
@@ -1652,7 +1652,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "Address"
-msgstr "Адресі"
+msgstr "Адрес"
 
 #. DBVEv
 #: TableWizard.xcu
@@ -1692,7 +1692,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "PostalCode"
-msgstr "ПоштаИндексі"
+msgstr "ПоштИндекс"
 
 #. gVzBX
 #: TableWizard.xcu
@@ -1702,7 +1702,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "StateOrProvince"
-msgstr "ОблысАймақ"
+msgstr "ОблысНеАймақ"
 
 #. bCtze
 #: TableWizard.xcu
@@ -1722,7 +1722,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "CountryOrRegion"
-msgstr "Ел"
+msgstr "ЕлНеАймақ"
 
 #. yKEd8
 #: TableWizard.xcu
@@ -1732,7 +1732,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "CountryReg"
-msgstr "Ел"
+msgstr "ЕлАймақ"
 
 #. PRTbv
 #: TableWizard.xcu
@@ -1792,7 +1792,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "MobileNo"
-msgstr "ҰялыТелНөмірі"
+msgstr "ҰялыТелНөм"
 
 #. 8EQGZ
 #: TableWizard.xcu
@@ -1802,7 +1802,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "EmailAddress"
-msgstr "ЭлектрондыПоштаАдресі"
+msgstr "ЭлектрондықПоштаАдресі"
 
 #. vZWDN
 #: TableWizard.xcu
@@ -1872,7 +1872,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "DateUpdate"
-msgstr "ЖаңартуКүні"
+msgstr "ЖаңартКүні"
 
 #. Hp4rj
 #: TableWizard.xcu
@@ -1882,7 +1882,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "DateJoined"
-msgstr "ЖазылғанКүні"
+msgstr "ҚосылғанКүні"
 
 #. T5HPk
 #: TableWizard.xcu
@@ -1892,7 +1892,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "DateJoined"
-msgstr "ЖазылғанКүні"
+msgstr "ҚосылуКүні"
 
 #. fxgMF
 #: TableWizard.xcu
@@ -1902,7 +1902,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "MembershipStatus"
-msgstr "МүшелікДәрежесі"
+msgstr "МүшелікКүйі"
 
 #. gkefP
 #: TableWizard.xcu
@@ -1912,7 +1912,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "MemberStat"
-msgstr "МүшДәреж"
+msgstr "МүшКүйі"
 
 #. 6aNhJ
 #: TableWizard.xcu
@@ -1922,7 +1922,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "PledgeAmount"
-msgstr "КепілКөлемі"
+msgstr "КепілСомасы"
 
 #. BrLPP
 #: TableWizard.xcu
@@ -1932,7 +1932,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "PledgeAmnt"
-msgstr "КепілСомасы"
+msgstr "КепілСома"
 
 #. Apdz9
 #: TableWizard.xcu
@@ -1962,7 +1962,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "DuesAmount"
-msgstr "МүшеТөлСомасы"
+msgstr "МүшелікЖарнаСомасы"
 
 #. QxGp6
 #: TableWizard.xcu
@@ -1972,7 +1972,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "DuesAmount"
-msgstr "МүшеТөлСомасы"
+msgstr "ЖарнаСома"
 
 #. fzG4p
 #: TableWizard.xcu
@@ -1992,7 +1992,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "DuesPdDate"
-msgstr "МүшЖарТөлКүн"
+msgstr "ЖарнаКүні"
 
 #. SJrpn
 #: TableWizard.xcu
@@ -2042,7 +2042,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "Contacts"
-msgstr "Контакттар"
+msgstr "БайланысТұлғалары"
 
 #. Agmji
 #: TableWizard.xcu
@@ -2052,7 +2052,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "ContactID"
-msgstr "КонтактКоды"
+msgstr "БайланысТұлғасыныңКоды"
 
 #. 2TjmB
 #: TableWizard.xcu
@@ -2062,7 +2062,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "ContactID"
-msgstr "КонтактКоды"
+msgstr "БайлКоды"
 
 #. EMQyK
 #: TableWizard.xcu
@@ -2092,7 +2092,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "LastName"
-msgstr "Фамилия"
+msgstr "Тегі"
 
 #. px2EF
 #: TableWizard.xcu
@@ -2102,7 +2102,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "LastName"
-msgstr "Фамилия"
+msgstr "Тегі"
 
 #. dFGLe
 #: TableWizard.xcu
@@ -2132,7 +2132,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "Address"
-msgstr "Адресі"
+msgstr "Адрес"
 
 #. nvShe
 #: TableWizard.xcu
@@ -2142,7 +2142,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "Address"
-msgstr "Адресі"
+msgstr "Адрес"
 
 #. PCBxF
 #: TableWizard.xcu
@@ -2182,7 +2182,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "PostalCode"
-msgstr "ПоштаИндексі"
+msgstr "ПоштИндекс"
 
 #. AMJLh
 #: TableWizard.xcu
@@ -2192,7 +2192,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "StateOrProvince"
-msgstr "ОблысАймақ"
+msgstr "ОблысНеАймақ"
 
 #. FmUCY
 #: TableWizard.xcu
@@ -2212,7 +2212,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "CountryOrRegion"
-msgstr "Ел"
+msgstr "ЕлНеАймақ"
 
 #. JTFSE
 #: TableWizard.xcu
@@ -2222,7 +2222,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "CountryReg"
-msgstr "Ел"
+msgstr "ЕлАймақ"
 
 #. 2TV22
 #: TableWizard.xcu
@@ -2282,7 +2282,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "MobileNo"
-msgstr "ҰялыТелНөмірі"
+msgstr "ҰялыТелНөм"
 
 #. JjtjB
 #: TableWizard.xcu
@@ -2292,7 +2292,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "EmailAddress"
-msgstr "ЭлектрондыПоштаАдресі"
+msgstr "ЭлектрондықПоштаАдресі"
 
 #. dUmtu
 #: TableWizard.xcu
@@ -2352,7 +2352,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "ContactTypeID"
-msgstr "КонтактТүрініңКоды"
+msgstr "БайланысТұлғасыТүрініңКоды"
 
 #. PFBMW
 #: TableWizard.xcu
@@ -2362,7 +2362,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "CntctTypID"
-msgstr "КонтТүрКод"
+msgstr "БайлТүрКод"
 
 #. MG2BR
 #: TableWizard.xcu
@@ -2392,7 +2392,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "SpouseName"
-msgstr "ЖұбайыАЖ"
+msgstr "ЖұбайыныңАты"
 
 #. CjuGx
 #: TableWizard.xcu
@@ -2402,7 +2402,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "SpouseName"
-msgstr "ЖұбайыАЖ"
+msgstr "ЖұбайАты"
 
 #. PmKQg
 #: TableWizard.xcu
@@ -2412,7 +2412,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "SpousesInterests"
-msgstr "ЖұбайыҚызығушылықтары"
+msgstr "ЖұбайыныңҚызығушылықтары"
 
 #. VFubC
 #: TableWizard.xcu
@@ -2432,7 +2432,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "ContactsInterests"
-msgstr "КонтактҚызығушылықтары"
+msgstr "БайланысТұлғасыныңҚызығушылықтары"
 
 #. bAFJs
 #: TableWizard.xcu
@@ -2442,7 +2442,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "CntctInter"
-msgstr "КонтҚызығ"
+msgstr "БайлҚызығ"
 
 #. WHCBa
 #: TableWizard.xcu
@@ -2452,7 +2452,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "ChildrenNames"
-msgstr "БалаларАттары"
+msgstr "БалалардыңАттары"
 
 #. CqEcs
 #: TableWizard.xcu
@@ -2462,7 +2462,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "ChildName"
-msgstr "БалАттары"
+msgstr "БалаларАты"
 
 #. MoQe6
 #: TableWizard.xcu
@@ -2542,7 +2542,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "CompanyName"
-msgstr "КомпанияАты"
+msgstr "КомпанияАтауы"
 
 #. LtYAX
 #: TableWizard.xcu
@@ -2552,7 +2552,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "CompnyName"
-msgstr "КомпАты"
+msgstr "КомпАтауы"
 
 #. Cdh9H
 #: TableWizard.xcu
@@ -2582,7 +2582,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "LastName"
-msgstr "Фамилия"
+msgstr "Тегі"
 
 #. G5sBB
 #: TableWizard.xcu
@@ -2592,7 +2592,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "LastName"
-msgstr "Фамилия"
+msgstr "Тегі"
 
 #. xRtBz
 #: TableWizard.xcu
@@ -2622,7 +2622,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "Address"
-msgstr "Адресі"
+msgstr "Адрес"
 
 #. FNRE6
 #: TableWizard.xcu
@@ -2632,7 +2632,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "Address"
-msgstr "Адресі"
+msgstr "Адрес"
 
 #. EH4Ca
 #: TableWizard.xcu
@@ -2672,7 +2672,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "PostalCode"
-msgstr "ПоштаИндексі"
+msgstr "ПоштИндекс"
 
 #. BanEt
 #: TableWizard.xcu
@@ -2682,7 +2682,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "StateOrProvince"
-msgstr "ОблысАймақ"
+msgstr "ОблысНеАймақ"
 
 #. EzF6m
 #: TableWizard.xcu
@@ -2702,7 +2702,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "CountryOrRegion"
-msgstr "Ел"
+msgstr "ЕлНеАймақ"
 
 #. MCsgJ
 #: TableWizard.xcu
@@ -2712,7 +2712,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "CountryReg"
-msgstr "Ел"
+msgstr "ЕлАймақ"
 
 #. h9GMq
 #: TableWizard.xcu
@@ -2772,7 +2772,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "MobileNo"
-msgstr "ҰялыТелНөмірі"
+msgstr "ҰялыТелНөм"
 
 #. kBrTL
 #: TableWizard.xcu
@@ -2782,7 +2782,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "EmailAddress"
-msgstr "ЭлектрондыПоштаАдресі"
+msgstr "ЭлектрондықПоштаАдресі"
 
 #. KCCf2
 #: TableWizard.xcu
@@ -2852,7 +2852,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "EmployeeID"
-msgstr "ҚызметшіКоды"
+msgstr "ҚызметкерКоды"
 
 #. 8vszg
 #: TableWizard.xcu
@@ -2862,7 +2862,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "EmployeeID"
-msgstr "ҚызметшіКоды"
+msgstr "ҚызмКоды"
 
 #. X64YR
 #: TableWizard.xcu
@@ -2902,7 +2902,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "MiddleName"
-msgstr "ӘкесініңАты"
+msgstr "ӘкеАты"
 
 #. RCBHM
 #: TableWizard.xcu
@@ -2912,7 +2912,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "LastName"
-msgstr "Фамилия"
+msgstr "Тегі"
 
 #. vgGDB
 #: TableWizard.xcu
@@ -2922,7 +2922,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "LastName"
-msgstr "Фамилия"
+msgstr "Тегі"
 
 #. FeJAR
 #: TableWizard.xcu
@@ -2972,7 +2972,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "SocialSecurityNumber"
-msgstr "ЖСН"
+msgstr "ӘлеуметтікСақтандыруНөмірі"
 
 #. xXS3F
 #: TableWizard.xcu
@@ -2982,7 +2982,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "SocSecNo"
-msgstr "ИИН"
+msgstr "ӘлСақтНөм"
 
 #. bgGyq
 #: TableWizard.xcu
@@ -3012,7 +3012,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "EmailAddress"
-msgstr "ЭлектрондыПоштаАдресі"
+msgstr "ЭлектрондықПоштаАдресі"
 
 #. bWDH9
 #: TableWizard.xcu
@@ -3032,7 +3032,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "Extension"
-msgstr "ІшкіНөмері"
+msgstr "ІшкіНөмір"
 
 #. Uc9ba
 #: TableWizard.xcu
@@ -3042,7 +3042,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "Extension"
-msgstr "ІшкіНөмері"
+msgstr "ІшкіНөмір"
 
 #. CpEt6
 #: TableWizard.xcu
@@ -3052,7 +3052,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "Address"
-msgstr "Адресі"
+msgstr "Адрес"
 
 #. sD5vd
 #: TableWizard.xcu
@@ -3062,7 +3062,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "Address"
-msgstr "Адресі"
+msgstr "Адрес"
 
 #. CSboC
 #: TableWizard.xcu
@@ -3102,7 +3102,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "PostalCode"
-msgstr "ПоштаИндексі"
+msgstr "ПоштИндекс"
 
 #. EzmFt
 #: TableWizard.xcu
@@ -3112,7 +3112,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "StateOrProvince"
-msgstr "ОблысАймақ"
+msgstr "ОблысНеАймақ"
 
 #. BaA5m
 #: TableWizard.xcu
@@ -3132,7 +3132,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "CountryOrRegion"
-msgstr "Ел"
+msgstr "ЕлНеАймақ"
 
 #. NtxhJ
 #: TableWizard.xcu
@@ -3142,7 +3142,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "CountryReg"
-msgstr "Ел"
+msgstr "ЕлАймақ"
 
 #. VJN6T
 #: TableWizard.xcu
@@ -3202,7 +3202,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "MobileNo"
-msgstr "ҰялыТелНөмірі"
+msgstr "ҰялыТелНөм"
 
 #. BGoki
 #: TableWizard.xcu
@@ -3232,7 +3232,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "DateHired"
-msgstr "ЖұмысқаҚабКүні"
+msgstr "ЖұмысқаҚабылданғанКүні"
 
 #. eWU8R
 #: TableWizard.xcu
@@ -3242,7 +3242,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "DateHired"
-msgstr "ЖұмысқаҚабКүні"
+msgstr "ҚабылдКүні"
 
 #. xTA4A
 #: TableWizard.xcu
@@ -3272,7 +3272,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "Salary"
-msgstr "Жалақысы"
+msgstr "Жалақы"
 
 #. fCBB2
 #: TableWizard.xcu
@@ -3282,7 +3282,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "Salary"
-msgstr "Жалақысы"
+msgstr "Жалақы"
 
 #. tGEUq
 #: TableWizard.xcu
@@ -3292,7 +3292,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "BillingRate"
-msgstr "Бағаламалар"
+msgstr "ТөлемМөлшерлемесі"
 
 #. qHQ6b
 #: TableWizard.xcu
@@ -3302,7 +3302,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "BillngRate"
-msgstr "Бағаламалар"
+msgstr "ТөлМөлшер"
 
 #. 8GFSK
 #: TableWizard.xcu
@@ -3312,7 +3312,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "Deductions"
-msgstr "СалықтықШегерімдер"
+msgstr "Шегерімдер"
 
 #. bS63y
 #: TableWizard.xcu
@@ -3322,7 +3322,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "Deductions"
-msgstr "СалықтықШегерімдер"
+msgstr "Шегерімдер"
 
 #. coxFD
 #: TableWizard.xcu
@@ -3332,7 +3332,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "SupervisorID"
-msgstr "БақылаушыКоды"
+msgstr "БасшыКоды"
 
 #. 4LrRF
 #: TableWizard.xcu
@@ -3342,7 +3342,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "SupervisID"
-msgstr "БақылаушКоды"
+msgstr "БасшыКоды"
 
 #. AUEEe
 #: TableWizard.xcu
@@ -3352,7 +3352,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "SpouseName"
-msgstr "ЖұбайыАЖ"
+msgstr "ЖұбайыныңАты"
 
 #. eEDFP
 #: TableWizard.xcu
@@ -3362,7 +3362,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "SpouseName"
-msgstr "ЖұбайыАЖ"
+msgstr "ЖұбайАты"
 
 #. xBGLG
 #: TableWizard.xcu
@@ -3372,7 +3372,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "OfficeLocation"
-msgstr "КеңсеОрналасуы"
+msgstr "КеңсеніңОрналасуы"
 
 #. gCEBW
 #: TableWizard.xcu
@@ -3452,7 +3452,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "OrderID"
-msgstr "ТапсырысКоды"
+msgstr "ТапсКоды"
 
 #. q2P5m
 #: TableWizard.xcu
@@ -3482,7 +3482,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "EmployeeID"
-msgstr "ҚызметшіКоды"
+msgstr "ҚызметкерКоды"
 
 #. QLAjH
 #: TableWizard.xcu
@@ -3492,7 +3492,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "EmployeeID"
-msgstr "ҚызметшіКоды"
+msgstr "ҚызмКоды"
 
 #. hDFA3
 #: TableWizard.xcu
@@ -3512,7 +3512,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "OrderDate"
-msgstr "ТапсырысКүні"
+msgstr "ТапсКүні"
 
 #. 59RAz
 #: TableWizard.xcu
@@ -3522,7 +3522,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "PurchaseOrderNumber"
-msgstr "ТапсырысНөмірі"
+msgstr "СатыпАлуТапсырысыныңНөмірі"
 
 #. pmtBC
 #: TableWizard.xcu
@@ -3542,7 +3542,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "RequiredByDate"
-msgstr "КерекКүні"
+msgstr "ҚажетКүні"
 
 #. 3G86K
 #: TableWizard.xcu
@@ -3552,7 +3552,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "RequirDate"
-msgstr "КерекКүн"
+msgstr "ҚажетКүн"
 
 #. 8hDN3
 #: TableWizard.xcu
@@ -3562,7 +3562,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "PromisedByDate"
-msgstr "УәделескенКүні"
+msgstr "УәдеЕтілгенКүн"
 
 #. mGe99
 #: TableWizard.xcu
@@ -3582,7 +3582,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "ShipName"
-msgstr "ЖеткізуАты"
+msgstr "АлушыныңАты"
 
 #. bs2Bn
 #: TableWizard.xcu
@@ -3592,7 +3592,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "ShipName"
-msgstr "ЖеткізуАты"
+msgstr "АлушыАты"
 
 #. A4S24
 #: TableWizard.xcu
@@ -3632,7 +3632,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "ShipCity"
-msgstr "ЖеткізуҚаласы"
+msgstr "ЖеткҚала"
 
 #. ChHem
 #: TableWizard.xcu
@@ -3642,7 +3642,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "ShipStateOrProvince"
-msgstr "ЖеткізуОблысНеАймағы"
+msgstr "ЖеткізуОблысыНеАймағы"
 
 #. h96Fc
 #: TableWizard.xcu
@@ -3662,7 +3662,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "ShipPostalCode"
-msgstr "ЖеткізуПоштаКоды"
+msgstr "ЖеткізуПоштаИндексі"
 
 #. RxAGo
 #: TableWizard.xcu
@@ -3672,7 +3672,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "ShipPostlC"
-msgstr "ЖеткПоштКод"
+msgstr "ЖеткПИнд"
 
 #. karSM
 #: TableWizard.xcu
@@ -3682,7 +3682,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "ShipCountryOrRegion"
-msgstr "ЖеткізуЕлі"
+msgstr "ЖеткізуЕліНеАймағы"
 
 #. u2r5G
 #: TableWizard.xcu
@@ -3692,7 +3692,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "ShipCouReg"
-msgstr "ЖеткЕл"
+msgstr "ЖеткЕлАйм"
 
 #. PFjX4
 #: TableWizard.xcu
@@ -3722,7 +3722,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "ShipDate"
-msgstr "ЖеткКүні"
+msgstr "ЖөнелтуКүні"
 
 #. UPjpD
 #: TableWizard.xcu
@@ -3732,7 +3732,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "ShipDate"
-msgstr "ЖеткКүні"
+msgstr "ЖөнелтКүні"
 
 #. o5MH8
 #: TableWizard.xcu
@@ -3742,7 +3742,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "ShippingMethodID"
-msgstr "ЖеткізуӘдісКоды"
+msgstr "ЖеткізуӘдісініңКоды"
 
 #. kMCzA
 #: TableWizard.xcu
@@ -3772,7 +3772,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "FreightCharge"
-msgstr "ЖеткізуҚұны"
+msgstr "ЖеткҚұны"
 
 #. FE5wE
 #: TableWizard.xcu
@@ -3782,7 +3782,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "SalesTaxRate"
-msgstr "СатуданСалықӨлшемі"
+msgstr "СатуСалығыныңМөлшерлемесі"
 
 #. KBygT
 #: TableWizard.xcu
@@ -3792,7 +3792,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "SalesTaxRt"
-msgstr "СатСалӨлш"
+msgstr "СатСалМөлш"
 
 #. 3wUgs
 #: TableWizard.xcu
@@ -3842,7 +3842,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "OrderID"
-msgstr "ТапсырысКоды"
+msgstr "ТапсКоды"
 
 #. PKEYD
 #: TableWizard.xcu
@@ -3882,7 +3882,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "DateSold"
-msgstr "СатылғанКүні"
+msgstr "СатуКүні"
 
 #. yAv7W
 #: TableWizard.xcu
@@ -3952,7 +3952,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "SalePrice"
-msgstr "Бағасы"
+msgstr "СатуБағасы"
 
 #. 4SLN8
 #: TableWizard.xcu
@@ -3962,7 +3962,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "SalePrice"
-msgstr "Бағасы"
+msgstr "СатуБағасы"
 
 #. qTtxh
 #: TableWizard.xcu
@@ -3972,7 +3972,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "SalesTax"
-msgstr "СатуданСалық"
+msgstr "СатуСалығы"
 
 #. AKELU
 #: TableWizard.xcu
@@ -3982,7 +3982,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "SalesTax"
-msgstr "СатуданСалық"
+msgstr "СатуСалығы"
 
 #. uP8db
 #: TableWizard.xcu
@@ -3992,7 +3992,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "LineTotal"
-msgstr "Барлығы"
+msgstr "ЖолЖиыны"
 
 #. gmxro
 #: TableWizard.xcu
@@ -4002,7 +4002,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "LineTotal"
-msgstr "Барлығы"
+msgstr "ЖолЖиыны"
 
 #. guVjD
 #: TableWizard.xcu
@@ -4062,7 +4062,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "WorkorderID"
-msgstr "ТапсырысКоды"
+msgstr "ЖұмысТапсырысыныңКоды"
 
 #. sFych
 #: TableWizard.xcu
@@ -4072,7 +4072,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "WorkordrID"
-msgstr "ТапсКод"
+msgstr "ЖұмТапсКод"
 
 #. BWEeR
 #: TableWizard.xcu
@@ -4092,7 +4092,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "OrderID"
-msgstr "ТапсырысКоды"
+msgstr "ТапсКоды"
 
 #. QKkGL
 #: TableWizard.xcu
@@ -4112,7 +4112,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "ReservID"
-msgstr "БрондауКоды"
+msgstr "БронКоды"
 
 #. tCUDF
 #: TableWizard.xcu
@@ -4262,7 +4262,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "CreditCardType"
-msgstr "НесиеКарточкасыныңТүрі"
+msgstr "НесиеКартасыныңТүрі"
 
 #. GzXDo
 #: TableWizard.xcu
@@ -4272,7 +4272,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "CCardType"
-msgstr "НесиеКартТүр"
+msgstr "КартТүрі"
 
 #. 9gvJG
 #: TableWizard.xcu
@@ -4282,7 +4282,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "CreditCardNumber"
-msgstr "НесиеКарточкасыныңНөмірі"
+msgstr "НесиеКартасыныңНөмірі"
 
 #. bz2Tw
 #: TableWizard.xcu
@@ -4292,7 +4292,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "CCardNo"
-msgstr "НесиеКартНөм"
+msgstr "КартНөм"
 
 #. cPBML
 #: TableWizard.xcu
@@ -4302,7 +4302,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "Cardholder"
-msgstr "Иесі"
+msgstr "КартаИесі"
 
 #. CFCKU
 #: TableWizard.xcu
@@ -4312,7 +4312,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "Cardholder"
-msgstr "Иесі"
+msgstr "КартаИесі"
 
 #. 3PcBx
 #: TableWizard.xcu
@@ -4322,7 +4322,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "CreditCardExpDate"
-msgstr "НесиеКарточкасыныңЖұмысІстеуМерзімі"
+msgstr "НесиеКартасыныңЖарамдылықМерзімі"
 
 #. DrVXU
 #: TableWizard.xcu
@@ -4332,7 +4332,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "CCExpDate"
-msgstr "НесКартЖұмІсМерз"
+msgstr "КартМерз"
 
 #. rJ97T
 #: TableWizard.xcu
@@ -4342,7 +4342,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "CreditCardAuthorizationNumber"
-msgstr "НесКартАвтКод"
+msgstr "НесиеКартасыныңАвторизацияНөмірі"
 
 #. JQonv
 #: TableWizard.xcu
@@ -4352,7 +4352,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "CCAuthorNo"
-msgstr "НесиеКарточкасыныңКоды"
+msgstr "КартАвтНөм"
 
 #. BWm6D
 #: TableWizard.xcu
@@ -4362,7 +4362,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "PaymentTerms"
-msgstr "ТөлеуШарттары"
+msgstr "ТөлемШарттары"
 
 #. xJJBA
 #: TableWizard.xcu
@@ -4372,7 +4372,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "PaymntTerm"
-msgstr "ТөлеуШарт"
+msgstr "ТөлемШарт"
 
 #. w3BHM
 #: TableWizard.xcu
@@ -4472,7 +4472,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "EmployeeID"
-msgstr "ҚызметшіКоды"
+msgstr "ҚызметкерКоды"
 
 #. GUiNL
 #: TableWizard.xcu
@@ -4482,7 +4482,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "EmployeeID"
-msgstr "ҚызметшіКоды"
+msgstr "ҚызмКоды"
 
 #. GCon7
 #: TableWizard.xcu
@@ -4502,7 +4502,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "DeliveryID"
-msgstr "ЖеткізуКоды"
+msgstr "ЖеткКоды"
 
 #. FGTGT
 #: TableWizard.xcu
@@ -4512,7 +4512,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "Status"
-msgstr "Қалып-күйі"
+msgstr "Күйі"
 
 #. nNLGC
 #: TableWizard.xcu
@@ -4522,7 +4522,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "Status"
-msgstr "Қалып-күйі"
+msgstr "Күйі"
 
 #. p64AT
 #: TableWizard.xcu
@@ -4572,7 +4572,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "ShipDate"
-msgstr "ЖеткКүні"
+msgstr "ЖөнелтуКүні"
 
 #. UR4cM
 #: TableWizard.xcu
@@ -4582,7 +4582,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "ShipDate"
-msgstr "ЖеткКүні"
+msgstr "ЖөнелтКүні"
 
 #. QGS9G
 #: TableWizard.xcu
@@ -4592,7 +4592,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "ShippedTo"
-msgstr "ҚайдаЖеткізілген"
+msgstr "ЖеткізуОрны"
 
 #. o4DBh
 #: TableWizard.xcu
@@ -4602,7 +4602,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "ShippedTo"
-msgstr "ҚайдаЖеткізілген"
+msgstr "ЖеткОрны"
 
 #. WAARk
 #: TableWizard.xcu
@@ -4612,7 +4612,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "ShippedVia"
-msgstr "АрқылыЖеткізілген"
+msgstr "ЖеткізуТәсілі"
 
 #. oGrmR
 #: TableWizard.xcu
@@ -4622,7 +4622,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "ShippedVia"
-msgstr "АрқылыЖеткізілген"
+msgstr "ЖеткТәсілі"
 
 #. hVjqe
 #: TableWizard.xcu
@@ -4732,7 +4732,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "OrderID"
-msgstr "ТапсырысКоды"
+msgstr "ТапсКоды"
 
 #. UECWE
 #: TableWizard.xcu
@@ -4822,7 +4822,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "PaymentTerms"
-msgstr "ТөлеуШарттары"
+msgstr "ТөлемШарттары"
 
 #. vkiyA
 #: TableWizard.xcu
@@ -4832,7 +4832,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "PaymntTerm"
-msgstr "ТөлеуШарт"
+msgstr "ТөлемШарт"
 
 #. GkSif
 #: TableWizard.xcu
@@ -4872,7 +4872,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "ProjectName"
-msgstr "ЖобаАты"
+msgstr "ЖобаАтауы"
 
 #. cEBrY
 #: TableWizard.xcu
@@ -4882,7 +4882,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "ProjctName"
-msgstr "ЖобаАт"
+msgstr "ЖобаАтауы"
 
 #. GQFCj
 #: TableWizard.xcu
@@ -4932,7 +4932,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "PurchaseOrderNumber"
-msgstr "ТапсырысНөмірі"
+msgstr "СатыпАлуТапсырысыныңНөмірі"
 
 #. 2kZB7
 #: TableWizard.xcu
@@ -4972,7 +4972,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "EmployeeID"
-msgstr "ҚызметшіКоды"
+msgstr "ҚызметкерКоды"
 
 #. TRBwM
 #: TableWizard.xcu
@@ -4982,7 +4982,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "EmployeeID"
-msgstr "ҚызметшіКоды"
+msgstr "ҚызмКоды"
 
 #. NYjdp
 #: TableWizard.xcu
@@ -5002,7 +5002,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "BeginDate"
-msgstr "БасталуКүні"
+msgstr "БастауКүні"
 
 #. wasjb
 #: TableWizard.xcu
@@ -5022,7 +5022,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "EndDate"
-msgstr "АяқталуКүні"
+msgstr "АяқтауКүні"
 
 #. 5ieWG
 #: TableWizard.xcu
@@ -5122,7 +5122,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "EmployeeID"
-msgstr "ҚызметшіКоды"
+msgstr "ҚызметкерКоды"
 
 #. yYMpW
 #: TableWizard.xcu
@@ -5132,7 +5132,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "EmployeeID"
-msgstr "ҚызметшіКоды"
+msgstr "ҚызмКоды"
 
 #. 8GguN
 #: TableWizard.xcu
@@ -5142,7 +5142,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "Status"
-msgstr "Қалып-күйі"
+msgstr "Күйі"
 
 #. 6UGSd
 #: TableWizard.xcu
@@ -5152,7 +5152,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "Status"
-msgstr "Қалып-күйі"
+msgstr "Күйі"
 
 #. McAcy
 #: TableWizard.xcu
@@ -5192,7 +5192,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "BeginDate"
-msgstr "БасталуКүні"
+msgstr "БастауКүні"
 
 #. XVAwB
 #: TableWizard.xcu
@@ -5212,7 +5212,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "BeginTime"
-msgstr "БасталуУақыты"
+msgstr "БастауУақ"
 
 #. JFCaL
 #: TableWizard.xcu
@@ -5232,7 +5232,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "EndDate"
-msgstr "АяқталуКүні"
+msgstr "АяқтауКүні"
 
 #. kzZuz
 #: TableWizard.xcu
@@ -5252,7 +5252,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "EndTime"
-msgstr "АяқталуУақыты"
+msgstr "АяқтауУақ"
 
 #. b49AB
 #: TableWizard.xcu
@@ -5262,7 +5262,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "RequiredStaffing"
-msgstr "КерекҚызметкерлер"
+msgstr "ҚажеттіҚызметкерлер"
 
 #. FwAjV
 #: TableWizard.xcu
@@ -5272,7 +5272,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "ReqStaffng"
-msgstr "КерекҚызметкерлер"
+msgstr "ҚажҚызм"
 
 #. osBZr
 #: TableWizard.xcu
@@ -5302,7 +5302,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "AvailableSpaces"
-msgstr "ҚолжетерлікОрындар"
+msgstr "БосОрындар"
 
 #. tohod
 #: TableWizard.xcu
@@ -5312,7 +5312,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "AvailSpace"
-msgstr "ҚолжОрынд"
+msgstr "БосОрын"
 
 #. YqzGU
 #: TableWizard.xcu
@@ -5322,7 +5322,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "CostPerPerson"
-msgstr "ҚызметкерлерҚұны"
+msgstr "БірАдамғаШаққандағыҚұн"
 
 #. ZMA5E
 #: TableWizard.xcu
@@ -5332,7 +5332,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "CostPPersn"
-msgstr "ҚызметҚұн"
+msgstr "АдамғаСома"
 
 #. EERhB
 #: TableWizard.xcu
@@ -5362,7 +5362,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "Reservations"
-msgstr "Брондау"
+msgstr "Брондаулар"
 
 #. nM5dR
 #: TableWizard.xcu
@@ -5382,7 +5382,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "ReservID"
-msgstr "БрондауКоды"
+msgstr "БронКоды"
 
 #. xy5y9
 #: TableWizard.xcu
@@ -5432,7 +5432,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "EmployeeID"
-msgstr "ҚызметшіКоды"
+msgstr "ҚызметкерКоды"
 
 #. 8CEY2
 #: TableWizard.xcu
@@ -5442,7 +5442,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "EmployeeID"
-msgstr "ҚызметшіКоды"
+msgstr "ҚызмКоды"
 
 #. F3yn7
 #: TableWizard.xcu
@@ -5512,7 +5512,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "DepositDue"
-msgstr "ДепозитМерзімі"
+msgstr "ТөленетінКепілақы"
 
 #. wCek2
 #: TableWizard.xcu
@@ -5522,7 +5522,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "DepositDue"
-msgstr "ДепозитМерзімі"
+msgstr "Кепілақы"
 
 #. Bs7ax
 #: TableWizard.xcu
@@ -5532,7 +5532,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "TotalDue"
-msgstr "ЖалпыМерзім"
+msgstr "ЖалпыТөленетінСома"
 
 #. WFFSu
 #: TableWizard.xcu
@@ -5542,7 +5542,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "TotalDue"
-msgstr "ЖалпыМерзім"
+msgstr "ТөленерСом"
 
 #. kHdp4
 #: TableWizard.xcu
@@ -5562,7 +5562,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "AmountPaid"
-msgstr "ТөленгенСома"
+msgstr "ТөленСома"
 
 #. rFWGE
 #: TableWizard.xcu
@@ -5612,7 +5612,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "TimeBilled"
-msgstr "ТөленетінСағаттар"
+msgstr "ШотқаЕнгізілгенСағаттар"
 
 #. e5KFa
 #: TableWizard.xcu
@@ -5622,7 +5622,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "TimeBilledID"
-msgstr "ТөленетінСағаттарКоды"
+msgstr "ШоттағыСағаттарКоды"
 
 #. 7Adaz
 #: TableWizard.xcu
@@ -5632,7 +5632,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "TimeBillID"
-msgstr "ТөленСағКод"
+msgstr "ШотСағКод"
 
 #. 4F462
 #: TableWizard.xcu
@@ -5682,7 +5682,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "EmployeeID"
-msgstr "ҚызметшіКоды"
+msgstr "ҚызметкерКоды"
 
 #. BP9NC
 #: TableWizard.xcu
@@ -5692,7 +5692,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "EmployeeID"
-msgstr "ҚызметшіКоды"
+msgstr "ҚызмКоды"
 
 #. fhXCK
 #: TableWizard.xcu
@@ -5792,7 +5792,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "ExpenseID"
-msgstr "ШығындарКоды"
+msgstr "ШығынКоды"
 
 #. REMMM
 #: TableWizard.xcu
@@ -5802,7 +5802,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "ExpenseID"
-msgstr "ШығындарКоды"
+msgstr "ШығынКоды"
 
 #. Ha7i7
 #: TableWizard.xcu
@@ -5852,7 +5852,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "EmployeeID"
-msgstr "ҚызметшіКоды"
+msgstr "ҚызметкерКоды"
 
 #. E6DFG
 #: TableWizard.xcu
@@ -5862,7 +5862,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "EmployeeID"
-msgstr "ҚызметшіКоды"
+msgstr "ҚызмКоды"
 
 #. SZSmh
 #: TableWizard.xcu
@@ -5882,7 +5882,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "DatePurchd"
-msgstr "ТапсырысКүні"
+msgstr "СатыпАлКүн"
 
 #. CJJ3F
 #: TableWizard.xcu
@@ -6012,7 +6012,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "DeliveryID"
-msgstr "ЖеткізуКоды"
+msgstr "ЖеткКоды"
 
 #. CTMiG
 #: TableWizard.xcu
@@ -6052,7 +6052,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "OrderID"
-msgstr "ТапсырысКоды"
+msgstr "ТапсКоды"
 
 #. wKFDd
 #: TableWizard.xcu
@@ -6062,7 +6062,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "EmployeeID"
-msgstr "ҚызметшіКоды"
+msgstr "ҚызметкерКоды"
 
 #. EHv3m
 #: TableWizard.xcu
@@ -6072,7 +6072,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "EmployeeID"
-msgstr "ҚызметшіКоды"
+msgstr "ҚызмКоды"
 
 #. HMwwM
 #: TableWizard.xcu
@@ -6082,7 +6082,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "ShippedFrom"
-msgstr "ҚайданЖеткізілген"
+msgstr "ЖөнелтуОрны"
 
 #. qZYJG
 #: TableWizard.xcu
@@ -6092,7 +6092,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "ShippedFrm"
-msgstr "ҚайдЖетк"
+msgstr "ЖөнелтОрн"
 
 #. 7PPEM
 #: TableWizard.xcu
@@ -6102,7 +6102,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "ShippedVia"
-msgstr "АрқылыЖеткізілген"
+msgstr "ЖеткізуТәсілі"
 
 #. gtnfp
 #: TableWizard.xcu
@@ -6112,7 +6112,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "ShippedVia"
-msgstr "АрқылыЖеткізілген"
+msgstr "ЖеткТәсілі"
 
 #. gtCDV
 #: TableWizard.xcu
@@ -6142,7 +6142,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "ShipDate"
-msgstr "ЖеткКүні"
+msgstr "ЖөнелтуКүні"
 
 #. 6EjRr
 #: TableWizard.xcu
@@ -6152,7 +6152,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "ShipDate"
-msgstr "ЖеткКүні"
+msgstr "ЖөнелтКүні"
 
 #. 9B5q9
 #: TableWizard.xcu
@@ -6162,7 +6162,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "ShipperPhoneNumber"
-msgstr "ЖеткізгішТелНөмірі"
+msgstr "ТасымалдаушыныңТелефонНөмірі"
 
 #. BgxzD
 #: TableWizard.xcu
@@ -6172,7 +6172,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "ShipPhonNo"
-msgstr "ЖеткТелНөм"
+msgstr "ТасымТел"
 
 #. 68i3B
 #: TableWizard.xcu
@@ -6182,7 +6182,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "DestinationAddress"
-msgstr "МақсатАдресі"
+msgstr "ЖеткізуАдресі"
 
 #. 3rkj7
 #: TableWizard.xcu
@@ -6192,7 +6192,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "DestAddres"
-msgstr "МақсатАдр"
+msgstr "ЖеткізАдр"
 
 #. nNvQC
 #: TableWizard.xcu
@@ -6202,7 +6202,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "DestinationCity"
-msgstr "МақсатҚаласы"
+msgstr "ЖеткізуҚаласы"
 
 #. Efxpf
 #: TableWizard.xcu
@@ -6212,7 +6212,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "DestinCity"
-msgstr "МақсатҚал"
+msgstr "ЖеткҚала"
 
 #. DACJL
 #: TableWizard.xcu
@@ -6222,7 +6222,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "DestinationStateProvince"
-msgstr "МақсатОблысы"
+msgstr "ЖеткізуОблысыНеАймағы"
 
 #. uLVeW
 #: TableWizard.xcu
@@ -6232,7 +6232,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "DestStaPro"
-msgstr "МақсатОбл"
+msgstr "ЖеткАйм"
 
 #. aiGn2
 #: TableWizard.xcu
@@ -6242,7 +6242,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "DestinationPostalCode"
-msgstr "МақсатПошталықКоды"
+msgstr "ЖеткізуПоштаИндексі"
 
 #. tpdoP
 #: TableWizard.xcu
@@ -6252,7 +6252,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "DestPstCde"
-msgstr "МақсатПоштКод"
+msgstr "ЖеткПИнд"
 
 #. AmFFD
 #: TableWizard.xcu
@@ -6262,7 +6262,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "DestinationCountryRegion"
-msgstr "МақсатЕлі"
+msgstr "ЖеткізуЕліНеАймағы"
 
 #. N53eE
 #: TableWizard.xcu
@@ -6272,7 +6272,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "DestCouReg"
-msgstr "МақсатЕлі"
+msgstr "ЖеткЕлАйм"
 
 #. RA6nc
 #: TableWizard.xcu
@@ -6322,7 +6322,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "CurrentLocation"
-msgstr "АғымдағыОрналасу"
+msgstr "ҚазіргіОрны"
 
 #. BzFAL
 #: TableWizard.xcu
@@ -6332,7 +6332,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "CurrLocatn"
-msgstr "АғымОрналас"
+msgstr "ҚазірОрны"
 
 #. 5FHB5
 #: TableWizard.xcu
@@ -6352,7 +6352,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "PackDimens"
-msgstr "ОрамаӨлшемд"
+msgstr "ОрамӨлшем"
 
 #. yLeMB
 #: TableWizard.xcu
@@ -6382,7 +6382,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "PickUpLocation"
-msgstr "ҚабылдауОрны"
+msgstr "АлыпКетуОрны"
 
 #. KTNjn
 #: TableWizard.xcu
@@ -6392,7 +6392,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "PickUpLoca"
-msgstr "ҚабОрн"
+msgstr "АлуОрны"
 
 #. BCGvd
 #: TableWizard.xcu
@@ -6402,7 +6402,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "PickUpDate"
-msgstr "ҚабылдауКүні"
+msgstr "АлыпКетуКүні"
 
 #. FnXPa
 #: TableWizard.xcu
@@ -6412,7 +6412,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "PickUpDate"
-msgstr "ҚабылдауКүні"
+msgstr "АлуКүні"
 
 #. 7hGTZ
 #: TableWizard.xcu
@@ -6422,7 +6422,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "PickUpTime"
-msgstr "ҚабылдауУақыты"
+msgstr "АлыпКетуУақыты"
 
 #. 4ECje
 #: TableWizard.xcu
@@ -6432,7 +6432,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "PickUpTime"
-msgstr "ҚабылдауУақыты"
+msgstr "АлуУақыты"
 
 #. UPcJS
 #: TableWizard.xcu
@@ -6442,7 +6442,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "ReceivedBy"
-msgstr "КімҚабылдаған"
+msgstr "ҚабылдағанАдам"
 
 #. UykAG
 #: TableWizard.xcu
@@ -6452,7 +6452,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "ReceivedBy"
-msgstr "КімҚабылдаған"
+msgstr "Қабылдаған"
 
 #. y797L
 #: TableWizard.xcu
@@ -6542,7 +6542,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "Descrption"
-msgstr "Сипаттамасы"
+msgstr "Сипаттама"
 
 #. W8DNS
 #: TableWizard.xcu
@@ -6552,7 +6552,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "EmployeeID"
-msgstr "ҚызметшіКоды"
+msgstr "ҚызметкерКоды"
 
 #. CbGBe
 #: TableWizard.xcu
@@ -6562,7 +6562,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "EmployeeID"
-msgstr "ҚызметшіКоды"
+msgstr "ҚызмКоды"
 
 #. nuEpr
 #: TableWizard.xcu
@@ -6582,7 +6582,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "AssetCatID"
-msgstr "АктивСанатКод"
+msgstr "АкСанатКод"
 
 #. gxEFU
 #: TableWizard.xcu
@@ -6642,7 +6642,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "VendorID"
-msgstr "ЖеткізушіКоды"
+msgstr "ЖеткізКод"
 
 #. GzzDH
 #: TableWizard.xcu
@@ -6652,7 +6652,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "Make"
-msgstr "Бұйым"
+msgstr "Өндіруші"
 
 #. CF8fM
 #: TableWizard.xcu
@@ -6662,7 +6662,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "Make"
-msgstr "Бұйым"
+msgstr "Өндіруші"
 
 #. 5CRhe
 #: TableWizard.xcu
@@ -6702,7 +6702,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "ModelNo"
-msgstr "МодельНөмірі"
+msgstr "МодельНөм"
 
 #. ZuEzX
 #: TableWizard.xcu
@@ -6722,7 +6722,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "SerialNo"
-msgstr "СериялықНөм"
+msgstr "СерияНөм"
 
 #. TL43f
 #: TableWizard.xcu
@@ -6752,7 +6752,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "DateAcquired"
-msgstr "СатыпАлынғанКүні"
+msgstr "АлынғанКүні"
 
 #. 3NJUQ
 #: TableWizard.xcu
@@ -6762,7 +6762,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "DateAcquir"
-msgstr "СатыпАлынғКүні"
+msgstr "АлуКүні"
 
 #. bxEAA
 #: TableWizard.xcu
@@ -6782,7 +6782,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "DateSold"
-msgstr "СатылғанКүні"
+msgstr "СатуКүні"
 
 #. yEJDv
 #: TableWizard.xcu
@@ -6792,7 +6792,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "PurchasePrice"
-msgstr "СатыпАлынғанБағасы"
+msgstr "СатыпАлуБағасы"
 
 #. 8jaGC
 #: TableWizard.xcu
@@ -6802,7 +6802,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "PurchPrice"
-msgstr "СатыпАлынғБағ"
+msgstr "СатАлуБағ"
 
 #. bzZHg
 #: TableWizard.xcu
@@ -6852,7 +6852,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "SalvageValue"
-msgstr "ТаратылуҚұны"
+msgstr "ҚалдықҚұн"
 
 #. QhaAR
 #: TableWizard.xcu
@@ -6862,7 +6862,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "SalvageVal"
-msgstr "ТаратҚұны"
+msgstr "ҚалдҚұн"
 
 #. FX6g8
 #: TableWizard.xcu
@@ -6892,7 +6892,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "Comments"
-msgstr "Түсіндірмелер"
+msgstr "Түсініктемелер"
 
 #. dCGLA
 #: TableWizard.xcu
@@ -6902,7 +6902,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "Comments"
-msgstr "Түсіндірмелер"
+msgstr "Түсінікт"
 
 #. SzUKR
 #: TableWizard.xcu
@@ -6922,7 +6922,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "NtSchMaint"
-msgstr "КелЖоспҚызмКөрс"
+msgstr "ҚызметКезі"
 
 #. JiCGL
 #: TableWizard.xcu
@@ -7032,7 +7032,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "Descrption"
-msgstr "Сипаттамасы"
+msgstr "Сипаттама"
 
 #. SvcHD
 #: TableWizard.xcu
@@ -7072,7 +7072,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "AccountID"
-msgstr "ЕсепшотКоды"
+msgstr "ШотКоды"
 
 #. fnSkE
 #: TableWizard.xcu
@@ -7082,7 +7082,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "ReferenceNumber"
-msgstr "ҚұжатШифры"
+msgstr "ҚұжатНөмірі"
 
 #. U45tA
 #: TableWizard.xcu
@@ -7092,7 +7092,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "RefrenceNo"
-msgstr "ҚұжШифр"
+msgstr "ҚұжНөм"
 
 #. UT4CX
 #: TableWizard.xcu
@@ -7122,7 +7122,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "WithdrawalAmount"
-msgstr "АлынуСомасы"
+msgstr "АлынғанСома"
 
 #. rGAPK
 #: TableWizard.xcu
@@ -7142,7 +7142,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "DepositAmount"
-msgstr "КепілСомасы"
+msgstr "СалынғанСома"
 
 #. LApEv
 #: TableWizard.xcu
@@ -7152,7 +7152,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "DepositAmt"
-msgstr "КепілСом"
+msgstr "СалымСома"
 
 #. 57dW9
 #: TableWizard.xcu
@@ -7162,7 +7162,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "InterestEarned"
-msgstr "ТабысПайыздары"
+msgstr "АлынғанПайыз"
 
 #. Ag7rr
 #: TableWizard.xcu
@@ -7172,7 +7172,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "IntrstEarn"
-msgstr "ТабысПайыз"
+msgstr "АлынғПайыз"
 
 #. XcjBK
 #: TableWizard.xcu
@@ -7192,7 +7192,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "BuySellDat"
-msgstr "СатАлСатКүн"
+msgstr "АлСатКүні"
 
 #. CwxEP
 #: TableWizard.xcu
@@ -7212,7 +7212,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "BuySellPrc"
-msgstr "СатАлСатБағ"
+msgstr "АлСатБаға"
 
 #. ZCFif
 #: TableWizard.xcu
@@ -7242,7 +7242,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "Taxable"
-msgstr "СалықАлынатын"
+msgstr "СалықСалынатын"
 
 #. FPVLK
 #: TableWizard.xcu
@@ -7252,7 +7252,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "Taxable"
-msgstr "СалықАлынатын"
+msgstr "Салықты"
 
 #. MAeFN
 #: TableWizard.xcu
@@ -7302,7 +7302,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "TaskID"
-msgstr "ТапсырмаКоды"
+msgstr "ТапсКоды"
 
 #. fXrDb
 #: TableWizard.xcu
@@ -7322,7 +7322,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "Descrption"
-msgstr "Сипаттамасы"
+msgstr "Сипаттама"
 
 #. JFfXA
 #: TableWizard.xcu
@@ -7332,7 +7332,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "StartDate"
-msgstr "БастауКүні"
+msgstr "БасталуКүні"
 
 #. kcZoK
 #: TableWizard.xcu
@@ -7362,7 +7362,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "EndDate"
-msgstr "АяқталуКүні"
+msgstr "АяқтауКүні"
 
 #. A64yh
 #: TableWizard.xcu
@@ -7392,7 +7392,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "EmployeesTasks"
-msgstr "ҚызметкерлерТапсырмалары"
+msgstr "ҚызметкерлердіңТапсырмалары"
 
 #. 8QoH2
 #: TableWizard.xcu
@@ -7402,7 +7402,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "EmployeeTaskID"
-msgstr "ҚызметкерлерТапсырмаларыныңКоды"
+msgstr "ҚызметкерТапсырмасыныңКоды"
 
 #. PCawS
 #: TableWizard.xcu
@@ -7412,7 +7412,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "EmplTaskID"
-msgstr "ҚызмТапсКод"
+msgstr "ҚызмТапКод"
 
 #. MMaRL
 #: TableWizard.xcu
@@ -7422,7 +7422,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "EmployeeID"
-msgstr "ҚызметшіКоды"
+msgstr "ҚызметкерКоды"
 
 #. iHRDD
 #: TableWizard.xcu
@@ -7432,7 +7432,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "EmployeeID"
-msgstr "ҚызметшіКоды"
+msgstr "ҚызмКоды"
 
 #. x83gG
 #: TableWizard.xcu
@@ -7452,7 +7452,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "TaskID"
-msgstr "ТапсырмаКоды"
+msgstr "ТапсКоды"
 
 #. TvG6D
 #: TableWizard.xcu
@@ -7572,7 +7572,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "LastName"
-msgstr "Фамилия"
+msgstr "Тегі"
 
 #. hyxKi
 #: TableWizard.xcu
@@ -7582,7 +7582,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "LastName"
-msgstr "Фамилия"
+msgstr "Тегі"
 
 #. nR9MD
 #: TableWizard.xcu
@@ -7612,7 +7612,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "Address"
-msgstr "Адресі"
+msgstr "Адрес"
 
 #. cMBgC
 #: TableWizard.xcu
@@ -7622,7 +7622,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "Address"
-msgstr "Адресі"
+msgstr "Адрес"
 
 #. fHkKv
 #: TableWizard.xcu
@@ -7662,7 +7662,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "PostalCode"
-msgstr "ПоштаИндексі"
+msgstr "ПоштИндекс"
 
 #. P6hgT
 #: TableWizard.xcu
@@ -7672,7 +7672,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "StateOrProvince"
-msgstr "ОблысАймақ"
+msgstr "ОблысНеАймақ"
 
 #. LfFya
 #: TableWizard.xcu
@@ -7692,7 +7692,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "CountryOrRegion"
-msgstr "Ел"
+msgstr "ЕлНеАймақ"
 
 #. DyUE4
 #: TableWizard.xcu
@@ -7702,7 +7702,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "CountryReg"
-msgstr "Ел"
+msgstr "ЕлАймақ"
 
 #. bieQa
 #: TableWizard.xcu
@@ -7762,7 +7762,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "MobileNo"
-msgstr "ҰялыТелНөмірі"
+msgstr "ҰялыТелНөм"
 
 #. v9ftm
 #: TableWizard.xcu
@@ -7772,7 +7772,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "EmailAddress"
-msgstr "ЭлектрондыПоштаАдресі"
+msgstr "ЭлектрондықПоштаАдресі"
 
 #. geXZV
 #: TableWizard.xcu
@@ -7842,7 +7842,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "SendCard"
-msgstr "АшықхаттыЖіберу"
+msgstr "АшықхатЖіб"
 
 #. QJHD8
 #: TableWizard.xcu
@@ -7872,7 +7872,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "SpouseName"
-msgstr "ЖұбайыАЖ"
+msgstr "ЖұбайыныңАты"
 
 #. NKDQn
 #: TableWizard.xcu
@@ -7882,7 +7882,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "SpouseName"
-msgstr "ЖұбайыАЖ"
+msgstr "ЖұбайАты"
 
 #. oJop5
 #: TableWizard.xcu
@@ -7892,7 +7892,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "Nickname"
-msgstr "Ник_аты"
+msgstr "ЛақапАты"
 
 #. Jag7V
 #: TableWizard.xcu
@@ -7902,7 +7902,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "Nickname"
-msgstr "Ник_аты"
+msgstr "ЛақапАты"
 
 #. 7ZEsD
 #: TableWizard.xcu
@@ -7912,7 +7912,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "Hobbies"
-msgstr "Хобби"
+msgstr "Әуестік"
 
 #. 3ydkD
 #: TableWizard.xcu
@@ -7922,7 +7922,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "Hobbies"
-msgstr "Хобби"
+msgstr "Әуестік"
 
 #. TK5Hi
 #: TableWizard.xcu
@@ -7932,7 +7932,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "ChildrenNames"
-msgstr "БалаларАттары"
+msgstr "БалалардыңАттары"
 
 #. 8nXA5
 #: TableWizard.xcu
@@ -7942,7 +7942,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "ChildName"
-msgstr "БалАттары"
+msgstr "БалаларАты"
 
 #. 5WKfX
 #: TableWizard.xcu
@@ -8082,7 +8082,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "Item"
-msgstr "Элемент"
+msgstr "Зат"
 
 #. rtArA
 #: TableWizard.xcu
@@ -8092,7 +8092,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "Item"
-msgstr "Элемент"
+msgstr "Зат"
 
 #. Li2DB
 #: TableWizard.xcu
@@ -8102,7 +8102,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "ItemType"
-msgstr "ЭлементТүрі"
+msgstr "ЗатТүрі"
 
 #. Hui7A
 #: TableWizard.xcu
@@ -8112,7 +8112,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "ItemType"
-msgstr "ЭлементТүрі"
+msgstr "ЗатТүрі"
 
 #. eprhK
 #: TableWizard.xcu
@@ -8132,7 +8132,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "Descrption"
-msgstr "Сипаттамасы"
+msgstr "Сипаттама"
 
 #. bMGRX
 #: TableWizard.xcu
@@ -8142,7 +8142,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "Manufacturer"
-msgstr "Шығарушы"
+msgstr "Өндіруші"
 
 #. hQi4X
 #: TableWizard.xcu
@@ -8152,7 +8152,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "Manufactur"
-msgstr "Шығаруш"
+msgstr "Өндіруші"
 
 #. XifRy
 #: TableWizard.xcu
@@ -8192,7 +8192,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "ModelNo"
-msgstr "МодельНөмірі"
+msgstr "МодельНөм"
 
 #. xwRrm
 #: TableWizard.xcu
@@ -8212,7 +8212,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "SerialNo"
-msgstr "СериялықНөм"
+msgstr "СерияНөм"
 
 #. UDBrR
 #: TableWizard.xcu
@@ -8232,7 +8232,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "DatePurch"
-msgstr "СатыпАлынғКүні"
+msgstr "СатыпАлКүн"
 
 #. bxNEc
 #: TableWizard.xcu
@@ -8252,7 +8252,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "PlacePurch"
-msgstr "СатАлынғОрн"
+msgstr "СатыпАлОрн"
 
 #. mMqaX
 #: TableWizard.xcu
@@ -8262,7 +8262,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "PurchasePrice"
-msgstr "СатыпАлынғанБағасы"
+msgstr "СатыпАлуБағасы"
 
 #. EuvBB
 #: TableWizard.xcu
@@ -8272,7 +8272,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "PurchPrice"
-msgstr "СатыпАлынғБағ"
+msgstr "СатАлуБағ"
 
 #. wG7ZV
 #: TableWizard.xcu
@@ -8312,7 +8312,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "Insured"
-msgstr "Сақтандырылған"
+msgstr "Сақтанған"
 
 #. GEnZf
 #: TableWizard.xcu
@@ -8372,7 +8372,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "Name"
-msgstr "Аты"
+msgstr "Атауы"
 
 #. F8jrM
 #: TableWizard.xcu
@@ -8382,7 +8382,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "Name"
-msgstr "Аты"
+msgstr "Атауы"
 
 #. GF2du
 #: TableWizard.xcu
@@ -8402,7 +8402,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "Descrption"
-msgstr "Сипаттамасы"
+msgstr "Сипаттама"
 
 #. Er4ar
 #: TableWizard.xcu
@@ -8412,7 +8412,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "Source"
-msgstr "Қайнар_көзі"
+msgstr "Дереккөзі"
 
 #. NhyAK
 #: TableWizard.xcu
@@ -8422,7 +8422,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "Source"
-msgstr "Қайнар_көзі"
+msgstr "Дереккөзі"
 
 #. tBJEC
 #: TableWizard.xcu
@@ -8432,7 +8432,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "WhichMeal"
-msgstr "ТамақІшу"
+msgstr "АсМезгілі"
 
 #. EFmpK
 #: TableWizard.xcu
@@ -8442,7 +8442,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "WhichMeal"
-msgstr "ТамақІшу"
+msgstr "АсМезгілі"
 
 #. ZtHFA
 #: TableWizard.xcu
@@ -8452,7 +8452,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "Vegetarian"
-msgstr "Вегетарианшыл"
+msgstr "Вегетариандық"
 
 #. aCrju
 #: TableWizard.xcu
@@ -8462,7 +8462,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "Vegetarian"
-msgstr "Вегетарианшыл"
+msgstr "Вегетариан"
 
 #. J3T4Z
 #: TableWizard.xcu
@@ -8512,7 +8512,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "CaloriesPerServing"
-msgstr "ПорциядағыКалориялар"
+msgstr "БірПорциядағыКалория"
 
 #. wiGCn
 #: TableWizard.xcu
@@ -8532,7 +8532,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "NutritionalInformation"
-msgstr "ТағамдықАқпараты"
+msgstr "ТағамдықҚұндылығы"
 
 #. advub
 #: TableWizard.xcu
@@ -8542,7 +8542,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "NutriInfo"
-msgstr "ТағамАқп"
+msgstr "ТағамҚұнд"
 
 #. KACuG
 #: TableWizard.xcu
@@ -8552,7 +8552,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "Ingredients"
-msgstr "Құрамасы"
+msgstr "Құрамдастар"
 
 #. EGguM
 #: TableWizard.xcu
@@ -8562,7 +8562,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "Ingredient"
-msgstr "Құрама"
+msgstr "Құрамдас"
 
 #. yGUsy
 #: TableWizard.xcu
@@ -8572,7 +8572,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "Instructions"
-msgstr "Нұсқамалар"
+msgstr "Нұсқаулар"
 
 #. DA3qo
 #: TableWizard.xcu
@@ -8582,7 +8582,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "Instruction"
-msgstr "Нұсқама"
+msgstr "Нұсқау"
 
 #. BDbAj
 #: TableWizard.xcu
@@ -8592,7 +8592,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "Utensils"
-msgstr "Жабдықтар"
+msgstr "АсҮйЫдыстары"
 
 #. DA8aw
 #: TableWizard.xcu
@@ -8602,7 +8602,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "Utensils"
-msgstr "Жабдықтар"
+msgstr "АсЫдыстары"
 
 #. 8v2kB
 #: TableWizard.xcu
@@ -8652,7 +8652,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "PlantID"
-msgstr "ӨсімдікКоды"
+msgstr "ӨсімдКоды"
 
 #. C8oo8
 #: TableWizard.xcu
@@ -8682,7 +8682,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "Genus"
-msgstr "Род"
+msgstr "Туыс"
 
 #. CXnXB
 #: TableWizard.xcu
@@ -8692,7 +8692,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "Genus"
-msgstr "Род"
+msgstr "Туыс"
 
 #. BkugM
 #: TableWizard.xcu
@@ -8742,7 +8742,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "LightPreference"
-msgstr "ТаңдаулыЖарықтандыру"
+msgstr "ҚолайлыЖарық"
 
 #. tpzsQ
 #: TableWizard.xcu
@@ -8752,7 +8752,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "LightPref"
-msgstr "ТаңдЖарықт"
+msgstr "ҚолайлыЖар"
 
 #. 8BPEY
 #: TableWizard.xcu
@@ -8762,7 +8762,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "TemperaturePreference"
-msgstr "ТаңдаулыТемпература"
+msgstr "ҚолайлыТемпература"
 
 #. BBrGn
 #: TableWizard.xcu
@@ -8772,7 +8772,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "TempPref"
-msgstr "ТаңдТемпер"
+msgstr "ҚолТемп"
 
 #. vYL3g
 #: TableWizard.xcu
@@ -8802,7 +8802,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "WateringFrequency"
-msgstr "СуҚұюЖиілігі"
+msgstr "СуаруЖиілігі"
 
 #. ErJPR
 #: TableWizard.xcu
@@ -8812,7 +8812,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "WaterFreq"
-msgstr "СуҚұюЖиіл"
+msgstr "СуаруЖиіл"
 
 #. UCk9t
 #: TableWizard.xcu
@@ -8832,7 +8832,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "DatePurch"
-msgstr "СатыпАлынғКүні"
+msgstr "СатыпАлКүн"
 
 #. kiCoe
 #: TableWizard.xcu
@@ -8852,7 +8852,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "PlacePurch"
-msgstr "СатАлынғОрн"
+msgstr "СатыпАлОрн"
 
 #. BoJie
 #: TableWizard.xcu
@@ -8882,7 +8882,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "DateRepotted"
-msgstr "ҚайтаЕгуКүні"
+msgstr "ҚайтаОтырғызылғанКүні"
 
 #. NPYHS
 #: TableWizard.xcu
@@ -8892,7 +8892,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "DatRepottd"
-msgstr "ҚайтаЕгуКүн"
+msgstr "ҚайтЕгуКүн"
 
 #. FNFMG
 #: TableWizard.xcu
@@ -8902,7 +8902,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "DatePruned"
-msgstr "ШашАлдырғанКүні"
+msgstr "БұтағыКесілгенКүн"
 
 #. HuwLA
 #: TableWizard.xcu
@@ -8912,7 +8912,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "DatePruned"
-msgstr "ШашАлдырғанКүні"
+msgstr "КесуКүні"
 
 #. ybAx6
 #: TableWizard.xcu
@@ -8922,7 +8922,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "DateWatered"
-msgstr "СуҚұюКүні"
+msgstr "СуаруКүні"
 
 #. BwY4A
 #: TableWizard.xcu
@@ -8932,7 +8932,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "DateWaterd"
-msgstr "СуҚұюКүн"
+msgstr "СуаруКүн"
 
 #. umvLP
 #: TableWizard.xcu
@@ -9002,7 +9002,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "PhotoID"
-msgstr "ФотосуретКоды"
+msgstr "ФотоКоды"
 
 #. nBVgF
 #: TableWizard.xcu
@@ -9012,7 +9012,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "FilmID"
-msgstr "ТаспаКоды"
+msgstr "ҮлдірКоды"
 
 #. g6jFv
 #: TableWizard.xcu
@@ -9022,7 +9022,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "FilmID"
-msgstr "ТаспаКоды"
+msgstr "ҮлдірКоды"
 
 #. ucPDX
 #: TableWizard.xcu
@@ -9042,7 +9042,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "DateTaken"
-msgstr "ТүсірілгенКүні"
+msgstr "ТүсірКүні"
 
 #. NThsC
 #: TableWizard.xcu
@@ -9062,7 +9062,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "TimeTaken"
-msgstr "ТүсірілгенУақыты"
+msgstr "ТүсірУақ"
 
 #. PQayn
 #: TableWizard.xcu
@@ -9082,7 +9082,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "PlaceTaken"
-msgstr "ТүсірілгенОрны"
+msgstr "ТүсірОрны"
 
 #. 2KDjp
 #: TableWizard.xcu
@@ -9092,7 +9092,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "LensUsed"
-msgstr "Линза"
+msgstr "Объектив"
 
 #. khCut
 #: TableWizard.xcu
@@ -9102,7 +9102,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "LensUsed"
-msgstr "Линза"
+msgstr "Объектив"
 
 #. nbqna
 #: TableWizard.xcu
@@ -9172,7 +9172,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "Flash"
-msgstr "Жарқылдау"
+msgstr "Жарқыл"
 
 #. 8yEFx
 #: TableWizard.xcu
@@ -9182,7 +9182,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "Flash"
-msgstr "Жарқылдау"
+msgstr "Жарқыл"
 
 #. C5cDt
 #: TableWizard.xcu
@@ -9202,7 +9202,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "PrintSize"
-msgstr "БаспаӨлшемі"
+msgstr "БаспаӨлш"
 
 #. NTgCV
 #: TableWizard.xcu
@@ -9232,7 +9232,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "MiniatureFilms"
-msgstr "Минитаспалар"
+msgstr "ШағынФотоүлдірлер"
 
 #. WqGBN
 #: TableWizard.xcu
@@ -9242,7 +9242,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "FilmID"
-msgstr "ТаспаКоды"
+msgstr "ҮлдірКоды"
 
 #. kTBDh
 #: TableWizard.xcu
@@ -9252,7 +9252,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "FilmID"
-msgstr "ТаспаКоды"
+msgstr "ҮлдірКоды"
 
 #. FiijC
 #: TableWizard.xcu
@@ -9262,7 +9262,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "Make"
-msgstr "Бұйым"
+msgstr "Өндіруші"
 
 #. d4AD2
 #: TableWizard.xcu
@@ -9272,7 +9272,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "Make"
-msgstr "Бұйым"
+msgstr "Өндіруші"
 
 #. 8Yf9C
 #: TableWizard.xcu
@@ -9322,7 +9322,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "ColorFilm"
-msgstr "ТүстіТаспа"
+msgstr "ТүстіҮлдір"
 
 #. aU8uu
 #: TableWizard.xcu
@@ -9332,7 +9332,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "ColorFilm"
-msgstr "ТүстіТаспа"
+msgstr "ТүстіҮлдір"
 
 #. pSE2y
 #: TableWizard.xcu
@@ -9342,7 +9342,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "FilmExpirationDate"
-msgstr "ТаспаныСақтауМерзімі"
+msgstr "ҮлдірдіңЖарамдылықМерзімі"
 
 #. G2igR
 #: TableWizard.xcu
@@ -9352,7 +9352,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "FlmExpDate"
-msgstr "ТаспСақтМерз"
+msgstr "ҮлдірМерз"
 
 #. ZPdtC
 #: TableWizard.xcu
@@ -9362,7 +9362,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "DateDeveloped"
-msgstr "ӨндіруКүні"
+msgstr "АйқындауКүні"
 
 #. twHgL
 #: TableWizard.xcu
@@ -9372,7 +9372,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "DateDevelp"
-msgstr "ӨндКүн"
+msgstr "АйқындКүн"
 
 #. yHQfy
 #: TableWizard.xcu
@@ -9382,7 +9382,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "DevelopedBy"
-msgstr "Шығарушы"
+msgstr "АйқындағанАдам"
 
 #. EvfKh
 #: TableWizard.xcu
@@ -9392,7 +9392,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "DevelopdBy"
-msgstr "Шығарушы"
+msgstr "Айқындаған"
 
 #. 2inGe
 #: TableWizard.xcu
@@ -9442,7 +9442,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "DVD-Collection"
-msgstr "DVD-жинағы"
+msgstr "DVDЖинағы"
 
 #. o52oP
 #: TableWizard.xcu
@@ -9532,7 +9532,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "Director"
-msgstr "Режисері"
+msgstr "Режиссер"
 
 #. jnPgj
 #: TableWizard.xcu
@@ -9542,7 +9542,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "Director"
-msgstr "Режисері"
+msgstr "Режиссер"
 
 #. NdxmM
 #: TableWizard.xcu
@@ -9652,7 +9652,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "DateAcquired"
-msgstr "СатыпАлынғанКүні"
+msgstr "АлынғанКүні"
 
 #. Azwoc
 #: TableWizard.xcu
@@ -9662,7 +9662,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "DateAcquir"
-msgstr "СатыпАлынғКүні"
+msgstr "АлуКүні"
 
 #. XtLap
 #: TableWizard.xcu
@@ -9682,7 +9682,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "PurchaseAt"
-msgstr "СатыпАлынғЖері"
+msgstr "СатыпАлОрн"
 
 #. buKBv
 #: TableWizard.xcu
@@ -9692,7 +9692,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "PurchasePrice"
-msgstr "СатыпАлынғанБағасы"
+msgstr "СатыпАлуБағасы"
 
 #. rgihL
 #: TableWizard.xcu
@@ -9702,7 +9702,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "PurchPrice"
-msgstr "СатыпАлынғБағ"
+msgstr "СатАлуБағ"
 
 #. uEcGU
 #: TableWizard.xcu
@@ -9752,7 +9752,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "CD-Collection"
-msgstr "CD-жинағы"
+msgstr "CDЖинағы"
 
 #. qWR5N
 #: TableWizard.xcu
@@ -9792,7 +9792,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "AlbumTitle"
-msgstr "АльбомАтауы"
+msgstr "АльбомАт"
 
 #. YkrJa
 #: TableWizard.xcu
@@ -9802,7 +9802,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "Artist"
-msgstr "Әртіс"
+msgstr "Орындаушы"
 
 #. EH8Rr
 #: TableWizard.xcu
@@ -9812,7 +9812,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "Artist"
-msgstr "Әртіс"
+msgstr "Орындаушы"
 
 #. M77rf
 #: TableWizard.xcu
@@ -9832,7 +9832,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "MusicCatID"
-msgstr "МузСанатКод"
+msgstr "МузСанКод"
 
 #. TbLJE
 #: TableWizard.xcu
@@ -9842,7 +9842,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "RecordLabel"
-msgstr "ЖазуСтудиясы"
+msgstr "ДыбысЖазуКомпаниясы"
 
 #. 4FsG7
 #: TableWizard.xcu
@@ -9852,7 +9852,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "RecordLabl"
-msgstr "ЖазуСтуд"
+msgstr "ДыбЖазКомп"
 
 #. VVkAC
 #: TableWizard.xcu
@@ -9952,7 +9952,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "NoofTracks"
-msgstr "ТректСан"
+msgstr "ТрекСаны"
 
 #. Eahug
 #: TableWizard.xcu
@@ -9972,7 +9972,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "DatePurch"
-msgstr "СатыпАлынғКүні"
+msgstr "СатыпАлКүн"
 
 #. 4CDU5
 #: TableWizard.xcu
@@ -9992,7 +9992,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "PurchaseAt"
-msgstr "СатыпАлынғЖері"
+msgstr "СатыпАлОрн"
 
 #. NyCdE
 #: TableWizard.xcu
@@ -10002,7 +10002,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "PurchasePrice"
-msgstr "СатыпАлынғанБағасы"
+msgstr "СатыпАлуБағасы"
 
 #. QueuB
 #: TableWizard.xcu
@@ -10012,7 +10012,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "PurchPrice"
-msgstr "СатыпАлынғБағ"
+msgstr "СатАлуБағ"
 
 #. a9bYD
 #: TableWizard.xcu
@@ -10092,7 +10092,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "Title"
-msgstr "Лауазымы"
+msgstr "Атауы"
 
 #. thk4t
 #: TableWizard.xcu
@@ -10102,7 +10102,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "Title"
-msgstr "Лауазымы"
+msgstr "Атауы"
 
 #. qpehG
 #: TableWizard.xcu
@@ -10162,7 +10162,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "CpyrightYr"
-msgstr "АвторҚұқЖыл"
+msgstr "АвтҚұқЖыл"
 
 #. 6fSz2
 #: TableWizard.xcu
@@ -10192,7 +10192,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "Publisher"
-msgstr "Баспасөз"
+msgstr "Баспагер"
 
 #. B7Vun
 #: TableWizard.xcu
@@ -10202,7 +10202,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "Publisher"
-msgstr "Баспасөз"
+msgstr "Баспагер"
 
 #. qMseC
 #: TableWizard.xcu
@@ -10252,7 +10252,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "Pages"
-msgstr "Беттер"
+msgstr "БетСаны"
 
 #. W3VeG
 #: TableWizard.xcu
@@ -10262,7 +10262,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "Pages"
-msgstr "Беттер"
+msgstr "БетСаны"
 
 #. hB7pS
 #: TableWizard.xcu
@@ -10282,7 +10282,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "DatePurch"
-msgstr "СатыпАлынғКүні"
+msgstr "СатыпАлКүн"
 
 #. oT97C
 #: TableWizard.xcu
@@ -10302,7 +10302,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "PurchaseAt"
-msgstr "СатыпАлынғЖері"
+msgstr "СатыпАлОрн"
 
 #. x7uYL
 #: TableWizard.xcu
@@ -10312,7 +10312,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "PurchasePrice"
-msgstr "СатыпАлынғанБағасы"
+msgstr "СатыпАлуБағасы"
 
 #. vxyCR
 #: TableWizard.xcu
@@ -10322,7 +10322,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "PurchPrice"
-msgstr "СатыпАлынғБағ"
+msgstr "СатАлуБағ"
 
 #. Wscu7
 #: TableWizard.xcu
@@ -10352,7 +10352,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "EditionNumber"
-msgstr "ШығарылымНөмірі"
+msgstr "БасылымНөмірі"
 
 #. beBBb
 #: TableWizard.xcu
@@ -10362,7 +10362,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "EditionNo"
-msgstr "ШығарНөм"
+msgstr "БасылНөм"
 
 #. ohTLB
 #: TableWizard.xcu
@@ -10442,7 +10442,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "LastName"
-msgstr "Фамилия"
+msgstr "Тегі"
 
 #. TFspR
 #: TableWizard.xcu
@@ -10452,7 +10452,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "LastName"
-msgstr "Фамилия"
+msgstr "Тегі"
 
 #. LGZss
 #: TableWizard.xcu
@@ -10532,7 +10532,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "DatofDeath"
-msgstr "ҚайтБолғКүн"
+msgstr "ҚайтысКүн"
 
 #. dkGCG
 #: TableWizard.xcu
@@ -10542,7 +10542,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "TrainingLocation"
-msgstr "ЖаттығуЖері"
+msgstr "БілімАлғанЖері"
 
 #. rj7yq
 #: TableWizard.xcu
@@ -10552,7 +10552,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "TraininLoc"
-msgstr "ЖаттығЖер"
+msgstr "ОқығанЖер"
 
 #. BpvXK
 #: TableWizard.xcu
@@ -10562,7 +10562,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "MajorInfluences"
-msgstr "НегізгіӘсерлер"
+msgstr "ЫқпалЕткендер"
 
 #. qYBcq
 #: TableWizard.xcu
@@ -10572,7 +10572,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "MajrInflue"
-msgstr "НегӘсер"
+msgstr "ЫқпалЕткен"
 
 #. Em8Dt
 #: TableWizard.xcu
@@ -10642,7 +10642,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "AccountID"
-msgstr "ЕсепшотКоды"
+msgstr "ШотКоды"
 
 #. uLnqV
 #: TableWizard.xcu
@@ -10672,7 +10672,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "AccountName"
-msgstr "ЕсепшотАты"
+msgstr "ЕсепшотАтауы"
 
 #. XTACT
 #: TableWizard.xcu
@@ -10682,7 +10682,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "AcountName"
-msgstr "ЕсепшАт"
+msgstr "ШотАтауы"
 
 #. BorCE
 #: TableWizard.xcu
@@ -10702,7 +10702,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "AccTypeID"
-msgstr "ЕсепшТүрКод"
+msgstr "ШотТүрКод"
 
 #. VdCEQ
 #: TableWizard.xcu
@@ -10742,7 +10742,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "Descrption"
-msgstr "Сипаттамасы"
+msgstr "Сипаттама"
 
 #. DPkFA
 #: TableWizard.xcu
@@ -10812,7 +10812,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "AccountID"
-msgstr "ЕсепшотКоды"
+msgstr "ШотКоды"
 
 #. 6gsFi
 #: TableWizard.xcu
@@ -10822,7 +10822,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "SecurityName"
-msgstr "ҚұндыҚағазАтауы"
+msgstr "БағалыҚағазАтауы"
 
 #. x8pFC
 #: TableWizard.xcu
@@ -10832,7 +10832,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "SecuriName"
-msgstr "ҚұндҚағАт"
+msgstr "БағҚағАт"
 
 #. smQkb
 #: TableWizard.xcu
@@ -10842,7 +10842,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "SecuritySymbol"
-msgstr "ҚұндыҚағазТаңбасы"
+msgstr "БағалыҚағазТаңбасы"
 
 #. hedqG
 #: TableWizard.xcu
@@ -10852,7 +10852,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "SecuriSymb"
-msgstr "ҚұндҚағТаңб"
+msgstr "ҚағазТаңба"
 
 #. zGFGj
 #: TableWizard.xcu
@@ -10862,7 +10862,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "SecurityType"
-msgstr "ҚұндыҚағазТүрі"
+msgstr "БағалыҚағазТүрі"
 
 #. T3Mfu
 #: TableWizard.xcu
@@ -10872,7 +10872,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "SecuriType"
-msgstr "ҚұндҚағТүр"
+msgstr "БағҚағТүр"
 
 #. gCji7
 #: TableWizard.xcu
@@ -10882,7 +10882,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "SharesOwned"
-msgstr "ЖекеАкциялар"
+msgstr "ИеліктегіАкциялар"
 
 #. FGZ8Y
 #: TableWizard.xcu
@@ -10892,7 +10892,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "ShareOwned"
-msgstr "ЖекеАкц"
+msgstr "ИелікАкция"
 
 #. 6RRio
 #: TableWizard.xcu
@@ -10972,7 +10972,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "Activity"
-msgstr "Ісі"
+msgstr "Әрекет"
 
 #. df5HC
 #: TableWizard.xcu
@@ -10982,7 +10982,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "Activity"
-msgstr "Ісі"
+msgstr "Әрекет"
 
 #. mjBQ2
 #: TableWizard.xcu
@@ -11052,7 +11052,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "DistanceTraveled"
-msgstr "СаяхатАрақашықтығы"
+msgstr "ЖүріпӨткенҚашықтық"
 
 #. PLhTS
 #: TableWizard.xcu
@@ -11062,7 +11062,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "DistTravel"
-msgstr "СаяхАрақашық"
+msgstr "ӨткенҚашық"
 
 #. BYM3G
 #: TableWizard.xcu
@@ -11072,7 +11072,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "RestingPulse"
-msgstr "ҚалыптыТамырСоғуы"
+msgstr "ТыныштықтағыТамырСоғуы"
 
 #. cATE6
 #: TableWizard.xcu
@@ -11082,7 +11082,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "RestngPuls"
-msgstr "ҚалыпТамСоғ"
+msgstr "ТынТамСоғ"
 
 #. AwFPw
 #: TableWizard.xcu
@@ -11092,7 +11092,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "MaximumPulse"
-msgstr "МаксималдыТамырСоғуы"
+msgstr "ЕңЖоғарыТамырСоғуы"
 
 #. ZJWM7
 #: TableWizard.xcu
@@ -11102,7 +11102,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "MaxPulse"
-msgstr "МаксималТамСоғ"
+msgstr "ЖоғТамСоғ"
 
 #. 4UC3D
 #: TableWizard.xcu
@@ -11112,7 +11112,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "CaloriesBurned"
-msgstr "ЖағылғанКалориялар"
+msgstr "ЖұмсалғанКалория"
 
 #. WohFj
 #: TableWizard.xcu
@@ -11122,7 +11122,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "CalsBurned"
-msgstr "ЖағылғКалор"
+msgstr "ЖұмсКалор"
 
 #. E4iAC
 #: TableWizard.xcu
@@ -11132,7 +11132,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "HoursSleep"
-msgstr "ҰйқыСағаттары"
+msgstr "ҰйқыҰзақтығы"
 
 #. Ep9GY
 #: TableWizard.xcu
@@ -11142,7 +11142,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "HoursSleep"
-msgstr "ҰйқыСағаттары"
+msgstr "ҰйқыСағат"
 
 #. PNkU5
 #: TableWizard.xcu
@@ -11172,7 +11172,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "DietLog"
-msgstr "ДиетаЖурналы"
+msgstr "ТамақтануЖурналы"
 
 #. cxGYH
 #: TableWizard.xcu
@@ -11222,7 +11222,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "DietType"
-msgstr "ДиетаТүрі"
+msgstr "ТамақтануТүрі"
 
 #. uxDkB
 #: TableWizard.xcu
@@ -11232,7 +11232,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "DietType"
-msgstr "ДиетаТүрі"
+msgstr "ТағамТүрі"
 
 #. ymHzB
 #: TableWizard.xcu
@@ -11242,7 +11242,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "DateAcquired"
-msgstr "СатыпАлынғанКүні"
+msgstr "АлынғанКүні"
 
 #. GWu3Y
 #: TableWizard.xcu
@@ -11252,7 +11252,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "DateAcquir"
-msgstr "СатыпАлынғКүні"
+msgstr "АлуКүні"
 
 #. VLPG6
 #: TableWizard.xcu
@@ -11262,7 +11262,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "WhichMeal"
-msgstr "ТамақІшу"
+msgstr "АсМезгілі"
 
 #. poC95
 #: TableWizard.xcu
@@ -11272,7 +11272,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "WhichMeal"
-msgstr "ТамақІшу"
+msgstr "АсМезгілі"
 
 #. BA9KY
 #: TableWizard.xcu
@@ -11322,7 +11322,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "GramsFat"
-msgstr "МайларГрамм"
+msgstr "МайГрамы"
 
 #. tc3cF
 #: TableWizard.xcu
@@ -11332,7 +11332,7 @@ msgctxt ""
 "ShortName\n"
 "value.text"
 msgid "GramsFat"
-msgstr "МайларГрамм"
+msgstr "МайГрамы"
 
 #. LzUVT
 #: TableWizard.xcu
@@ -11342,7 +11342,7 @@ msgctxt ""
 "Name\n"
 "value.text"
 msgid "TotalCalories"
-msgstr "ЖалпыКалориялар"
+msgstr "ЖалпыКалория"
 
 #. btnGo
 #: TableWizard.xcu
@@ -11452,7 +11452,7 @@ msgctxt ""
 "DisplayName\n"
 "value.text"
 msgid "Drawings (Draw)"
-msgstr "Сурет салу (Draw)"
+msgstr "Сызбалар (Draw)"
 
 #. AwUgD
 #: UI.xcu
@@ -11472,7 +11472,7 @@ msgctxt ""
 "DisplayName\n"
 "value.text"
 msgid "Master documents (Writer)"
-msgstr "Құрамдас құжаттар (Writer)"
+msgstr "Құрама құжаттар (Writer)"
 
 #. bzq3F
 #: UI.xcu
@@ -11492,7 +11492,7 @@ msgctxt ""
 "DisplayName\n"
 "value.text"
 msgid "Database documents (Base)"
-msgstr "Дерекқорлар құжаттары (Base)"
+msgstr "Дерекқор құжаттары (Base)"
 
 #. v4FZa
 #: UI.xcu
@@ -11552,7 +11552,7 @@ msgctxt ""
 "FemaleGreetingLines\n"
 "value.text"
 msgid "Dear Mrs. <2>,"
-msgstr "Қымбатты <2> ханым,"
+msgstr "Құрметті <2> ханым,"
 
 #. fbaah
 #: Writer.xcu
@@ -11562,7 +11562,7 @@ msgctxt ""
 "MaleGreetingLines\n"
 "value.text"
 msgid "Dear Mr. <2>,"
-msgstr "Қымбатты <2> мырза,"
+msgstr "Құрметті <2> мырза,"
 
 #. jkFF3
 #: Writer.xcu

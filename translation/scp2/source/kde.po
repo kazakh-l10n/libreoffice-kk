@@ -21,7 +21,7 @@ msgctxt ""
 "STR_NAME_MODULE_OPTIONAL_KDE\n"
 "LngText.text"
 msgid "KDE Integration"
-msgstr "KDE интеграциясы"
+msgstr "KDE ортасымен біріктіру"
 
 #. mCG7Y
 #: module_kde.ulf
@@ -30,4 +30,4 @@ msgctxt ""
 "STR_DESC_MODULE_OPTIONAL_KDE\n"
 "LngText.text"
 msgid "System integration of %PRODUCTNAME %PRODUCTVERSION into KDE."
-msgstr "%PRODUCTNAME %PRODUCTVERSION үшін KDE жүйелік интеграциясы."
+msgstr "%PRODUCTNAME %PRODUCTVERSION бағдарламасын KDE ортасымен біріктіру."

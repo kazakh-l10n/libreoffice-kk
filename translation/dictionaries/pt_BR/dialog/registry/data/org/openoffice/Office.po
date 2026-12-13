@@ -32,7 +32,7 @@ msgctxt ""
 "Label\n"
 "value.text"
 msgid "Grammar Checking (Portuguese)"
-msgstr "Грамматиканы тексеру (португал)"
+msgstr "Грамматиканы тексеру (португал тілі)"
 
 #~ msgctxt ""
 #~ "OptionsDialog.xcu\n"

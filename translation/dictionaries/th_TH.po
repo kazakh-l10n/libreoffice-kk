@@ -21,7 +21,7 @@ msgctxt ""
 "dispname\n"
 "description.text"
 msgid "Thai spelling dictionary, hyphenation rules, and thesaurus"
-msgstr "Емлені тексеру сөздігі, тасымалдау ережелері және тезаурус"
+msgstr "Тай емле сөздігі, тасымалдау ережелері және тезаурус"
 
 #~ msgctxt ""
 #~ "description.xml\n"

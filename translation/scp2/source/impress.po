@@ -30,7 +30,7 @@ msgctxt ""
 "STR_FI_TOOLTIP_IMPRESS\n"
 "LngText.text"
 msgid "Create and edit presentations for slideshows, meeting and Web pages by using Impress."
-msgstr "Impress көмегімен слайдшоу, кездесулер және веб-парақтарға арналған презентацияларды жасау және түзетуге болады."
+msgstr "Impress көмегімен слайдшоуларға, кездесулерге және веб-беттерге арналған презентациялар жасаңыз және түзетіңіз."
 
 #. 4XJxj
 #: module_impress.ulf
@@ -48,7 +48,7 @@ msgctxt ""
 "STR_DESC_MODULE_PRG_IMPRESS\n"
 "LngText.text"
 msgid "Create and edit presentations for slideshows, meeting and Web pages by using %PRODUCTNAME Impress."
-msgstr "%PRODUCTNAME Impress көмегімен слайдшоу, кездесулер және веб-парақтарға арналған презентацияларды жасау және түзетуге болады."
+msgstr "%PRODUCTNAME Impress көмегімен слайдшоуларға, кездесулерге және веб-беттерге арналған презентациялар жасаңыз және түзетіңіз."
 
 #. 33n88
 #: module_impress.ulf
@@ -102,7 +102,7 @@ msgctxt ""
 "STR_REG_VAL_SO60_SHOW\n"
 "LngText.text"
 msgid "Show"
-msgstr "Көрсету"
+msgstr "Слайдшоу"
 
 #. oR4ox
 #: registryitem_impress.ulf
@@ -120,7 +120,7 @@ msgctxt ""
 "STR_REG_VAL_SO60_IMPRESS_TEMPLATE\n"
 "LngText.text"
 msgid "%SXWFORMATNAME %SXWFORMATVERSION Presentation Template"
-msgstr "%SXWFORMATNAME %SXWFORMATVERSION презентацияның үлгісі"
+msgstr "%SXWFORMATNAME %SXWFORMATVERSION презентация үлгісі"
 
 #. GbPTM
 #: registryitem_impress.ulf
@@ -156,7 +156,7 @@ msgctxt ""
 "STR_REG_VAL_MS_POWERPOINT_SHOW\n"
 "LngText.text"
 msgid "Microsoft PowerPoint Show"
-msgstr "Microsoft PowerPoint көрсетілімі"
+msgstr "Microsoft PowerPoint слайдшоуы"
 
 #. c8FUE
 #: registryitem_impress.ulf

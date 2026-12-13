@@ -22,7 +22,7 @@ msgctxt ""
 "DriverTypeDisplayName\n"
 "value.text"
 msgid "Firebird Embedded"
-msgstr "Firebird ендірілген"
+msgstr "Ендірілген Firebird"
 
 #. ZVyum
 #: Drivers.xcu
@@ -32,7 +32,7 @@ msgctxt ""
 "DriverTypeDisplayName\n"
 "value.text"
 msgid "Firebird External"
-msgstr "Firebird сыртқы"
+msgstr "Сыртқы Firebird"
 
 #~ msgctxt ""
 #~ "Drivers.xcu\n"

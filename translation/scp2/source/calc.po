@@ -30,7 +30,7 @@ msgctxt ""
 "STR_FI_TOOLTIP_CALC\n"
 "LngText.text"
 msgid "Perform calculations, analyze information and manage lists in spreadsheets by using Calc."
-msgstr "Calc көмегімен есептеулерді орындау, ақпаратты анализдеу және электрондық кестелерде тізімдерді басқару."
+msgstr "Calc көмегімен электрондық кестелерде есептеулер жүргізіңіз, ақпаратты талдаңыз және тізімдерді басқарыңыз."
 
 #. 2sEBu
 #: module_calc.ulf
@@ -48,7 +48,7 @@ msgctxt ""
 "STR_DESC_MODULE_PRG_CALC\n"
 "LngText.text"
 msgid "Perform calculations, analyze information and manage lists in spreadsheets by using %PRODUCTNAME Calc."
-msgstr "%PRODUCTNAME Calc көмегімен есептеулерді орындау, ақпаратты анализдеу және электрондық кестелерде тізімдерді басқару."
+msgstr "%PRODUCTNAME Calc көмегімен электрондық кестелерде есептеулер жүргізіңіз, ақпаратты талдаңыз және тізімдерді басқарыңыз."
 
 #. LAxSN
 #: module_calc.ulf
@@ -84,7 +84,7 @@ msgctxt ""
 "STR_DESC_MODULE_PRG_CALC_HELP\n"
 "LngText.text"
 msgid "Help about %PRODUCTNAME Calc"
-msgstr "%PRODUCTNAME Calc көмегі"
+msgstr "%PRODUCTNAME Calc бойынша көмек"
 
 #. pturF
 #: module_calc.ulf
@@ -93,7 +93,7 @@ msgctxt ""
 "STR_NAME_MODULE_OPTIONAL_ADDINS\n"
 "LngText.text"
 msgid "Add-in"
-msgstr "Іске қосылатын модуль"
+msgstr "Қосымша модуль"
 
 #. yVG6t
 #: module_calc.ulf
@@ -102,7 +102,7 @@ msgctxt ""
 "STR_DESC_MODULE_OPTIONAL_ADDINS\n"
 "LngText.text"
 msgid "Add-ins are additional programs that make new functions available in %PRODUCTNAME Calc."
-msgstr "Іске қосылатын модульдер %PRODUCTNAME Calc үшін жаңа мүмкіндіктерді ұсынады."
+msgstr "Қосымша модульдер — %PRODUCTNAME Calc қолданбасына жаңа функциялар қосатын бағдарламалар."
 
 #. xtCyD
 #: registryitem_calc.ulf
@@ -129,7 +129,7 @@ msgctxt ""
 "STR_REG_VAL_SO60_CALC_TEMPLATE\n"
 "LngText.text"
 msgid "%SXWFORMATNAME %SXWFORMATVERSION Spreadsheet Template"
-msgstr "%SXWFORMATNAME %SXWFORMATVERSION электрондық кестенің үлгісі"
+msgstr "%SXWFORMATNAME %SXWFORMATVERSION электрондық кесте үлгісі"
 
 #. ChktK
 #: registryitem_calc.ulf
@@ -156,7 +156,7 @@ msgctxt ""
 "STR_REG_VAL_MS_EXCEL_WORKSHEET_OLD\n"
 "LngText.text"
 msgid "Microsoft Excel 97-2003 Worksheet"
-msgstr "Microsoft Excel 97-2003 жұмыс парағы"
+msgstr "Microsoft Excel 97-2003 электрондық кестесі"
 
 #. aAdan
 #: registryitem_calc.ulf
@@ -165,7 +165,7 @@ msgctxt ""
 "STR_REG_VAL_MS_EXCEL_WORKSHEET\n"
 "LngText.text"
 msgid "Microsoft Excel Worksheet"
-msgstr "Microsoft Excel парағы"
+msgstr "Microsoft Excel электрондық кестесі"
 
 #. GWhEw
 #: registryitem_calc.ulf
@@ -174,7 +174,7 @@ msgctxt ""
 "STR_REG_VAL_MS_EXCEL_WEBQUERY\n"
 "LngText.text"
 msgid "Microsoft Excel Web Query File"
-msgstr "Microsoft Excel веб сұраным файлы"
+msgstr "Microsoft Excel веб-сұраным файлы"
 
 #. QGyiB
 #: registryitem_calc.ulf

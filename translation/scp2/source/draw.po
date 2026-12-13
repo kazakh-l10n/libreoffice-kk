@@ -21,7 +21,7 @@ msgctxt ""
 "STR_FI_NAME_ZEICHNUNG\n"
 "LngText.text"
 msgid "Drawing"
-msgstr "Сурет"
+msgstr "Сызба"
 
 #. V3A3J
 #: folderitem_draw.ulf
@@ -30,7 +30,7 @@ msgctxt ""
 "STR_FI_TOOLTIP_DRAW\n"
 "LngText.text"
 msgid "Create and edit drawings, flow charts, and logos by using Draw."
-msgstr "Draw көмегімен суреттер, диаграммалар және логотиптерді жасау және түзету."
+msgstr "Draw көмегімен сызбалар, блок-схемалар мен логотиптер жасаңыз және түзетіңіз."
 
 #. w5oJE
 #: module_draw.ulf
@@ -48,7 +48,7 @@ msgctxt ""
 "STR_DESC_MODULE_PRG_DRAW\n"
 "LngText.text"
 msgid "Create and edit drawings, flow charts, and logos by using %PRODUCTNAME Draw."
-msgstr "%PRODUCTNAME Draw көмегімен суреттер, диаграммалар және логотиптерді жасау және түзету."
+msgstr "%PRODUCTNAME Draw көмегімен сызбалар, блок-схемалар мен логотиптер жасаңыз және түзетіңіз."
 
 #. 6iuU9
 #: module_draw.ulf
@@ -102,7 +102,7 @@ msgctxt ""
 "STR_REG_VAL_SO60_DRAWING\n"
 "LngText.text"
 msgid "%SXWFORMATNAME %SXWFORMATVERSION Drawing"
-msgstr "%SXWFORMATNAME %SXWFORMATVERSION суреті"
+msgstr "%SXWFORMATNAME %SXWFORMATVERSION сызбасы"
 
 #. PZzAA
 #: registryitem_draw.ulf
@@ -111,7 +111,7 @@ msgctxt ""
 "STR_REG_VAL_SO60_DRAW_TEMPLATE\n"
 "LngText.text"
 msgid "%SXWFORMATNAME %SXWFORMATVERSION Drawing Template"
-msgstr "%SXWFORMATNAME %SXWFORMATVERSION суретінің үлгісі"
+msgstr "%SXWFORMATNAME %SXWFORMATVERSION сызба үлгісі"
 
 #. hJF5A
 #: registryitem_draw.ulf
@@ -120,7 +120,7 @@ msgctxt ""
 "STR_REG_VAL_OO_DRAW\n"
 "LngText.text"
 msgid "OpenDocument Drawing"
-msgstr "OpenDocument суреті"
+msgstr "OpenDocument сызбасы"
 
 #. MBkrm
 #: registryitem_draw.ulf
@@ -129,7 +129,7 @@ msgctxt ""
 "STR_REG_VAL_OO_DRAW_TEMPLATE\n"
 "LngText.text"
 msgid "OpenDocument Drawing Template"
-msgstr "OpenDocument сурет үлгісі"
+msgstr "OpenDocument сызба үлгісі"
 
 #. ytnen
 #: registryitem_draw.ulf
@@ -183,7 +183,7 @@ msgctxt ""
 "STR_REG_VAL_MS_ENHANCED_METAFILE\n"
 "LngText.text"
 msgid "Microsoft Enhanced Metafile"
-msgstr "Microsoft Enhanced Metafile"
+msgstr "Microsoft жетілдірілген метафайлы"
 
 #. JFLMJ
 #: registryitem_draw.ulf
@@ -201,7 +201,7 @@ msgctxt ""
 "STR_REG_VAL_OS2_METAFILE\n"
 "LngText.text"
 msgid "OS/2 Metafile"
-msgstr "OS/2 Metafile"
+msgstr "OS/2 метафайлы"
 
 #. EQkvP
 #: registryitem_draw.ulf
@@ -210,7 +210,7 @@ msgctxt ""
 "STR_REG_VAL_MACINTOSH_PICTURE_METAFILE\n"
 "LngText.text"
 msgid "Macintosh Picture Metafile"
-msgstr "Macintosh Picture Metafile"
+msgstr "Macintosh сурет метафайлы"
 
 #. V6RzW
 #: registryitem_draw.ulf
@@ -219,7 +219,7 @@ msgctxt ""
 "STR_REG_VAL_MS_WINDOWS_METAFILE\n"
 "LngText.text"
 msgid "Microsoft Windows Metafile"
-msgstr "Microsoft Windows Metafile"
+msgstr "Microsoft Windows метафайлы"
 
 #. xZDDA
 #: registryitem_draw.ulf
@@ -228,7 +228,7 @@ msgctxt ""
 "STR_REG_VAL_MS_WINDOWS_BITMAP\n"
 "LngText.text"
 msgid "Microsoft Windows Bitmap File"
-msgstr "Microsoft Windows Bitmap файлы"
+msgstr "Microsoft Windows биттік кескін файлы"
 
 #. nNEpz
 #: registryitem_draw.ulf
@@ -354,7 +354,7 @@ msgctxt ""
 "STR_REG_VAL_TAGGED_IMAGE_FILE_FORMAT\n"
 "LngText.text"
 msgid "Tagged Image File"
-msgstr "Tagged Image файлы"
+msgstr "Тегтері бар сурет файлы"
 
 #. amCHi
 #: registryitem_draw.ulf
@@ -381,7 +381,7 @@ msgctxt ""
 "STR_REG_VAL_KODAK_PHOTO_CD_IMAGE\n"
 "LngText.text"
 msgid "Kodak Photo CD Image File"
-msgstr "Kodak Photo CD Image файлы"
+msgstr "Kodak Photo CD сурет файлы"
 
 #. HGCEG
 #: registryitem_draw.ulf
@@ -390,4 +390,4 @@ msgctxt ""
 "STR_REG_VAL_PDF\n"
 "LngText.text"
 msgid "PDF (Portable Document Format)"
-msgstr "PDF (Тасымалы құжаттар пішімі)"
+msgstr "PDF (тасымалы құжат пішімі)"

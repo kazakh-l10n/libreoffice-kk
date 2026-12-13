@@ -39,7 +39,7 @@ msgctxt ""
 "hyphen\n"
 "property.text"
 msgid "Compound words with hyphen"
-msgstr "Дефисі бар күрделі сөздер"
+msgstr "Дефиспен жазылатын күрделі сөздер"
 
 #. bDa2k
 #: ru_RU_en_US.properties
@@ -48,7 +48,7 @@ msgctxt ""
 "comma\n"
 "property.text"
 msgid "Comma usage"
-msgstr "Пунктуация"
+msgstr "Үтірді қолдану"
 
 #. MArab
 #: ru_RU_en_US.properties
@@ -57,7 +57,7 @@ msgctxt ""
 "common\n"
 "property.text"
 msgid "General error"
-msgstr "Жалпы қателер"
+msgstr "Жалпы қате"
 
 #. gFrYp
 #: ru_RU_en_US.properties
@@ -75,7 +75,7 @@ msgctxt ""
 "together\n"
 "property.text"
 msgid "Together/separately"
-msgstr "Бірге/бөлек"
+msgstr "Бірге/бөлек жазу"
 
 #. kFDBx
 #: ru_RU_en_US.properties
@@ -84,7 +84,7 @@ msgctxt ""
 "proofreading\n"
 "property.text"
 msgid "Proofreading"
-msgstr "Стилистика"
+msgstr "Мәтінді тексеру"
 
 #. 8oHz8
 #: ru_RU_en_US.properties
@@ -93,7 +93,7 @@ msgctxt ""
 "space\n"
 "property.text"
 msgid "Space mistake"
-msgstr "Бос аралықтар"
+msgstr "Бос орын қатесі"
 
 #. RqxE9
 #: ru_RU_en_US.properties
@@ -102,7 +102,7 @@ msgctxt ""
 "typographica\n"
 "property.text"
 msgid "Typographical"
-msgstr "Типографикалық"
+msgstr "Типографикалық қателер"
 
 #. FCFDQ
 #: ru_RU_en_US.properties
@@ -111,7 +111,7 @@ msgctxt ""
 "dup\n"
 "property.text"
 msgid "Word duplication"
-msgstr "Сөздерді қайталау"
+msgstr "Қайталанған сөздер"
 
 #. 3ygV9
 #: ru_RU_en_US.properties
@@ -129,7 +129,7 @@ msgctxt ""
 "numsep\n"
 "property.text"
 msgid "Separation of large numbers (ISO)"
-msgstr "Мыңдықтар ажыратқышы (ISO)"
+msgstr "Үлкен сандардың цифрларын топтау (ISO)"
 
 #. XLh5S
 #: ru_RU_en_US.properties

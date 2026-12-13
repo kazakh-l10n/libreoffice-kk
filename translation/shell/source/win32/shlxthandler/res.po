@@ -75,7 +75,7 @@ msgctxt ""
 "%KEYWORDS%\n"
 "LngText.text"
 msgid "Keywords"
-msgstr "Кілттік сөздер"
+msgstr "Кілтсөздер"
 
 #. hJatc
 #: shlxthdl.ulf
@@ -84,7 +84,7 @@ msgctxt ""
 "%KEYWORDS_COLON%\n"
 "LngText.text"
 msgid "Keywords:"
-msgstr "Кілттік сөздері:"
+msgstr "Кілтсөздер:"
 
 #. NyeBb
 #: shlxthdl.ulf
@@ -93,7 +93,7 @@ msgctxt ""
 "%COMMENTS%\n"
 "LngText.text"
 msgid "Comments"
-msgstr "Түсіндірмелер"
+msgstr "Түсініктемелер"
 
 #. tN79v
 #: shlxthdl.ulf
@@ -102,7 +102,7 @@ msgctxt ""
 "%COMMENTS_COLON%\n"
 "LngText.text"
 msgid "Comments:"
-msgstr "Түсіндірмелер:"
+msgstr "Түсініктемелер:"
 
 #. C7AUH
 #: shlxthdl.ulf
@@ -138,7 +138,7 @@ msgctxt ""
 "%OBJECTS%\n"
 "LngText.text"
 msgid "Objects"
-msgstr "Объекттер"
+msgstr "Объектілер"
 
 #. CXU2C
 #: shlxthdl.ulf
@@ -147,7 +147,7 @@ msgctxt ""
 "%OLE_OBJECTS%\n"
 "LngText.text"
 msgid "OLE Objects"
-msgstr "OLE объекттері"
+msgstr "OLE объектілері"
 
 #. zATfj
 #: shlxthdl.ulf
@@ -183,7 +183,7 @@ msgctxt ""
 "%ROWS%\n"
 "LngText.text"
 msgid "Lines"
-msgstr "Жол(дар)"
+msgstr "Жолдар"
 
 #. UhaXY
 #: shlxthdl.ulf
@@ -192,7 +192,7 @@ msgctxt ""
 "%ORIGIN%\n"
 "LngText.text"
 msgid "Origin"
-msgstr "Қайнар көзі"
+msgstr "Шығу тегі"
 
 #. eEVzH
 #: shlxthdl.ulf
@@ -282,7 +282,7 @@ msgctxt ""
 "%DOCUMENT_NUMBER%\n"
 "LngText.text"
 msgid "Revision number"
-msgstr "Нұсқасы"
+msgstr "Нұсқа нөмірі"
 
 #. FXXNk
 #: shlxthdl.ulf
@@ -291,7 +291,7 @@ msgctxt ""
 "%DOCUMENT_NUMBER_COLON%\n"
 "LngText.text"
 msgid "Revision number:"
-msgstr "Нұсқасы:"
+msgstr "Нұсқа нөмірі:"
 
 #. HdSaz
 #: shlxthdl.ulf
@@ -300,7 +300,7 @@ msgctxt ""
 "%EDITING_TIME%\n"
 "LngText.text"
 msgid "Total editing time"
-msgstr "Түзетудің қосынды уақыты"
+msgstr "Жалпы түзету уақыты"
 
 #. snZkq
 #: shlxthdl.ulf
@@ -309,7 +309,7 @@ msgctxt ""
 "%EDITING_TIME_COLON%\n"
 "LngText.text"
 msgid "Total editing time:"
-msgstr "Түзетудің қосынды уақыты:"
+msgstr "Жалпы түзету уақыты:"
 
 #. AuQLP
 #: shlxthdl.ulf

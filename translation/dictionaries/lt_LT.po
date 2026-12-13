@@ -21,7 +21,7 @@ msgctxt ""
 "dispname\n"
 "description.text"
 msgid "Lithuanian spelling dictionary and hyphenation rules"
-msgstr "Литва тілі үшін емле сөздігі және тасымалдау ережелері"
+msgstr "Литва тілінің емле сөздігі және тасымалдау ережелері"
 
 #~ msgctxt ""
 #~ "description.xml\n"
