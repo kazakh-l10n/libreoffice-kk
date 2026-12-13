@@ -24,7 +24,7 @@ msgctxt ""
 "DriverTypeDisplayName\n"
 "value.text"
 msgid "macOS Address Book"
-msgstr "macOS Адрестік кітапшасы"
+msgstr "macOS адрестік кітапшасы"
 
 #~ msgctxt ""
 #~ "Drivers.xcu\n"

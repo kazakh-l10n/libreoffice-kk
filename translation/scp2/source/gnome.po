@@ -23,7 +23,7 @@ msgctxt ""
 "STR_NAME_MODULE_OPTIONAL_GNOME\n"
 "LngText.text"
 msgid "GNOME Integration"
-msgstr "GNOME интеграциясы"
+msgstr "GNOME ортасымен біріктіру"
 
 #. u9uG8
 #: module_gnome.ulf
@@ -32,4 +32,4 @@ msgctxt ""
 "STR_DESC_MODULE_OPTIONAL_GNOME\n"
 "LngText.text"
 msgid "System integration of %PRODUCTNAME %PRODUCTVERSION into GNOME Desktop Environment."
-msgstr "%PRODUCTNAME %PRODUCTVERSION үшін GNOME жұмыс үстелі ортасымен интеграциясы."
+msgstr "%PRODUCTNAME %PRODUCTVERSION бағдарламасын GNOME жұмыс үстелі ортасымен біріктіру."

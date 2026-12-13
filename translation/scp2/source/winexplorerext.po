@@ -23,7 +23,7 @@ msgctxt ""
 "STR_NAME_MODULE_OPTIONAL_WINDOWS_EXPLORER_EXTENSIONS\n"
 "LngText.text"
 msgid "Windows File Explorer Extension"
-msgstr ""
+msgstr "Windows файл шолғышының кеңейтуі"
 
 #. JLDMa
 #: module_winexplorerext.ulf
@@ -32,7 +32,7 @@ msgctxt ""
 "STR_DESC_MODULE_OPTIONAL_WINDOWS_EXPLORER_EXTENSIONS\n"
 "LngText.text"
 msgid "Enables the Microsoft File Explorer to show information about %PRODUCTNAME documents, such as thumbnail previews, and perform full-text search."
-msgstr "Microsoft файлдар шолғышына  %PRODUCTNAME құжаттары туралы ақпаратты, соның ішінде кіші көріністер,  көрсетуді және толық мәтіндік іздеуді мүмкін етеді."
+msgstr "Microsoft файл шолғышында %PRODUCTNAME құжаттары туралы ақпаратты (мысалы, нобайларды) көрсетуге және толық мәтін бойынша іздеуге мүмкіндік береді."
 
 #~ msgctxt ""
 #~ "module_winexplorerext.ulf\n"

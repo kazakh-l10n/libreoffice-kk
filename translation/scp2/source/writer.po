@@ -41,7 +41,7 @@ msgctxt ""
 "STR_FI_TOOLTIP_WRITER\n"
 "LngText.text"
 msgid "Create and edit text and images in letters, reports, documents and Web pages by using Writer."
-msgstr "Writer көмегімен хаттарда, құжаттарда, есептемелерде және веб-парақтарда мәтінді және суреттерді жасау және түзетуге болады."
+msgstr "Writer көмегімен хаттарда, есептерде, құжаттарда және веб-беттерде мәтін мен суреттерді жасаңыз және түзетіңіз."
 
 #. 3iX4u
 #: module_writer.ulf
@@ -59,7 +59,7 @@ msgctxt ""
 "STR_DESC_MODULE_PRG_WRT\n"
 "LngText.text"
 msgid "Create and edit text and images in letters, reports, documents and Web pages by using %PRODUCTNAME Writer."
-msgstr "%PRODUCTNAME Writer көмегімен хаттарда, құжаттарда, есептемелерде және веб-парақтарда мәтінді және суреттерді жасау және түзетуге болады."
+msgstr "%PRODUCTNAME Writer көмегімен хаттарда, есептерде, құжаттарда және веб-беттерде мәтін мен суреттерді жасаңыз және түзетіңіз."
 
 #. GCUDe
 #: module_writer.ulf
@@ -104,7 +104,7 @@ msgctxt ""
 "STR_NAME_MODULE_PRG_WRT_WRITER2LATEX\n"
 "LngText.text"
 msgid "LaTeX Export"
-msgstr "LaTeX экспорты"
+msgstr "LaTeX пішіміне экспорттау"
 
 #. YN2aC
 #: module_writer.ulf
@@ -113,7 +113,7 @@ msgctxt ""
 "STR_DESC_MODULE_PRG_WRT_WRITER2LATEX\n"
 "LngText.text"
 msgid "LaTeX export filter for Writer documents."
-msgstr "Writer құжаттары үшін LaTeX экспорты."
+msgstr "Writer құжаттарын LaTeX пішіміне экспорттау сүзгісі."
 
 #. 9mhd6
 #: registryitem_writer.ulf
@@ -140,7 +140,7 @@ msgctxt ""
 "STR_REG_VAL_SO60_MASTERDOC\n"
 "LngText.text"
 msgid "%SXWFORMATNAME %SXWFORMATVERSION Master Document"
-msgstr "%SXWFORMATNAME %SXWFORMATVERSION құрамдас құжаты"
+msgstr "%SXWFORMATNAME %SXWFORMATVERSION құрама құжаты"
 
 #. iZ8qv
 #: registryitem_writer.ulf
@@ -149,7 +149,7 @@ msgctxt ""
 "STR_REG_VAL_SO60_WRITER_TEMPLATE\n"
 "LngText.text"
 msgid "%SXWFORMATNAME %SXWFORMATVERSION Text Document Template"
-msgstr "%SXWFORMATNAME %SXWFORMATVERSION мәтіндік құжаттың үлгісі"
+msgstr "%SXWFORMATNAME %SXWFORMATVERSION мәтіндік құжат үлгісі"
 
 #. Xd6BL
 #: registryitem_writer.ulf

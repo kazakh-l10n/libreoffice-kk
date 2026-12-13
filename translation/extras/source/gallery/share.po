@@ -68,7 +68,7 @@ msgctxt ""
 "flowchart_name\n"
 "LngText.text"
 msgid "Flow chart"
-msgstr "Блок схема"
+msgstr "Блок-схема"
 
 #. mdGnB
 #: gallery_names.ulf

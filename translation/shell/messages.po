@@ -20,7 +20,7 @@ msgstr ""
 #: shell/inc/spsupp/spsuppStrings.hrc:15
 msgctxt "RID_STR_SP_VIEW_OR_EDIT_TITLE"
 msgid "Open Document"
-msgstr "Құжаты ашу"
+msgstr "Құжатты ашу"
 
 #. MZs32
 #: shell/inc/spsupp/spsuppStrings.hrc:16
@@ -32,11 +32,11 @@ msgid ""
 "\n"
 "Do you want to open it to view or to edit?"
 msgstr ""
-"Сіз келесі құжатты ашудасыз:\n"
+"Мына құжатты ашқалы тұрсыз:\n"
 "\n"
 "  %DOCNAME\n"
 "\n"
-"Оны тек қарау үшін немесе түзету үшін ашқыңыз келе ме?"
+"Құжатты қарау үшін бе, әлде түзету үшін ашу керек пе?"
 
 #. SA66v
 #: shell/inc/spsupp/spsuppStrings.hrc:17
@@ -114,7 +114,7 @@ msgstr "Ө_шіру"
 #. C69Fy
 msgctxt "stock"
 msgid "_Reset"
-msgstr "Таста_у"
+msgstr "Бастапқы күйге _келтіру"
 
 #. mgpxh
 msgctxt "stock"

@@ -32,7 +32,7 @@ msgctxt ""
 "STR_DESC_MODULE_OPTIONAL_GRFFLT\n"
 "LngText.text"
 msgid "Additional filters required to read alien image formats."
-msgstr "Басқа сурет пішімдерін оқу үшін қосымша сүзгілер керек."
+msgstr "Басқа пішімдердегі суреттерді оқуға қажетті қосымша сүзгілер."
 
 #. AGhyB
 #: module_graphicfilter.ulf
@@ -86,7 +86,7 @@ msgctxt ""
 "STR_DESC_MODULE_OPTIONAL_GRFFLT_EPS\n"
 "LngText.text"
 msgid "Encapsulated Postscript Import/Export Filter"
-msgstr "Encapsulated Postscript импорттау және экспорттау сүзгісі"
+msgstr "Encapsulated PostScript импорттау және экспорттау сүзгісі"
 
 #. MjpxH
 #: module_graphicfilter.ulf
@@ -122,7 +122,7 @@ msgctxt ""
 "STR_DESC_MODULE_OPTIONAL_GRFFLT_PBMP\n"
 "LngText.text"
 msgid "Portable Bitmap Import/Export Filters"
-msgstr "Portable Bitmap импорттау және экспорттау сүзгісі"
+msgstr "Portable Bitmap импорттау және экспорттау сүзгілері"
 
 #. p4zwV
 #: module_graphicfilter.ulf
@@ -131,7 +131,7 @@ msgctxt ""
 "STR_NAME_MODULE_OPTIONAL_GRFFLT_SUNRST\n"
 "LngText.text"
 msgid "SUN Rasterfile Import/Export"
-msgstr "SUN-Rasterfile импорттау және экспорттау"
+msgstr "SUN Rasterfile импорттау және экспорттау"
 
 #. qws72
 #: module_graphicfilter.ulf
@@ -140,7 +140,7 @@ msgctxt ""
 "STR_DESC_MODULE_OPTIONAL_GRFFLT_SUNRST\n"
 "LngText.text"
 msgid "SUN Rasterfile Import/Export Filters"
-msgstr "SUN Rasterfile импорттау және экспорттау сүзгісі"
+msgstr "SUN Rasterfile импорттау және экспорттау сүзгілері"
 
 #. XNt5u
 #: module_graphicfilter.ulf
@@ -194,7 +194,7 @@ msgctxt ""
 "STR_DESC_MODULE_OPTIONAL_GRFFLT_MACPICT\n"
 "LngText.text"
 msgid "Mac-Pict Import/Export Filters"
-msgstr "Mac-Pict импорттау және экспорттау сүзгісі"
+msgstr "Mac-Pict импорттау және экспорттау сүзгілері"
 
 #. 7RyBK
 #: module_graphicfilter.ulf
@@ -203,7 +203,7 @@ msgctxt ""
 "STR_NAME_MODULE_OPTIONAL_GRFFLT_OS2META\n"
 "LngText.text"
 msgid "OS/2 Metafile Import/Export"
-msgstr "OS/2 Metafile импорттау және экспорттау"
+msgstr "OS/2 метафайлын импорттау және экспорттау"
 
 #. WfEjP
 #: module_graphicfilter.ulf
@@ -212,7 +212,7 @@ msgctxt ""
 "STR_DESC_MODULE_OPTIONAL_GRFFLT_OS2META\n"
 "LngText.text"
 msgid "OS/2 Metafile Import/Export Filters"
-msgstr "OS/2 Metafile импорттау және экспорттау сүзгісі"
+msgstr "OS/2 метафайлын импорттау және экспорттау сүзгілері"
 
 #. ARyAy
 #: module_graphicfilter.ulf
@@ -230,7 +230,7 @@ msgctxt ""
 "STR_DESC_MODULE_OPTIONAL_GRFFLT_PCX\n"
 "LngText.text"
 msgid "Z-Soft PCX Import"
-msgstr "Z-Soft PCX импорттау сүзгісі"
+msgstr "Z-Soft PCX импорттау"
 
 #. WHSoW
 #: module_graphicfilter.ulf
@@ -239,7 +239,7 @@ msgctxt ""
 "STR_NAME_MODULE_OPTIONAL_GRFFLT_TIFF\n"
 "LngText.text"
 msgid "TIFF Import/Export"
-msgstr "TIFF импорттау/экспорттау"
+msgstr "TIFF импорттау және экспорттау"
 
 #. oUH68
 #: module_graphicfilter.ulf
@@ -248,7 +248,7 @@ msgctxt ""
 "STR_DESC_MODULE_OPTIONAL_GRFFLT_TIFF\n"
 "LngText.text"
 msgid "TIFF Import and Export Filter"
-msgstr "TIFF импорттау сүзгісі"
+msgstr "TIFF импорттау және экспорттау сүзгісі"
 
 #. AhuaC
 #: module_graphicfilter.ulf

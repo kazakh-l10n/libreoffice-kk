@@ -23,7 +23,7 @@ msgctxt ""
 "STR_NAME_MODULE_OPT_ONLINEUPDATE\n"
 "LngText.text"
 msgid "Online Update"
-msgstr "Жаңартуларды тексеру"
+msgstr "Онлайн жаңарту"
 
 #. GMAqr
 #: module_onlineupdate.ulf
@@ -32,7 +32,7 @@ msgctxt ""
 "STR_DESC_MODULE_OPT_ONLINEUPDATE\n"
 "LngText.text"
 msgid "Get automatically notified when a new update for %PRODUCTNAME or any installed extensions becomes available."
-msgstr "%PRODUCTNAME немесе орнатылған кез келген кеңейтулер үшін жаңа жаңарту шыққанда автоматты түрде хабарландыру."
+msgstr "%PRODUCTNAME немесе орнатылған кез келген кеңейту үшін жаңарту шыққанда автоматты түрде хабарлама алыңыз."
 
 #~ msgctxt ""
 #~ "module_onlineupdate.ulf\n"

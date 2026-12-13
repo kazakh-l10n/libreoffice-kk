@@ -23,7 +23,7 @@ msgctxt ""
 "dispname\n"
 "description.text"
 msgid "Solver for Nonlinear Programming"
-msgstr "Сызықты емес бағдарламалау үшін шешуші"
+msgstr "Сызықтық емес бағдарламалау шешушісі"
 
 #. LNCRi
 #: description.xml
@@ -32,4 +32,5 @@ msgctxt ""
 "extdesc\n"
 "description.text"
 msgid "This extension integrates into Calc and offers new Solver engines to use for optimizing nonlinear programming models.\n"
-msgstr "Бұл кеңейту Calc ішіне сызықты емес бағдарламалау модельдерін ыңғайлатудың жаңа Шешуші саймандарын қосады.\n"
+msgstr ""
+"Бұл кеңейту Calc құрамына бірігіп, сызықтық емес бағдарламалау модельдерін оңтайландыруға арналған жаңа шешу механизмдерін ұсынады.\n"

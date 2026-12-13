@@ -23,7 +23,7 @@ msgctxt ""
 "dispname\n"
 "description.text"
 msgid "Belarusian spelling dictionary and hyphenation: official orthography 2008"
-msgstr "Беларус емле сөздігі және тасымалдау ережелері: 2008 жылғы ресми орфографиясы"
+msgstr "Беларусь тілінің емле сөздігі және тасымалдау ережелері: 2008 жылғы ресми емле"
 
 #~ msgctxt ""
 #~ "description.xml\n"

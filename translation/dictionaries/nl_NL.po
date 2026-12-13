@@ -23,7 +23,7 @@ msgctxt ""
 "dispname\n"
 "description.text"
 msgid "Dutch spelling checker dictionary and hyphenation patterns"
-msgstr "Голланд тілі үшін емле сөздігі және тасымалдау үлгілері"
+msgstr "Нидерланд тілінің емле сөздігі және тасымалдау үлгілері"
 
 #~ msgctxt ""
 #~ "description.xml\n"

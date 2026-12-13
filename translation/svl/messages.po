@@ -40,19 +40,19 @@ msgstr "СӘТТІ"
 #: include/svl/svl.hrc:31
 msgctxt "GRTSTR_QUIRKY"
 msgid "QUIRKY"
-msgstr "БІРТҮРЛІ"
+msgstr "АУЫТҚУ БАР"
 
 #. DAmDx
 #: include/svl/svl.hrc:32
 msgctxt "GRTSTR_FAILED"
 msgid "FAILED"
-msgstr "АҚАУЛЫҚ"
+msgstr "СӘТСІЗ"
 
 #. kR2Uu
 #: include/svl/svl.hrc:33
 msgctxt "GRTSTR_SKIPPED"
 msgid "SKIPPED"
-msgstr "АТТАЛДЫ"
+msgstr "ӨТКІЗІЛДІ"
 
 #. wH3TZ
 msgctxt "stock"
@@ -112,7 +112,7 @@ msgstr "Ө_шіру"
 #. C69Fy
 msgctxt "stock"
 msgid "_Reset"
-msgstr "Таста_у"
+msgstr "Бастапқы күйге _келтіру"
 
 #. mgpxh
 msgctxt "stock"

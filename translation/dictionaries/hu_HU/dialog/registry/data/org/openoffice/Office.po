@@ -34,7 +34,7 @@ msgctxt ""
 "Label\n"
 "value.text"
 msgid "Hungarian Sentence Checking"
-msgstr "Грамматиканы тексеру (венгр)"
+msgstr "Грамматиканы тексеру (венгр тілі)"
 
 #~ msgctxt ""
 #~ "OptionsDialog.xcu\n"
