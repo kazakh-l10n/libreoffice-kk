@@ -1,0 +1,163 @@
+#. extracted from extras/source/gallery/share
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: https://bugs.libreoffice.org/enter_bug.cgi?product=LibreOffice&bug_status=UNCONFIRMED&component=UI\n"
+"POT-Creation-Date: 2022-12-21 18:06+0100\n"
+"PO-Revision-Date: 2025-03-04 18:55+0000\n"
+"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"Language-Team: Kazakh <https://translations.documentfoundation.org/projects/libo_ui-master/extrassourcegalleryshare/kk/>\n"
+"Language: kk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Accelerator-Marker: ~\n"
+"X-Generator: Weblate 5.10.1\n"
+"X-POOTLE-MTIME: 1519742936.000000\n"
+
+#. 88PiB
+#: gallery_names.ulf
+msgctxt ""
+"gallery_names.ulf\n"
+"arrows_name\n"
+"LngText.text"
+msgid "Arrows"
+msgstr "Бағдаршалар"
+
+#. Fcud3
+#: gallery_names.ulf
+msgctxt ""
+"gallery_names.ulf\n"
+"backgrounds_name\n"
+"LngText.text"
+msgid "Backgrounds"
+msgstr "Фондар"
+
+#. apeRs
+#: gallery_names.ulf
+msgctxt ""
+"gallery_names.ulf\n"
+"bullets_name\n"
+"LngText.text"
+msgid "Bullets"
+msgstr "Маркерлер"
+
+#. LddYM
+#: gallery_names.ulf
+msgctxt ""
+"gallery_names.ulf\n"
+"bpmn_name\n"
+"LngText.text"
+msgid "BPMN"
+msgstr "BPMN"
+
+#. QY2xF
+#: gallery_names.ulf
+msgctxt ""
+"gallery_names.ulf\n"
+"diagrams_name\n"
+"LngText.text"
+msgid "Diagrams"
+msgstr "Диаграммалар"
+
+#. Hu7eP
+#: gallery_names.ulf
+msgctxt ""
+"gallery_names.ulf\n"
+"flowchart_name\n"
+"LngText.text"
+msgid "Flow chart"
+msgstr "Блок схема"
+
+#. mdGnB
+#: gallery_names.ulf
+msgctxt ""
+"gallery_names.ulf\n"
+"icons_name\n"
+"LngText.text"
+msgid "Icons"
+msgstr "Таңбашалар"
+
+#. oQBvV
+#: gallery_names.ulf
+msgctxt ""
+"gallery_names.ulf\n"
+"network_name\n"
+"LngText.text"
+msgid "Network"
+msgstr "Желі"
+
+#. zEAoE
+#: gallery_names.ulf
+msgctxt ""
+"gallery_names.ulf\n"
+"shapes_name\n"
+"LngText.text"
+msgid "Shapes"
+msgstr "Пішіндер"
+
+#. pjF4a
+#: gallery_names.ulf
+msgctxt ""
+"gallery_names.ulf\n"
+"sounds_name\n"
+"LngText.text"
+msgid "Sounds"
+msgstr "Дыбыстар"
+
+#~ msgctxt ""
+#~ "gallery_names.ulf\n"
+#~ "computers\n"
+#~ "LngText.text"
+#~ msgid "Computers"
+#~ msgstr "Компьютерлер"
+
+#~ msgctxt ""
+#~ "gallery_names.ulf\n"
+#~ "education\n"
+#~ "LngText.text"
+#~ msgid "School & University"
+#~ msgstr "Мектеп және университет"
+
+#~ msgctxt ""
+#~ "gallery_names.ulf\n"
+#~ "environment\n"
+#~ "LngText.text"
+#~ msgid "Environment"
+#~ msgstr "Айналасы"
+
+#~ msgctxt ""
+#~ "gallery_names.ulf\n"
+#~ "finance\n"
+#~ "LngText.text"
+#~ msgid "Finance"
+#~ msgstr "Қаржы"
+
+#~ msgctxt ""
+#~ "gallery_names.ulf\n"
+#~ "people\n"
+#~ "LngText.text"
+#~ msgid "People"
+#~ msgstr "Адамдар"
+
+#~ msgctxt ""
+#~ "gallery_names.ulf\n"
+#~ "symbols\n"
+#~ "LngText.text"
+#~ msgid "Symbols"
+#~ msgstr "Таңбалар"
+
+#~ msgctxt ""
+#~ "gallery_names.ulf\n"
+#~ "txtshapes\n"
+#~ "LngText.text"
+#~ msgid "Text Shapes"
+#~ msgstr "Мәтіндік пішіндер"
+
+#~ msgctxt ""
+#~ "gallery_names.ulf\n"
+#~ "transportation\n"
+#~ "LngText.text"
+#~ msgid "Transportation"
+#~ msgstr "Транспортты қатынас"

@@ -1,0 +1,5481 @@
+#. extracted from vcl
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: https://bugs.libreoffice.org/enter_bug.cgi?product=LibreOffice&bug_status=UNCONFIRMED&component=UI\n"
+"POT-Creation-Date: 2026-11-23 17:59+0100\n"
+"PO-Revision-Date: 2026-07-06 11:11+0000\n"
+"Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>\n"
+"Language-Team: Kazakh <https://translations.documentfoundation.org/projects/libo_ui-master/vclmessages/kk/>\n"
+"Language: kk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Accelerator-Marker: ~\n"
+"X-Generator: LibreOffice\n"
+"X-POOTLE-MTIME: 1550413077.000000\n"
+
+#. h4Zjw
+#. * strings for the tabs
+#. To translators: chart/AttributeDialog
+#. chart2/source/controller/dialogs/dlg_ObjectProperties.cxx
+#: include/vcl/tabs.hrc:158
+msgctxt "RID_TAB_CHARTATTR_BORDER"
+msgid "Border"
+msgstr ""
+
+#. hzXQj
+#: include/vcl/tabs.hrc:159
+msgctxt "RID_TAB_CHARTATTR_AREA"
+msgid "Area"
+msgstr ""
+
+#. SRhPf
+#: include/vcl/tabs.hrc:160
+msgctxt "RID_TAB_CHARTATTR_TRANSPARENCE"
+msgid "Transparency"
+msgstr ""
+
+#. EfxF5
+#: include/vcl/tabs.hrc:161
+msgctxt "RID_TAB_CHARTATTR_FONT"
+msgid "Font"
+msgstr ""
+
+#. hVPCJ
+#: include/vcl/tabs.hrc:162
+msgctxt "RID_TAB_CHARTATTR_FONTEFFECTS"
+msgid "Font Effects"
+msgstr ""
+
+#. guUBD
+#: include/vcl/tabs.hrc:163
+msgctxt "RID_TAB_CHARTATTR_ALIGNMENT"
+msgid "Alignment"
+msgstr ""
+
+#. ijgiF
+#: include/vcl/tabs.hrc:164
+msgctxt "RID_TAB_CHARTATTR_ASIANTYPO"
+msgid "Asian Typography"
+msgstr ""
+
+#. AtnVF
+#: include/vcl/tabs.hrc:165
+msgctxt "RID_TAB_CHARTATTR_COLORPALETTE"
+msgid "Color Palette"
+msgstr ""
+
+#. HoSvx
+#: include/vcl/tabs.hrc:166
+msgctxt "RID_TAB_CHARTATTR_LINE"
+msgid "Line"
+msgstr ""
+
+#. Dm6p8
+#: include/vcl/tabs.hrc:167
+msgctxt "RID_TAB_CHARTATTR_NUMBERS"
+msgid "Numbers"
+msgstr ""
+
+#. BZVvj
+#: include/vcl/tabs.hrc:168
+msgctxt "RID_TAB_CHARTATTR_ERROR_X"
+msgid "X Error Bars"
+msgstr ""
+
+#. amAGq
+#: include/vcl/tabs.hrc:169
+msgctxt "RID_TAB_CHARTATTR_ERROR_Y"
+msgid "Y Error Bars"
+msgstr ""
+
+#. qUAGq
+#: include/vcl/tabs.hrc:170
+msgctxt "RID_TAB_CHARTATTR_TREND"
+msgid "Type"
+msgstr ""
+
+#. 4duCX
+#: include/vcl/tabs.hrc:171
+msgctxt "RID_TAB_CHARTATTR_TABLE"
+msgid "Data Table"
+msgstr ""
+
+#. 9odAJ
+#: include/vcl/tabs.hrc:172
+msgctxt "RID_TAB_CHARTATTR_LEGENDPOS"
+msgid "Position"
+msgstr ""
+
+#. DNkA9
+#: include/vcl/tabs.hrc:173
+msgctxt "RID_TAB_CHARTATTR_DATALABEL"
+msgid "Data Labels"
+msgstr ""
+
+#. iEQBF
+#: include/vcl/tabs.hrc:174
+msgctxt "RID_TAB_CHARTATTR_SCALE"
+msgid "Scale"
+msgstr ""
+
+#. S8NRs
+#: include/vcl/tabs.hrc:175
+msgctxt "RID_TAB_CHARTATTR_POSITIONING"
+msgid "Positioning"
+msgstr ""
+
+#. Z2ESG
+#: include/vcl/tabs.hrc:176
+msgctxt "RID_TAB_CHARTATTR_AXISLABEL"
+msgid "Label"
+msgstr ""
+
+#. jUAD3
+#: include/vcl/tabs.hrc:177
+msgctxt "RID_TAB_CHARTATTR_LAYOUT"
+msgid "Layout"
+msgstr ""
+
+#. p4gXz
+#: include/vcl/tabs.hrc:178
+msgctxt "RID_TAB_CHARTATTR_OPTIONS"
+msgid "Options"
+msgstr ""
+
+#. natny
+#. To translators: chart/CharDialog
+#. chart2/source/controller/dialogs/dlg_ShapeFont.cxx
+#: include/vcl/tabs.hrc:182
+msgctxt "RID_TAB_CHARTCHAR_FONT"
+msgid "Font"
+msgstr ""
+
+#. LCZpR
+#: include/vcl/tabs.hrc:183
+msgctxt "RID_TAB_CHARTCHAR_FONTEFFECTS"
+msgid "Font Effects"
+msgstr ""
+
+#. mYTf5
+#: include/vcl/tabs.hrc:184
+msgctxt "RID_TAB_CHARTCHAR_POSITION"
+msgid "Position"
+msgstr ""
+
+#. GDYyS
+#. To translators: chart/ParagraphDialog
+#. chart2/source/controller/dialogs/dlg_ShapeParagraph.cxx
+#: include/vcl/tabs.hrc:188
+msgctxt "RID_TAB_CHARTPARA_INDENTS"
+msgid "Indents & Spacing"
+msgstr ""
+
+#. AfVHo
+#: include/vcl/tabs.hrc:189
+msgctxt "RID_TAB_CHARTPARA_ALIGNMENT"
+msgid "Alignment"
+msgstr ""
+
+#. omEES
+#: include/vcl/tabs.hrc:190
+msgctxt "RID_TAB_CHARTPARA_ASIANTYPO"
+msgid "Asian Typography"
+msgstr ""
+
+#. FJGA2
+#: include/vcl/tabs.hrc:191
+msgctxt "RID_TAB_CHARTPARA_TABS"
+msgid "Tabs"
+msgstr ""
+
+#. b76yB
+#. To translators: chart/3DViewDialog
+#. chart2/source/controller/dialogs/dlg_View3D.cxx
+#: include/vcl/tabs.hrc:195
+msgctxt "RID_TAB_CHART3D_PERSPECTIVE"
+msgid "Perspective"
+msgstr ""
+
+#. gmJYT
+#: include/vcl/tabs.hrc:196
+msgctxt "RID_TAB_CHART3D_APPEARANCE"
+msgid "Appearance"
+msgstr ""
+
+#. dbivG
+#: include/vcl/tabs.hrc:197
+msgctxt "RID_TAB_CHART3D_ILLUMINATION"
+msgid "Illumination"
+msgstr ""
+
+#. uKYpp
+#. To translators: cui/CustomizeDialog
+#. cui/source/customize/cfg.cxx
+#: include/vcl/tabs.hrc:201
+msgctxt "RID_TAB_CUICUST_MENUS"
+msgid "Menus"
+msgstr ""
+
+#. RrUbL
+#: include/vcl/tabs.hrc:202
+msgctxt "RID_TAB_CUICUST_TOOLBARS"
+msgid "Toolbars"
+msgstr ""
+
+#. PyGYF
+#: include/vcl/tabs.hrc:203
+msgctxt "RID_TAB_CUICUST_CONTEXTMENUS"
+msgid "Context Menus"
+msgstr ""
+
+#. wBcwc
+#: include/vcl/tabs.hrc:204
+msgctxt "RID_TAB_CUICUST_KEYBOARD"
+msgid "Keyboard"
+msgstr ""
+
+#. vaWJk
+#: include/vcl/tabs.hrc:205
+msgctxt "RID_TAB_CUICUST_EVENTS"
+msgid "Events"
+msgstr ""
+
+#. BnntL
+#. To translators: cui/UIPickerDialog
+#. cui/source/dialogs/uipickerdlg.cxx
+#: include/vcl/tabs.hrc:209
+msgctxt "RID_TAB_CUIUIPICK_MODE"
+msgid "UI Mode"
+msgstr ""
+
+#. 8S3yF
+#: include/vcl/tabs.hrc:210
+msgctxt "RID_TAB_CUIUIPICK_TOOLBARS"
+msgid "Toolbars"
+msgstr ""
+
+#. 9ADrJ
+#. To translators: cui/HyperlinkDialog
+#. cui/source/dialogs/hyperlinkdlg.cxx
+#: include/vcl/tabs.hrc:214
+msgctxt "RID_TAB_CUILINK_INTERNET"
+msgid "~Internet"
+msgstr ""
+
+#. tihMA
+#: include/vcl/tabs.hrc:215
+msgctxt "RID_TAB_CUILINK_MAIL"
+msgid "~Mail"
+msgstr ""
+
+#. Cekdq
+#: include/vcl/tabs.hrc:216
+msgctxt "RID_TAB_CUILINK_DOC"
+msgid "~Document"
+msgstr ""
+
+#. WDyqG
+#: include/vcl/tabs.hrc:217
+msgctxt "RID_TAB_CUILINK_DOCN"
+msgid "~New Document"
+msgstr ""
+
+#. RhVPf
+#. To translators: cui/AutoCorrectDialog
+#. cui/source/tabpages/autocdlg.cxx
+#: include/vcl/tabs.hrc:221
+msgctxt "RID_TAB_CUIOFA_REPLACE"
+msgid "Replace"
+msgstr ""
+
+#. RhDQa
+#: include/vcl/tabs.hrc:222
+msgctxt "RID_TAB_CUIOFA_EXCEPTIONS"
+msgid "Exceptions"
+msgstr ""
+
+#. aNis7
+#: include/vcl/tabs.hrc:223
+msgctxt "RID_TAB_CUIOFA_APPLY"
+msgid "Options"
+msgstr ""
+
+#. ECPtC
+#: include/vcl/tabs.hrc:224
+msgctxt "RID_TAB_CUIOFA_OPTIONS"
+msgid "Options"
+msgstr ""
+
+#. a6SZe
+#: include/vcl/tabs.hrc:225
+msgctxt "RID_TAB_CUIOFA_LOCALIZED"
+msgid "Localized Options"
+msgstr ""
+
+#. 2YGyf
+#: include/vcl/tabs.hrc:226
+msgctxt "RID_TAB_CUIOFA_WORDCOMPL"
+msgid "Word Completion"
+msgstr ""
+
+#. becdh
+#: include/vcl/tabs.hrc:227
+msgctxt "RID_TAB_CUIOFA_SMARTTAG"
+msgid "Smart Tags"
+msgstr ""
+
+#. CkEHC
+#. To translators: cui/CalloutDialog
+#. cui/source/tabpages/labdlg.cxx
+#: include/vcl/tabs.hrc:231
+msgctxt "RID_TAB_CUICALL_POSSIZE"
+msgid "Position and Size"
+msgstr ""
+
+#. V4xED
+#: include/vcl/tabs.hrc:232
+msgctxt "RID_TAB_CUICALL_CALLOUT"
+msgid "Callout"
+msgstr ""
+
+#. k2dGD
+#. To translators: cui/PositionAndSizeDialog
+#. cui/source/tabpages/transfrm.cxx
+#: include/vcl/tabs.hrc:236
+msgctxt "RID_TAB_CUIPOSSIZE_POSSIZE"
+msgid "Position and Size"
+msgstr ""
+
+#. Gm62B
+#: include/vcl/tabs.hrc:237
+msgctxt "RID_TAB_CUIPOSSIZE_ROTATION"
+msgid "Rotation"
+msgstr ""
+
+#. sJ4Qz
+#: include/vcl/tabs.hrc:238
+msgctxt "RID_TAB_CUIPOSSIZE_SLANT"
+msgid "Slant & Corner Radius"
+msgstr ""
+
+#. FqBMJ
+#. To translators: cui/SearchFormatDialog
+#. cui/source/dialogs/srchxtra.cxx
+#: include/vcl/tabs.hrc:242
+msgctxt "RID_TAB_CUISEARCH_FONT"
+msgid "Font"
+msgstr ""
+
+#. 3iXVU
+#: include/vcl/tabs.hrc:243
+msgctxt "RID_TAB_CUISEARCH_FONTEFFECTS"
+msgid "Font Effects"
+msgstr ""
+
+#. 435v2
+#: include/vcl/tabs.hrc:244
+msgctxt "RID_TAB_CUISEARCH_POSITION"
+msgid "Position"
+msgstr ""
+
+#. sa3Eq
+#: include/vcl/tabs.hrc:245
+msgctxt "RID_TAB_CUISEARCH_ASIANLAYOUT"
+msgid "Asian Layout"
+msgstr ""
+
+#. wtfCa
+#: include/vcl/tabs.hrc:246
+msgctxt "RID_TAB_CUISEARCH_INDENTS"
+msgid "Indents & Spacing"
+msgstr ""
+
+#. xFvrj
+#: include/vcl/tabs.hrc:247
+msgctxt "RID_TAB_CUISEARCH_ALIGNMENT"
+msgid "Alignment"
+msgstr ""
+
+#. XTZGF
+#: include/vcl/tabs.hrc:248
+msgctxt "RID_TAB_CUISEARCH_TEXTFLOW"
+msgid "Text Flow"
+msgstr ""
+
+#. RC4ZL
+#: include/vcl/tabs.hrc:249
+msgctxt "RID_TAB_CUISEARCH_ASIANTYPO"
+msgid "Asian Typography"
+msgstr ""
+
+#. fj6wd
+#: include/vcl/tabs.hrc:250
+msgctxt "RID_TAB_CUISEARCH_HIGHLIGHTING"
+msgid "Highlighting"
+msgstr ""
+
+#. LCV3p
+#. To translators: cui/FormatCellsDialog
+#. cui/source/dialogs/sdrcelldlg.cxx
+#: include/vcl/tabs.hrc:254
+msgctxt "RID_TAB_CUICELLS_FONT"
+msgid "Font"
+msgstr ""
+
+#. 2UXAc
+#: include/vcl/tabs.hrc:255
+msgctxt "RID_TAB_CUICELLS_FONTEFFECTS"
+msgid "Font Effects"
+msgstr ""
+
+#. FGwAF
+#: include/vcl/tabs.hrc:256
+msgctxt "RID_TAB_CUICELLS_POSITION"
+msgid "Position"
+msgstr ""
+
+#. MMkDy
+#. font
+#: include/vcl/tabs.hrc:257
+msgctxt "RID_TAB_CUICELLS_HIGHLIGHTING"
+msgid "Highlighting"
+msgstr ""
+
+#. CALXv
+#: include/vcl/tabs.hrc:258
+msgctxt "RID_TAB_CUICELLS_INDENTS"
+msgid "Indents & Spacing"
+msgstr ""
+
+#. EFCTV
+#: include/vcl/tabs.hrc:259
+msgctxt "RID_TAB_CUICELLS_ASIANTYPO"
+msgid "Asian Typography"
+msgstr ""
+
+#. 8xAAp
+#: include/vcl/tabs.hrc:260
+msgctxt "RID_TAB_CUICELLS_ALIGNMENT"
+msgid "Alignment"
+msgstr ""
+
+#. HE6xb
+#: include/vcl/tabs.hrc:261
+msgctxt "RID_TAB_CUICELLS_BORDER"
+msgid "Border"
+msgstr ""
+
+#. mS7Bx
+#: include/vcl/tabs.hrc:262
+msgctxt "RID_TAB_CUICELLS_BACKGROUND"
+msgid "Background"
+msgstr ""
+
+#. JgEck
+#: include/vcl/tabs.hrc:263
+msgctxt "RID_TAB_CUICELLS_SHADOW"
+msgid "Shadowing"
+msgstr ""
+
+#. mJoAT
+#. To translators: cui/BorderAreaTransparencyDialog|BorderBackgroundDialog
+#. cui/source/tabpages/bbdlg.cxx
+#: include/vcl/tabs.hrc:267
+msgctxt "RID_TAB_CUIBORDER_BORDER"
+msgid "Border"
+msgstr ""
+
+#. mpbFh
+#: include/vcl/tabs.hrc:268
+msgctxt "RID_TAB_CUIBORDER_AREA"
+msgid "Area"
+msgstr ""
+
+#. qNWg8
+#: include/vcl/tabs.hrc:269
+msgctxt "RID_TAB_CUIBORDER_BACKGROUND"
+msgid "Background"
+msgstr ""
+
+#. oXf5k
+#: include/vcl/tabs.hrc:270
+msgctxt "RID_TAB_CUIBORDER_TRANSPARENCE"
+msgid "Transparency"
+msgstr ""
+
+#. QDspE
+#. To translators: cui/LineDialog
+#. cui/source/tabpages/tabline.cxx
+#: include/vcl/tabs.hrc:274
+msgctxt "RID_TAB_CUILINE_LINE"
+msgid "Line"
+msgstr ""
+
+#. pncAa
+#: include/vcl/tabs.hrc:275
+msgctxt "RID_TAB_CUILINE_SHADOW"
+msgid "Shadowing"
+msgstr ""
+
+#. QjeiG
+#: include/vcl/tabs.hrc:276
+msgctxt "RID_TAB_CUILINE_LINESTYLE"
+msgid "Line Style"
+msgstr ""
+
+#. AyfDY
+#: include/vcl/tabs.hrc:277
+msgctxt "RID_TAB_CUILINE_ARROWSTYLE"
+msgid "Arrow Style"
+msgstr ""
+
+#. 9VZdZ
+#. To translators: cui/AreaDialog
+#. cui/source/tabpages/tabarea.cxx
+#: include/vcl/tabs.hrc:281
+msgctxt "RID_TAB_CUIAREA_AREA"
+msgid "Area"
+msgstr ""
+
+#. Cv68D
+#: include/vcl/tabs.hrc:282
+msgctxt "RID_TAB_CUIAREA_SHADOW"
+msgid "Shadowing"
+msgstr ""
+
+#. HvF9G
+#: include/vcl/tabs.hrc:283
+msgctxt "RID_TAB_CUIAREA_TRANSPARENCE"
+msgid "Transparency"
+msgstr ""
+
+#. oovQa
+#. To translators: cui/TextDialog
+#. cui/source/tabpages/textanim.cxx
+#: include/vcl/tabs.hrc:287
+msgctxt "RID_TAB_CUITEXT_TEXT"
+msgid "Text"
+msgstr ""
+
+#. CnRGh
+#: include/vcl/tabs.hrc:288
+msgctxt "RID_TAB_CUITEXT_TEXTANIMATION"
+msgid "Text Animation"
+msgstr ""
+
+#. 3BpFo
+#: include/vcl/tabs.hrc:289
+msgctxt "RID_TAB_CUITEXT_COLUMNS"
+msgid "Columns"
+msgstr ""
+
+#. G45EC
+#. To translators: cui/GalleryThemeDialog
+#. cui/source/dialogs/cuigaldlg.cxx
+#: include/vcl/tabs.hrc:293
+msgctxt "RID_TAB_CUIGAL_ORGANIZER"
+msgid "General"
+msgstr ""
+
+#. o7HiF
+#: include/vcl/tabs.hrc:294
+msgctxt "RID_TAB_CUIGAL_FILES"
+msgid "Files"
+msgstr ""
+
+#. GpDvT
+#. To translators: sc/FormatCellsDialog
+#. sc/source/ui/attrdlg/attrdlg.cxx
+#: include/vcl/tabs.hrc:298
+msgctxt "RID_TAB_SCCELLS_NUMBERS"
+msgid "Numbers"
+msgstr ""
+
+#. aABQC
+#: include/vcl/tabs.hrc:299
+msgctxt "RID_TAB_SCCELLS_FONT"
+msgid "Font"
+msgstr ""
+
+#. XDwFB
+#: include/vcl/tabs.hrc:300
+msgctxt "RID_TAB_SCCELLS_FONTEFFECTS"
+msgid "Font Effects"
+msgstr ""
+
+#. cCSCL
+#: include/vcl/tabs.hrc:301
+msgctxt "RID_TAB_SCCELLS_ALIGNMENT"
+msgid "Alignment"
+msgstr ""
+
+#. ghvTm
+#: include/vcl/tabs.hrc:302
+msgctxt "RID_TAB_SCCELLS_ASIANTYPO"
+msgid "Asian Typography"
+msgstr ""
+
+#. BVHMn
+#: include/vcl/tabs.hrc:303
+msgctxt "RID_TAB_SCCELLS_BORDER"
+msgid "Border"
+msgstr ""
+
+#. Rok5Q
+#: include/vcl/tabs.hrc:304
+msgctxt "RID_TAB_SCCELLS_BACKGROUND"
+msgid "Background"
+msgstr ""
+
+#. 3AbTD
+#: include/vcl/tabs.hrc:305
+msgctxt "RID_TAB_SCCELLS_PROTECTION"
+msgid "Cell Protection"
+msgstr ""
+
+#. cUEW9
+#. To translators: sc/ParaTemplateDialog|PageTemplateDialog|DrawTemplateDialog
+#. sc/source/ui/styleui/styledlg.cxx
+#: include/vcl/tabs.hrc:309
+msgctxt "RID_TAB_SCSTYLE_PAGE"
+msgid "Page"
+msgstr ""
+
+#. FwKF4
+#: include/vcl/tabs.hrc:310
+msgctxt "RID_TAB_SCSTYLE_BORDER"
+msgid "Border"
+msgstr ""
+
+#. abHe8
+#: include/vcl/tabs.hrc:311
+msgctxt "RID_TAB_SCSTYLE_BACKGROUND"
+msgid "Background"
+msgstr ""
+
+#. FT8AE
+#: include/vcl/tabs.hrc:312
+msgctxt "RID_TAB_SCSTYLE_HEADER"
+msgid "Header"
+msgstr ""
+
+#. VhbUW
+#: include/vcl/tabs.hrc:313
+msgctxt "RID_TAB_SCSTYLE_FOOTER"
+msgid "Footer"
+msgstr ""
+
+#. Bvzpz
+#: include/vcl/tabs.hrc:314
+msgctxt "RID_TAB_SCSTYLE_SHEET"
+msgid "Sheet"
+msgstr ""
+
+#. 6REYC
+#: include/vcl/tabs.hrc:315
+msgctxt "RID_TAB_SCSTYLE_NUMBERS"
+msgid "Numbers"
+msgstr ""
+
+#. NfEmu
+#: include/vcl/tabs.hrc:316
+msgctxt "RID_TAB_SCSTYLE_FONT"
+msgid "Font"
+msgstr ""
+
+#. rTK4V
+#: include/vcl/tabs.hrc:317
+msgctxt "RID_TAB_SCSTYLE_FONTEFFECTTAB_S"
+msgid "Font Effects"
+msgstr ""
+
+#. RpQ6M
+#: include/vcl/tabs.hrc:318
+msgctxt "RID_TAB_SCSTYLE_ALIGNMENT"
+msgid "Alignment"
+msgstr ""
+
+#. CBncE
+#: include/vcl/tabs.hrc:319
+msgctxt "RID_TAB_SCSTYLE_ASIANTYPO"
+msgid "Asian Typography"
+msgstr ""
+
+#. xqTcf
+#: include/vcl/tabs.hrc:320
+msgctxt "RID_TAB_SCSTYLE_PROTECTION"
+msgid "Cell Protection"
+msgstr ""
+
+#. RoB22
+#: include/vcl/tabs.hrc:321
+msgctxt "RID_TAB_SCSTYLE_LINE"
+msgid "Line"
+msgstr ""
+
+#. ZzGVF
+#: include/vcl/tabs.hrc:322
+msgctxt "RID_TAB_SCSTYLE_AREA"
+msgid "Area"
+msgstr ""
+
+#. kGmwR
+#: include/vcl/tabs.hrc:323
+msgctxt "RID_TAB_SCSTYLE_SHADOW"
+msgid "Shadowing"
+msgstr ""
+
+#. PiCNW
+#: include/vcl/tabs.hrc:324
+msgctxt "RID_TAB_SCSTYLE_TRANSPARENCE"
+msgid "Transparency"
+msgstr ""
+
+#. Arn3R
+#: include/vcl/tabs.hrc:325
+msgctxt "RID_TAB_SCSTYLE_INDENTS"
+msgid "Indents & Spacing"
+msgstr ""
+
+#. Ug4cZ
+#: include/vcl/tabs.hrc:326
+msgctxt "RID_TAB_SCSTYLE_TEXT"
+msgid "Text"
+msgstr ""
+
+#. rC3B9
+#: include/vcl/tabs.hrc:327
+msgctxt "RID_TAB_SCSTYLE_TEXTANIMATION"
+msgid "Text Animation"
+msgstr ""
+
+#. DTRpU
+#: include/vcl/tabs.hrc:328
+msgctxt "RID_TAB_SCSTYLE_DIMENSIONING"
+msgid "Dimensioning"
+msgstr ""
+
+#. 58i3n
+#: include/vcl/tabs.hrc:329
+msgctxt "RID_TAB_SCSTYLE_TABS"
+msgid "Tabs"
+msgstr ""
+
+#. KmNnN
+#: include/vcl/tabs.hrc:330
+msgctxt "RID_TAB_SCSTYLE_HIGHLIGHTING"
+msgid "Highlighting"
+msgstr ""
+
+#. CG35B
+#. To translators: sc/CharDialog|ParagraphDialog
+#. sc/source/ui/miscdlgs/textdlgs.cxx
+#: include/vcl/tabs.hrc:334
+msgctxt "RID_TAB_SCCHAR_FONT"
+msgid "Font"
+msgstr ""
+
+#. SwzFr
+#: include/vcl/tabs.hrc:335
+msgctxt "RID_TAB_SCCHAR_FONTEFFECTS"
+msgid "Font Effects"
+msgstr ""
+
+#. EFdXs
+#: include/vcl/tabs.hrc:336
+msgctxt "RID_TAB_SCCHAR_POSITION"
+msgid "Position"
+msgstr ""
+
+#. BAgv9
+#: include/vcl/tabs.hrc:337
+msgctxt "RID_TAB_SCCHAR_HIGHLIGHTING"
+msgid "Highlighting"
+msgstr ""
+
+#. 8oDH7
+#: include/vcl/tabs.hrc:338
+msgctxt "RID_TAB_SCPARA_INDENTS"
+msgid "Indents & Spacing"
+msgstr ""
+
+#. 4M27K
+#: include/vcl/tabs.hrc:339
+msgctxt "RID_TAB_SCPARA_ALIGNMENT"
+msgid "Alignment"
+msgstr ""
+
+#. ptGEv
+#: include/vcl/tabs.hrc:340
+msgctxt "RID_TAB_SCPARA_ASIANTYPO"
+msgid "Asian Typography"
+msgstr ""
+
+#. mygSn
+#: include/vcl/tabs.hrc:341
+msgctxt "RID_TAB_SCPARA_TABS"
+msgid "Tabs"
+msgstr ""
+
+#. CsRug
+#. To translators: sc/SortDialog
+#. sc/source/ui/dbgui/sortdlg.cxx
+#: include/vcl/tabs.hrc:345
+msgctxt "RID_TAB_SCSORT_SORT"
+msgid "Sort Criteria"
+msgstr ""
+
+#. diZrg
+#: include/vcl/tabs.hrc:346
+msgctxt "RID_TAB_SCSORT_OPTIONS"
+msgid "Options"
+msgstr ""
+
+#. 7LdrW
+#. To translators: sc/SubTotalDialog
+#. sc/source/ui/dbgui/subtdlg.cxx
+#: include/vcl/tabs.hrc:350
+msgctxt "RID_TAB_SCSUBTOTAL_1ST"
+msgid "1st Group"
+msgstr ""
+
+#. SK82v
+#: include/vcl/tabs.hrc:351
+msgctxt "RID_TAB_SCSUBTOTAL_2ND"
+msgid "2nd Group"
+msgstr ""
+
+#. RxDME
+#: include/vcl/tabs.hrc:352
+msgctxt "RID_TAB_SCSUBTOTAL_3RD"
+msgid "3rd Group"
+msgstr ""
+
+#. 3FchQ
+#: include/vcl/tabs.hrc:353
+msgctxt "RID_TAB_SCSUBTOTAL_OPTIONS"
+msgid "Options"
+msgstr ""
+
+#. AiD3h
+#. To translators: sc/HeaderDialog|FooterDialog
+#. sc/source/ui/pagedlg/hfedtdlg.cxx
+#: include/vcl/tabs.hrc:357
+msgctxt "RID_TAB_SCHFEDIT_HEADER"
+msgid "Header"
+msgstr ""
+
+#. WxUi7
+#: include/vcl/tabs.hrc:358
+msgctxt "RID_TAB_SCHFEDIT_FOOTER"
+msgid "Footer"
+msgstr ""
+
+#. AaoEE
+#: include/vcl/tabs.hrc:359
+msgctxt "RID_TAB_SCHFEDIT_HEADER_FIRST"
+msgid "Header (first)"
+msgstr ""
+
+#. gVjjb
+#: include/vcl/tabs.hrc:360
+msgctxt "RID_TAB_SCHFEDIT_HEADER_LEFT"
+msgid "Header (left)"
+msgstr ""
+
+#. v6AUw
+#: include/vcl/tabs.hrc:361
+msgctxt "RID_TAB_SCHFEDIT_HEADER_RIGHT"
+msgid "Header (right)"
+msgstr ""
+
+#. 9GjE5
+#: include/vcl/tabs.hrc:362
+msgctxt "RID_TAB_SCHFEDIT_FOOTER_FIRST"
+msgid "Footer (first)"
+msgstr ""
+
+#. eAUC5
+#: include/vcl/tabs.hrc:363
+msgctxt "RID_TAB_SCHFEDIT_FOOTER_LEFT"
+msgid "Footer (left)"
+msgstr ""
+
+#. wUEUf
+#: include/vcl/tabs.hrc:364
+msgctxt "RID_TAB_SCHFEDIT_FOOTER_RIGHT"
+msgid "Footer (right)"
+msgstr ""
+
+#. t54GA
+#. To translators: sc/ValidationDialog
+#. sc/source/ui/dbgui/validate.cxx
+#: include/vcl/tabs.hrc:368
+msgctxt "RID_TAB_SCVALID_CRITERIA"
+msgid "Criteria"
+msgstr ""
+
+#. BhGvG
+#: include/vcl/tabs.hrc:369
+msgctxt "RID_TAB_SCVALID_INPUT"
+msgid "Input Help"
+msgstr ""
+
+#. fKtqd
+#: include/vcl/tabs.hrc:370
+msgctxt "RID_TAB_SCVALID_ERROR"
+msgid "Error Alert"
+msgstr ""
+
+#. QGUQM
+#. To translators: sc/SfxDocumentInfoDialog
+#. sc/source/ui/docshell/docsh.cxx
+#: include/vcl/tabs.hrc:374
+msgctxt "RID_TAB_SCDOCINFO_STATISTICS"
+msgid "Statistics"
+msgstr ""
+
+#. GSW3C
+#. To translators: sw/CharacterPropertiesDialog
+#. sw/source/ui/chrdlg/chardlg.cxx
+#: include/vcl/tabs.hrc:378
+msgctxt "RID_TAB_FONT"
+msgid "Font"
+msgstr "Қаріп"
+
+#. qnz2s
+#: include/vcl/tabs.hrc:379
+msgctxt "RID_TAB_FONTEFFECTS"
+msgid "Font Effects"
+msgstr "Қаріп эффекттері"
+
+#. 8SfAE
+#: include/vcl/tabs.hrc:380
+msgctxt "RID_TAB_POSITION"
+msgid "Position"
+msgstr "Орны"
+
+#. DeZpe
+#: include/vcl/tabs.hrc:381
+msgctxt "RID_TAB_ASIANLAYOUT"
+msgid "Asian Layout"
+msgstr "Шығысазиялық мәтіннің белгіленуі"
+
+#. WhCBk
+#: include/vcl/tabs.hrc:382
+msgctxt "RID_TAB_BACKGROUND"
+msgid "Background"
+msgstr "Фон"
+
+#. sACtL
+#: include/vcl/tabs.hrc:383 include/vcl/tabs.hrc:394
+msgctxt "RID_TAB_BORDER"
+msgid "Border"
+msgstr "Шекара"
+
+#. ZSCk6
+#. To translators: sw/ParagraphPropertiesDialog
+#. sw/source/ui/chrdlg/pardlg.cxx
+#: include/vcl/tabs.hrc:387
+msgctxt "RID_TAB_INDENTS"
+msgid "Indents & Spacing"
+msgstr "Шегіністер мен аралықтар"
+
+#. oMhpA
+#: include/vcl/tabs.hrc:388
+msgctxt "RID_TAB_ALIGNMENT"
+msgid "Alignment"
+msgstr "Туралау"
+
+#. 5HaZy
+#: include/vcl/tabs.hrc:389
+msgctxt "RID_TAB_TEXTFLOW"
+msgid "Text Flow"
+msgstr "Мәтін ағыны"
+
+#. 42ijj
+#: include/vcl/tabs.hrc:390
+msgctxt "RID_TAB_ASIANTYPO"
+msgid "Asian Typography"
+msgstr "Азиялық типография"
+
+#. aVFmH
+#: include/vcl/tabs.hrc:391
+msgctxt "RID_TAB_OUTLINELIST"
+msgid "Outline & List"
+msgstr "Құрылым мен тізім"
+
+#. FBzmP
+#: include/vcl/tabs.hrc:392
+msgctxt "RID_TAB_TABS"
+msgid "Tabs"
+msgstr "Табуляция"
+
+#. EgtJD
+#: include/vcl/tabs.hrc:393
+msgctxt "RID_TAB_DROPCAPS"
+msgid "Drop Caps"
+msgstr "Әріпше"
+
+#. fEyCZ
+#: include/vcl/tabs.hrc:395
+msgctxt "RID_TAB_AREA"
+msgid "Area"
+msgstr "Аймақ"
+
+#. manex
+#: include/vcl/tabs.hrc:396
+msgctxt "RID_TAB_TRANSPARENCE"
+msgid "Transparency"
+msgstr "Мөлдірлілігі"
+
+#. XXmpb
+#. To translators: sw/TemplateDialogX (styles)
+#. sw/source/ui/fmtui/tmpdlg.cxx
+#: include/vcl/tabs.hrc:400
+msgctxt "RID_TAB_SWSTYLE_FONT"
+msgid "Font"
+msgstr ""
+
+#. UeekJ
+#: include/vcl/tabs.hrc:401
+msgctxt "RID_TAB_SWSTYLE_FONTEFFECTS"
+msgid "Font Effects"
+msgstr ""
+
+#. HfUqJ
+#: include/vcl/tabs.hrc:402
+msgctxt "RID_TAB_SWSTYLE_POSITION"
+msgid "Position"
+msgstr ""
+
+#. KnC6E
+#: include/vcl/tabs.hrc:403
+msgctxt "RID_TAB_SWSTYLE_ASIANLAYOUT"
+msgid "Asian Layout"
+msgstr ""
+
+#. LzCSi
+#: include/vcl/tabs.hrc:404
+msgctxt "RID_TAB_SWSTYLE_HIGHLIGHTING"
+msgid "Highlighting"
+msgstr ""
+
+#. AvE5f
+#: include/vcl/tabs.hrc:405
+msgctxt "RID_TAB_SWSTYLE_BORDER"
+msgid "Border"
+msgstr ""
+
+#. CzGXG
+#: include/vcl/tabs.hrc:406
+msgctxt "RID_TAB_SWSTYLE_TEXTFLOW"
+msgid "Text Flow"
+msgstr ""
+
+#. sSkEM
+#: include/vcl/tabs.hrc:407
+msgctxt "RID_TAB_SWSTYLE_ALIGNMENT"
+msgid "Alignment"
+msgstr ""
+
+#. BCVGm
+#: include/vcl/tabs.hrc:408
+msgctxt "RID_TAB_SWSTYLE_INDENTS"
+msgid "Indents & Spacing"
+msgstr ""
+
+#. 3s5Lv
+#: include/vcl/tabs.hrc:409
+msgctxt "RID_TAB_SWSTYLE_DROPCAPS"
+msgid "Drop Caps"
+msgstr ""
+
+#. Q9aYN
+#: include/vcl/tabs.hrc:410
+msgctxt "RID_TAB_SWSTYLE_AREA"
+msgid "Area"
+msgstr ""
+
+#. Q4N99
+#: include/vcl/tabs.hrc:411
+msgctxt "RID_TAB_SWSTYLE_TRANSPARENCE"
+msgid "Transparency"
+msgstr ""
+
+#. wGH8Y
+#: include/vcl/tabs.hrc:412
+msgctxt "RID_TAB_SWSTYLE_TABS"
+msgid "Tabs"
+msgstr ""
+
+#. ZkXab
+#: include/vcl/tabs.hrc:413
+msgctxt "RID_TAB_SWSTYLE_OUTLINELIST"
+msgid "Outline & List"
+msgstr ""
+
+#. 2VSzV
+#: include/vcl/tabs.hrc:414
+msgctxt "RID_TAB_SWSTYLE_CONDITION"
+msgid "Condition"
+msgstr ""
+
+#. DAzcG
+#: include/vcl/tabs.hrc:415
+msgctxt "RID_TAB_SWSTYLE_ASIANTYPO"
+msgid "Asian Typography"
+msgstr ""
+
+#. DcmTL
+#: include/vcl/tabs.hrc:416
+msgctxt "RID_TAB_SWSTYLE_PAGE"
+msgid "Page"
+msgstr ""
+
+#. CSDLV
+#: include/vcl/tabs.hrc:417
+msgctxt "RID_TAB_SWSTYLE_HEADER"
+msgid "Header"
+msgstr ""
+
+#. ygwaB
+#: include/vcl/tabs.hrc:418
+msgctxt "RID_TAB_SWSTYLE_FOOTER"
+msgid "Footer"
+msgstr ""
+
+#. WqenG
+#: include/vcl/tabs.hrc:419
+msgctxt "RID_TAB_SWSTYLE_COLUMNS"
+msgid "Columns"
+msgstr ""
+
+#. JNLa4
+#: include/vcl/tabs.hrc:420
+msgctxt "RID_TAB_SWSTYLE_FOOTNOTES"
+msgid "Footnote"
+msgstr ""
+
+#. LE3eJ
+#: include/vcl/tabs.hrc:421
+msgctxt "RID_TAB_SWSTYLE_TEXTGRID"
+msgid "Text Grid"
+msgstr ""
+
+#. mCHDp
+#: include/vcl/tabs.hrc:422
+msgctxt "RID_TAB_SWSTYLE_UNORDERED"
+msgid "Unordered"
+msgstr ""
+
+#. BqCsp
+#: include/vcl/tabs.hrc:423
+msgctxt "RID_TAB_SWSTYLE_ORDERED"
+msgid "Ordered"
+msgstr ""
+
+#. 79yAN
+#: include/vcl/tabs.hrc:424
+msgctxt "RID_TAB_SWSTYLE_OUTLINE"
+msgid "Outline"
+msgstr ""
+
+#. bQaim
+#: include/vcl/tabs.hrc:425
+msgctxt "RID_TAB_SWSTYLE_IMAGE"
+msgid "Image"
+msgstr ""
+
+#. YrqM8
+#: include/vcl/tabs.hrc:426
+msgctxt "RID_TAB_SWSTYLE_LIST_POSITION"
+msgid "Position"
+msgstr ""
+
+#. FQbQC
+#: include/vcl/tabs.hrc:427
+msgctxt "RID_TAB_SWSTYLE_CUSTOMIZE"
+msgid "Customize"
+msgstr ""
+
+#. AXFJw
+#: include/vcl/tabs.hrc:428
+msgctxt "RID_TAB_SWSTYLEFRAME_TYPE"
+msgid "Type"
+msgstr ""
+
+#. 2Qf2A
+#: include/vcl/tabs.hrc:429
+msgctxt "RID_TAB_SWSTYLE_FRAMEOPTIONS"
+msgid "Options"
+msgstr ""
+
+#. VuAFz
+#: include/vcl/tabs.hrc:430
+msgctxt "RID_TAB_SWSTYLE_FRAMEWRAP"
+msgid "Wrap"
+msgstr ""
+
+#. QrACe
+#: include/vcl/tabs.hrc:431
+msgctxt "RID_TAB_SWSTYLE_MACRO"
+msgid "Macro"
+msgstr ""
+
+#. GXZuf
+#. To translators: sw/Picture-|Object-|FrameDialog
+#. sw/source/ui/frmdlg/frmdlg.cxx
+#: include/vcl/tabs.hrc:435
+msgctxt "RID_TAB_SWFRAME_POSSIZE"
+msgid "Position and Size"
+msgstr ""
+
+#. 26H5B
+#: include/vcl/tabs.hrc:436
+msgctxt "RID_TAB_SWFRAME_FRAMEOPTIONS"
+msgid "Options"
+msgstr ""
+
+#. wQE5a
+#: include/vcl/tabs.hrc:437
+msgctxt "RID_TAB_SWFRAME_FRAMEWRAP"
+msgid "Wrap"
+msgstr ""
+
+#. 8VRXM
+#: include/vcl/tabs.hrc:438
+msgctxt "RID_TAB_SWFRAME_HYPERLINK"
+msgid "Hyperlink"
+msgstr ""
+
+#. G8Gf9
+#: include/vcl/tabs.hrc:439
+msgctxt "RID_TAB_SWFRAME_ROTATION"
+msgid "Rotation"
+msgstr ""
+
+#. jxZjQ
+#: include/vcl/tabs.hrc:440
+msgctxt "RID_TAB_SWFRAME_CROP"
+msgid "Crop"
+msgstr ""
+
+#. xAJau
+#: include/vcl/tabs.hrc:441
+msgctxt "RID_TAB_SWFRAME_CALLOUT"
+msgid "Callout"
+msgstr ""
+
+#. 2XDCw
+#: include/vcl/tabs.hrc:442
+msgctxt "RID_TAB_SWFRAME_SLANT"
+msgid "Slant & Corner Radius"
+msgstr ""
+
+#. FbsVj
+#: include/vcl/tabs.hrc:443
+msgctxt "RID_TAB_SWFRAME_BORDER"
+msgid "Border"
+msgstr ""
+
+#. n7E87
+#: include/vcl/tabs.hrc:444
+msgctxt "RID_TAB_SWFRAME_AREA"
+msgid "Area"
+msgstr ""
+
+#. BZhBD
+#: include/vcl/tabs.hrc:445
+msgctxt "RID_TAB_SWFRAME_TRANSPARENCE"
+msgid "Transparency"
+msgstr ""
+
+#. pGF22
+#: include/vcl/tabs.hrc:446
+msgctxt "RID_TAB_SWFRAME_COLUMNS"
+msgid "Columns"
+msgstr ""
+
+#. oUViB
+#: include/vcl/tabs.hrc:447
+msgctxt "RID_TAB_SWFRAME_MACRO"
+msgid "Macro"
+msgstr ""
+
+#. mexXw
+#. To translators: sw/FormatTablePage
+#. sw/source/ui/table/tabledlg.cxx
+#: include/vcl/tabs.hrc:451
+msgctxt "RID_TAB_SWTABLE_TABLE"
+msgid "Table"
+msgstr ""
+
+#. GfX8E
+#: include/vcl/tabs.hrc:452
+msgctxt "RID_TAB_SWTABLE_TEXTFLOW"
+msgid "Text Flow"
+msgstr ""
+
+#. SUAmf
+#: include/vcl/tabs.hrc:453
+msgctxt "RID_TAB_SWTABLE_COLUMNS"
+msgid "Columns"
+msgstr ""
+
+#. tDFdG
+#: include/vcl/tabs.hrc:454
+msgctxt "RID_TAB_SWTABLE_BORDER"
+msgid "Border"
+msgstr ""
+
+#. B48Bg
+#: include/vcl/tabs.hrc:455
+msgctxt "RID_TAB_SWTABLE_BACKGROUND"
+msgid "Background"
+msgstr ""
+
+#. jdp59
+#. To translators: sw/OutlineNumberingDialog
+#. sw/source/ui/misc/outline.cxx
+#: include/vcl/tabs.hrc:459
+msgctxt "RID_TAB_SWOUTLINE_NUMBERING"
+msgid "Numbering"
+msgstr ""
+
+#. NDk5f
+#: include/vcl/tabs.hrc:460
+msgctxt "RID_TAB_SWOUTLINE_POSITION"
+msgid "Position"
+msgstr ""
+
+#. DZQcn
+#. To translators: sw/TocDialog
+#. sw/source/ui/index/cnttab.cxx
+#: include/vcl/tabs.hrc:464
+msgctxt "RID_TAB_SWTOC_TYPE"
+msgid "Type"
+msgstr ""
+
+#. 8mutq
+#: include/vcl/tabs.hrc:465
+msgctxt "RID_TAB_SWTOC_ENTRIES"
+msgid "Entries"
+msgstr ""
+
+#. mJcFE
+#: include/vcl/tabs.hrc:466
+msgctxt "RID_TAB_SWTOC_STYLES"
+msgid "Styles"
+msgstr ""
+
+#. NsQ4M
+#: include/vcl/tabs.hrc:467
+msgctxt "RID_TAB_SWTOC_COLUMNS"
+msgid "Columns"
+msgstr ""
+
+#. tBEyE
+#: include/vcl/tabs.hrc:468
+msgctxt "RID_TAB_SWTOC_BACKGROUND"
+msgid "Background"
+msgstr ""
+
+#. JR4rn
+#. To translators: sw/InsertSectionDialog|FormatSectionDialog
+#. sw/source/ui/dialog/uiregionsw.cxx
+#: include/vcl/tabs.hrc:472
+msgctxt "RID_TAB_SWSECT_SECTION"
+msgid "Section"
+msgstr ""
+
+#. EkxCP
+#: include/vcl/tabs.hrc:473
+msgctxt "RID_TAB_SWSECT_COLUMNS"
+msgid "Columns"
+msgstr ""
+
+#. S5PSg
+#: include/vcl/tabs.hrc:474
+msgctxt "RID_TAB_SWSECT_INDENTSONLY"
+msgid "Indents"
+msgstr ""
+
+#. CnXYN
+#: include/vcl/tabs.hrc:475
+msgctxt "RID_TAB_SWSECT_BACKGROUND"
+msgid "Background"
+msgstr ""
+
+#. hyTXT
+#: include/vcl/tabs.hrc:476
+msgctxt "RID_TAB_SWSECT_FOOTENDNOTES"
+msgid "Footnotes/Endnotes"
+msgstr ""
+
+#. Bmska
+#. To translators: sw/EnvDialog
+#. sw/source/ui/envelp/envlop1.cxx
+#: include/vcl/tabs.hrc:480
+msgctxt "RID_TAB_ENVELOPE"
+msgid "Envelope"
+msgstr "Конверт"
+
+#. gMKKG
+#: include/vcl/tabs.hrc:481
+msgctxt "RID_TAB_ENV_FORMAT"
+msgid "Format"
+msgstr "Пішім"
+
+#. yoqrF
+#: include/vcl/tabs.hrc:482
+msgctxt "RID_TAB_PRINTER"
+msgid "Printer"
+msgstr "Принтер"
+
+#. qVNhS
+#. To translators: sw/LabelDialog
+#. sw/source/ui/envelp/label1.cxx
+#: include/vcl/tabs.hrc:486
+msgctxt "RID_TAB_SWLABEL_LABEL"
+msgid "Labels"
+msgstr ""
+
+#. mLqVh
+#: include/vcl/tabs.hrc:487
+msgctxt "RID_TAB_SWLABEL_PRIVATE"
+msgid "Private"
+msgstr ""
+
+#. FkymN
+#: include/vcl/tabs.hrc:488
+msgctxt "RID_TAB_SWLABEL_BUSINESS"
+msgid "Business"
+msgstr ""
+
+#. uFfAz
+#: include/vcl/tabs.hrc:489
+msgctxt "RID_TAB_SWLABEL_FORMAT"
+msgid "Format"
+msgstr ""
+
+#. GTphe
+#: include/vcl/tabs.hrc:490
+msgctxt "RID_TAB_SWLABEL_OPTIONS"
+msgid "Options"
+msgstr ""
+
+#. bR3WZ
+#. To translators: sw/FieldDialog
+#. sw/source/ui/fldui/fldtdlg.cxx
+#: include/vcl/tabs.hrc:494
+msgctxt "RID_TAB_SWFIELD_DOCUMENT"
+msgid "Document"
+msgstr ""
+
+#. aYvEC
+#: include/vcl/tabs.hrc:495
+msgctxt "RID_TAB_SWFIELD_CROSSREF"
+msgid "Cross-references"
+msgstr ""
+
+#. uVXz9
+#: include/vcl/tabs.hrc:496
+msgctxt "RID_TAB_SWFIELD_FUNCTIONS"
+msgid "Functions"
+msgstr ""
+
+#. ZVMBk
+#: include/vcl/tabs.hrc:497
+msgctxt "RID_TAB_SWFIELD_DOCINFO"
+msgid "DocInformation"
+msgstr ""
+
+#. M5CnH
+#: include/vcl/tabs.hrc:498
+msgctxt "RID_TAB_SWFIELD_VARIABLES"
+msgid "Variables"
+msgstr ""
+
+#. afyCR
+#: include/vcl/tabs.hrc:499
+msgctxt "RID_TAB_SWFIELD_DATABASE"
+msgid "Database"
+msgstr ""
+
+#. RBzbu
+#. To translators: sw/FootEndnoteDialog
+#. sw/source/ui/misc/docfnote.cxx
+#: include/vcl/tabs.hrc:503
+msgctxt "RID_TAB_SWFOOTEND_FOOTNOTES"
+msgid "Footnote"
+msgstr ""
+
+#. kHnQb
+#: include/vcl/tabs.hrc:504
+msgctxt "RID_TAB_SWFOOTEND_ENDNOTES"
+msgid "Endnote"
+msgstr ""
+
+#. iATTb
+#. To translators: sw/BulletsAndNumberingDialog
+#. sw/source/ui/misc/num.cxx
+#: include/vcl/tabs.hrc:508
+msgctxt "RID_TAB_SWNUMBUL_UNORDERED"
+msgid "Unordered"
+msgstr ""
+
+#. YeDKx
+#: include/vcl/tabs.hrc:509
+msgctxt "RID_TAB_SWNUMBUL_ORDERED"
+msgid "Ordered"
+msgstr ""
+
+#. cDxbE
+#: include/vcl/tabs.hrc:510
+msgctxt "RID_TAB_SWNUMBUL_OUTLINE"
+msgid "Outline"
+msgstr ""
+
+#. sFgiX
+#: include/vcl/tabs.hrc:511
+msgctxt "RID_TAB_SWNUMBUL_IMAGE"
+msgid "Image"
+msgstr ""
+
+#. m8ErF
+#: include/vcl/tabs.hrc:512
+msgctxt "RID_TAB_SWNUMBUL_LIST_POSITION"
+msgid "Position"
+msgstr ""
+
+#. ENReE
+#: include/vcl/tabs.hrc:513
+msgctxt "RID_TAB_SWNUMBUL_CUSTOMIZE"
+msgid "Customize"
+msgstr ""
+
+#. vGsXL
+#. To translators: sw/SfxDocumentInfoDialog
+#. sw/source/uibase/app/docsh2.cxx
+#: include/vcl/tabs.hrc:517
+msgctxt "RID_TAB_SWDOCINFO_STATISTICS"
+msgid "Statistics"
+msgstr ""
+
+#. G7Srz
+#. To translators: sd/DrawPRTLDialog / Presentation Styles
+#. sd/source/ui/dlg/prltempl.cxx
+#: include/vcl/tabs.hrc:521
+msgctxt "RID_TAB_SDPRESSTYLE_LINE"
+msgid "Line"
+msgstr ""
+
+#. gmXLG
+#: include/vcl/tabs.hrc:522
+msgctxt "RID_TAB_SDPRESSTYLE_AREA"
+msgid "Area"
+msgstr ""
+
+#. 8YAbj
+#: include/vcl/tabs.hrc:523
+msgctxt "RID_TAB_SDPRESSTYLE_SHADOW"
+msgid "Shadowing"
+msgstr ""
+
+#. traDm
+#: include/vcl/tabs.hrc:524
+msgctxt "RID_TAB_SDPRESSTYLE_TRANSPARENCE"
+msgid "Transparency"
+msgstr ""
+
+#. FQxBt
+#: include/vcl/tabs.hrc:525
+msgctxt "RID_TAB_SDPRESSTYLE_FONT"
+msgid "Font"
+msgstr ""
+
+#. URbDE
+#: include/vcl/tabs.hrc:526
+msgctxt "RID_TAB_SDPRESSTYLE_FONTEFFECTS"
+msgid "Font Effects"
+msgstr ""
+
+#. giHC9
+#: include/vcl/tabs.hrc:527
+msgctxt "RID_TAB_SDPRESSTYLE_INDENTS"
+msgid "Indents & Spacing"
+msgstr ""
+
+#. dPbDY
+#: include/vcl/tabs.hrc:528
+msgctxt "RID_TAB_SDPRESSTYLE_TEXT"
+msgid "Text"
+msgstr ""
+
+#. FtBBx
+#: include/vcl/tabs.hrc:529
+msgctxt "RID_TAB_SDPRESSTYLE_BULLETS"
+msgid "Bullets"
+msgstr ""
+
+#. TwWH8
+#: include/vcl/tabs.hrc:530
+msgctxt "RID_TAB_SDPRESSTYLE_NUMBERING"
+msgid "Numbering"
+msgstr ""
+
+#. ZJWCP
+#: include/vcl/tabs.hrc:531
+msgctxt "RID_TAB_SDPRESSTYLE_IMAGE"
+msgid "Image"
+msgstr ""
+
+#. kEZA3
+#: include/vcl/tabs.hrc:532
+msgctxt "RID_TAB_SDPRESSTYLE_CUSTOMIZE"
+msgid "Customize"
+msgstr ""
+
+#. 6mv4C
+#: include/vcl/tabs.hrc:533
+msgctxt "RID_TAB_SDPRESSTYLE_ALIGNMENT"
+msgid "Alignment"
+msgstr ""
+
+#. de4oa
+#: include/vcl/tabs.hrc:534
+msgctxt "RID_TAB_SDPRESSTYLE_ASIANTYPO"
+msgid "Asian Typography"
+msgstr ""
+
+#. EnLuo
+#: include/vcl/tabs.hrc:535
+msgctxt "RID_TAB_SDPRESSTYLE_TABS"
+msgid "Tabs"
+msgstr ""
+
+#. xuyWC
+#: include/vcl/tabs.hrc:536
+msgctxt "RID_TAB_SDPRESSTYLE_HIGHLIGHTING"
+msgid "Highlighting"
+msgstr ""
+
+#. eHvT6
+#. To translators: sd/TemplateDialog / Drawing Styles
+#. sd/source/ui/dlg/tabtempl.cxx
+#: include/vcl/tabs.hrc:540
+msgctxt "RID_TAB_SDDRWSTYLE_LINE"
+msgid "Line"
+msgstr ""
+
+#. EUs4B
+#: include/vcl/tabs.hrc:541
+msgctxt "RID_TAB_SDDRWSTYLE_AREA"
+msgid "Area"
+msgstr ""
+
+#. BjGmd
+#: include/vcl/tabs.hrc:542
+msgctxt "RID_TAB_SDDRWSTYLE_SHADOW"
+msgid "Shadowing"
+msgstr ""
+
+#. nhTQ5
+#: include/vcl/tabs.hrc:543
+msgctxt "RID_TAB_SDDRWSTYLE_TRANSPARENCE"
+msgid "Transparency"
+msgstr ""
+
+#. hGUDy
+#: include/vcl/tabs.hrc:544
+msgctxt "RID_TAB_SDDRWSTYLE_FONT"
+msgid "Font"
+msgstr ""
+
+#. bZfUq
+#: include/vcl/tabs.hrc:545
+msgctxt "RID_TAB_SDDRWSTYLE_FONTEFFECTS"
+msgid "Font Effects"
+msgstr ""
+
+#. SZQzy
+#: include/vcl/tabs.hrc:546
+msgctxt "RID_TAB_SDDRWSTYLE_INDENTS"
+msgid "Indents & Spacing"
+msgstr ""
+
+#. BDoBV
+#: include/vcl/tabs.hrc:547
+msgctxt "RID_TAB_SDDRWSTYLE_TEXT"
+msgid "Text"
+msgstr ""
+
+#. hMrnZ
+#: include/vcl/tabs.hrc:548
+msgctxt "RID_TAB_SDDRWSTYLE_TEXTANIMATION"
+msgid "Text Animation"
+msgstr ""
+
+#. txon3
+#: include/vcl/tabs.hrc:549
+msgctxt "RID_TAB_SDDRWSTYLE_DIMENSIONING"
+msgid "Dimensioning"
+msgstr ""
+
+#. FsEV2
+#: include/vcl/tabs.hrc:550
+msgctxt "RID_TAB_SDDRWSTYLE_CONNECTOR"
+msgid "Connector"
+msgstr ""
+
+#. DKCQo
+#: include/vcl/tabs.hrc:551
+msgctxt "RID_TAB_SDDRWSTYLE_ALIGNMENT"
+msgid "Alignment"
+msgstr ""
+
+#. 2AB8n
+#: include/vcl/tabs.hrc:552
+msgctxt "RID_TAB_SDDRWSTYLE_ASIANTYPO"
+msgid "Asian Typography"
+msgstr ""
+
+#. qX7Ui
+#: include/vcl/tabs.hrc:553
+msgctxt "RID_TAB_SDDRWSTYLE_TABS"
+msgid "Tabs"
+msgstr ""
+
+#. ieppv
+#: include/vcl/tabs.hrc:554
+msgctxt "RID_TAB_SDDRWSTYLE_HIGHLIGHTING"
+msgid "Highlighting"
+msgstr ""
+
+#. DgDTs
+#. To translators: sd/DrawPageDialog
+#. sd/source/ui/dlg/dlgpage.cxx
+#: include/vcl/tabs.hrc:558
+msgctxt "RID_TAB_SDPAGE_SLIDE"
+msgid "Slide"
+msgstr ""
+
+#. AVExH
+#: include/vcl/tabs.hrc:559
+msgctxt "RID_TAB_SDPAGE_PAGE"
+msgid "Page"
+msgstr ""
+
+#. ssJXd
+#: include/vcl/tabs.hrc:560
+msgctxt "RID_TAB_SDPAGE_BACKGROUND"
+msgid "Background"
+msgstr ""
+
+#. JLxM9
+#: include/vcl/tabs.hrc:561
+msgctxt "RID_TAB_SDPAGE_TRANSPARENCE"
+msgid "Transparency"
+msgstr ""
+
+#. APBtg
+#. To translators: sd/DrawParagraphPropertiesDialog
+#. sd/source/ui/dlg/paragr.cxx
+#: include/vcl/tabs.hrc:565
+msgctxt "RID_TAB_SDPARA_INDENTS"
+msgid "Indents & Spacing"
+msgstr ""
+
+#. 4ixaW
+#: include/vcl/tabs.hrc:566
+msgctxt "RID_TAB_SDPARA_ASIANTYPO"
+msgid "Asian Typography"
+msgstr ""
+
+#. AVQSG
+#: include/vcl/tabs.hrc:567
+msgctxt "RID_TAB_SDPARA_TABS"
+msgid "Tabs"
+msgstr ""
+
+#. dAFkH
+#: include/vcl/tabs.hrc:568
+msgctxt "RID_TAB_SDPARA_ALIGNMENT"
+msgid "Alignment"
+msgstr ""
+
+#. G8GY3
+#: include/vcl/tabs.hrc:569
+msgctxt "RID_TAB_SDPARA_NUMBERING"
+msgid "Numbering"
+msgstr ""
+
+#. aDk5j
+#. To translators: sd/DrawCharDialog
+#. sd/source/ui/dlg/dlgchar.cxx
+#: include/vcl/tabs.hrc:573
+msgctxt "RID_TAB_SDCHAR_FONT"
+msgid "Font"
+msgstr ""
+
+#. rKc7f
+#: include/vcl/tabs.hrc:574
+msgctxt "RID_TAB_SDCHAR_FONTEFFECTS"
+msgid "Font Effects"
+msgstr ""
+
+#. teCCh
+#: include/vcl/tabs.hrc:575
+msgctxt "RID_TAB_SDCHAR_POSITION"
+msgid "Position"
+msgstr ""
+
+#. PTqBS
+#: include/vcl/tabs.hrc:576
+msgctxt "RID_TAB_SDCHAR_HIGHLIGHTING"
+msgid "Highlighting"
+msgstr ""
+
+#. yWCLL
+#. To translators: sfx2/DocumentPropertiesDialog
+#. sfx2/source/dialog/dinfdlg.cxx
+#: include/vcl/tabs.hrc:580
+msgctxt "RID_TAB_SFX2PROP_ORGANIZER"
+msgid "General"
+msgstr ""
+
+#. kCH9H
+#: include/vcl/tabs.hrc:581
+msgctxt "RID_TAB_SFX2PROP_DESCRIPTION"
+msgid "Description"
+msgstr ""
+
+#. e3NZS
+#: include/vcl/tabs.hrc:582
+msgctxt "RID_TAB_SFX2PROP_CUSTOM"
+msgid "Custom Properties"
+msgstr ""
+
+#. fNGCq
+#: include/vcl/tabs.hrc:583
+msgctxt "RID_TAB_SFX2PROP_CMIS"
+msgid "CMIS Properties"
+msgstr ""
+
+#. FSGhV
+#: include/vcl/tabs.hrc:584
+msgctxt "RID_TAB_SFX2PROP_SECURITY"
+msgid "Security"
+msgstr ""
+
+#. B3W2A
+#: include/vcl/tabs.hrc:585
+msgctxt "RID_TAB_SFX2PROP_FONT"
+msgid "Font"
+msgstr ""
+
+#. sCASX
+#. To translators: sfx2/SfxStyleDialogController
+#. sfx2/source/dialog/styledlg.cxx
+#: include/vcl/tabs.hrc:589
+msgctxt "RID_TAB_SFX2STYLE_ORGANIZER"
+msgid "General"
+msgstr ""
+
+#. GjkrJ
+#. To translators: filter/PdfOptionsDialog
+#. filter/source/pdf/impdialog.cxx
+#: include/vcl/tabs.hrc:593
+msgctxt "RID_TAB_PDF_ORGANIZER"
+msgid "General"
+msgstr ""
+
+#. SJjhs
+#: include/vcl/tabs.hrc:594
+msgctxt "RID_TAB_PDF_INITIAL"
+msgid "Initial View"
+msgstr ""
+
+#. AMmRB
+#: include/vcl/tabs.hrc:595
+msgctxt "RID_TAB_PDF_UI"
+msgid "User Interface"
+msgstr ""
+
+#. N393D
+#: include/vcl/tabs.hrc:596
+msgctxt "RID_TAB_PDF_LINKS"
+msgid "Links"
+msgstr ""
+
+#. MdCEN
+#: include/vcl/tabs.hrc:597
+msgctxt "RID_TAB_PDF_PROTECT"
+msgid "Security"
+msgstr ""
+
+#. 5S74L
+#: include/vcl/tabs.hrc:598
+msgctxt "RID_TAB_PDF_SIGN"
+msgid "Digital Signatures"
+msgstr ""
+
+#. z5CD7
+#. To translators: reportdesign/BackgroundDialog|PageDialog|CharDialog
+#. reportdesign/source/ui/dlg/dlgpage.cxx
+#: include/vcl/tabs.hrc:602
+msgctxt "RID_TAB_RPTDLG_BACKGROUND"
+msgid "Background"
+msgstr ""
+
+#. DBzvL
+#: include/vcl/tabs.hrc:603
+msgctxt "RID_TAB_RPTDLG_PAGE"
+msgid "Page"
+msgstr ""
+
+#. X6zdb
+#: include/vcl/tabs.hrc:604
+msgctxt "RID_TAB_RPTDLG_FONT"
+msgid "Font"
+msgstr ""
+
+#. ADBEH
+#: include/vcl/tabs.hrc:605
+msgctxt "RID_TAB_RPTDLG_FONTEFFECTS"
+msgid "Font Effects"
+msgstr ""
+
+#. DzBYG
+#: include/vcl/tabs.hrc:606
+msgctxt "RID_TAB_RPTDLG_POSITION"
+msgid "Position"
+msgstr ""
+
+#. dEfV3
+#: include/vcl/tabs.hrc:607
+msgctxt "RID_TAB_RPTDLG_ASIANLAYOUT"
+msgid "Asian Layout"
+msgstr ""
+
+#. GPedo
+#: include/vcl/tabs.hrc:608
+msgctxt "RID_TAB_RPTDLG_ALIGNMENT"
+msgid "Alignment"
+msgstr ""
+
+#. VCf8q
+#. To translators: svx/TextControlCharacterPropertiesDialog
+#. svx/source/form/fmtextcontroldialogs.cxx
+#: include/vcl/tabs.hrc:612
+msgctxt "RID_TAB_SVXTEXT_FONT"
+msgid "Font"
+msgstr ""
+
+#. sTQAa
+#: include/vcl/tabs.hrc:613
+msgctxt "RID_TAB_SVXTEXT_FONTEFFECTS"
+msgid "Font Effects"
+msgstr ""
+
+#. 52Pis
+#: include/vcl/tabs.hrc:614
+msgctxt "RID_TAB_SVXTEXT_POSITION"
+msgid "Position"
+msgstr ""
+
+#. wwy8n
+#: include/vcl/tabs.hrc:615
+msgctxt "RID_TAB_SVXTEXT_INDENTS"
+msgid "Indents & Spacing"
+msgstr ""
+
+#. SxrFX
+#: include/vcl/tabs.hrc:616
+msgctxt "RID_TAB_SVXTEXT_ALIGNMENT"
+msgid "Alignment"
+msgstr ""
+
+#. gED2T
+#: include/vcl/tabs.hrc:617
+msgctxt "RID_TAB_SVXTEXT_ASIANTYPO"
+msgid "Asian Typography"
+msgstr ""
+
+#. urApr
+#: include/vcl/tabs.hrc:618
+msgctxt "RID_TAB_SVXTEXT_TABS"
+msgid "Tabs"
+msgstr ""
+
+#. wH3TZ
+msgctxt "stock"
+msgid "_Add"
+msgstr "Қ_осу"
+
+#. S9dsC
+msgctxt "stock"
+msgid "_Apply"
+msgstr "Іске _асыру"
+
+#. TMo6G
+msgctxt "stock"
+msgid "_Cancel"
+msgstr "Ба_с тарту"
+
+#. MRCkv
+msgctxt "stock"
+msgid "_Close"
+msgstr "_Жабу"
+
+#. nvx5t
+msgctxt "stock"
+msgid "_Delete"
+msgstr "Ө_шіру"
+
+#. YspCj
+msgctxt "stock"
+msgid "_Edit"
+msgstr "_Түзету"
+
+#. imQxr
+msgctxt "stock"
+msgid "_Help"
+msgstr "_Көмек"
+
+#. RbjyB
+msgctxt "stock"
+msgid "_New"
+msgstr "Ж_аңа"
+
+#. dx2yy
+msgctxt "stock"
+msgid "_No"
+msgstr "_Жоқ"
+
+#. M9DsL
+msgctxt "stock"
+msgid "_OK"
+msgstr "_ОК"
+
+#. VtJS9
+msgctxt "stock"
+msgid "_Remove"
+msgstr "Ө_шіру"
+
+#. C69Fy
+msgctxt "stock"
+msgid "_Reset"
+msgstr "Таста_у"
+
+#. mgpxh
+msgctxt "stock"
+msgid "_Yes"
+msgstr "_Иә"
+
+#. k5jTM
+#. To translators: This is the first entry of a sequence of paper size names
+#. This array must (probably) match exactly the enum Paper in <i18nutil/paper.hxx>
+#: vcl/inc/print.hrc:32
+msgctxt "RID_STR_PAPERNAMES"
+msgid "A0"
+msgstr "A0"
+
+#. 57USD
+#: vcl/inc/print.hrc:33
+msgctxt "RID_STR_PAPERNAMES"
+msgid "A1"
+msgstr "A1"
+
+#. QzHUo
+#: vcl/inc/print.hrc:34
+msgctxt "RID_STR_PAPERNAMES"
+msgid "A2"
+msgstr "A2"
+
+#. a35VU
+#: vcl/inc/print.hrc:35
+msgctxt "RID_STR_PAPERNAMES"
+msgid "A3"
+msgstr "A3"
+
+#. CnELN
+#: vcl/inc/print.hrc:36
+msgctxt "RID_STR_PAPERNAMES"
+msgid "A4"
+msgstr "A4"
+
+#. wpQMC
+#: vcl/inc/print.hrc:37
+msgctxt "RID_STR_PAPERNAMES"
+msgid "A5"
+msgstr "A5"
+
+#. YBMoi
+#: vcl/inc/print.hrc:38
+msgctxt "RID_STR_PAPERNAMES"
+msgid "B4 (ISO)"
+msgstr "B4 (ISO)"
+
+#. kyC9G
+#: vcl/inc/print.hrc:39
+msgctxt "RID_STR_PAPERNAMES"
+msgid "B5 (ISO)"
+msgstr "B5 (ISO)"
+
+#. TKbQV
+#: vcl/inc/print.hrc:40
+msgctxt "RID_STR_PAPERNAMES"
+msgid "Letter"
+msgstr "Letter"
+
+#. GJoaX
+#: vcl/inc/print.hrc:41
+msgctxt "RID_STR_PAPERNAMES"
+msgid "Legal"
+msgstr "Legal"
+
+#. fGwCX
+#: vcl/inc/print.hrc:42
+msgctxt "RID_STR_PAPERNAMES"
+msgid "Tabloid"
+msgstr "Tabloid"
+
+#. heERi
+#: vcl/inc/print.hrc:43
+msgctxt "RID_STR_PAPERNAMES"
+msgid "User Defined"
+msgstr "Пайдаланушы анықтаған"
+
+#. GFBC8
+#: vcl/inc/print.hrc:44
+msgctxt "RID_STR_PAPERNAMES"
+msgid "B6 (ISO)"
+msgstr "B6 (ISO)"
+
+#. FU8Go
+#: vcl/inc/print.hrc:45
+msgctxt "RID_STR_PAPERNAMES"
+msgid "C4 Envelope"
+msgstr "C4 конверті"
+
+#. AFT7L
+#: vcl/inc/print.hrc:46
+msgctxt "RID_STR_PAPERNAMES"
+msgid "C5 Envelope"
+msgstr "C5 конверті"
+
+#. DUtCj
+#: vcl/inc/print.hrc:47
+msgctxt "RID_STR_PAPERNAMES"
+msgid "C6 Envelope"
+msgstr "C6 конверті"
+
+#. MArLZ
+#: vcl/inc/print.hrc:48
+msgctxt "RID_STR_PAPERNAMES"
+msgid "C6/5 Envelope"
+msgstr "C6/5 конверті"
+
+#. TTtys
+#: vcl/inc/print.hrc:49
+msgctxt "RID_STR_PAPERNAMES"
+msgid "DL Envelope"
+msgstr "DL конверті"
+
+#. aZ2Lo
+#: vcl/inc/print.hrc:50
+msgctxt "RID_STR_PAPERNAMES"
+msgid "Dia Slide"
+msgstr "Dia Slide"
+
+#. EzE2Q
+#: vcl/inc/print.hrc:51
+msgctxt "RID_STR_PAPERNAMES"
+msgid "Screen 4:3"
+msgstr "Экран 4:3"
+
+#. 6MjsD
+#: vcl/inc/print.hrc:52
+msgctxt "RID_STR_PAPERNAMES"
+msgid "C"
+msgstr "К"
+
+#. Yfrzk
+#: vcl/inc/print.hrc:53
+msgctxt "RID_STR_PAPERNAMES"
+msgid "D"
+msgstr "D"
+
+#. Ahd2X
+#: vcl/inc/print.hrc:54
+msgctxt "RID_STR_PAPERNAMES"
+msgid "E"
+msgstr "E"
+
+#. 9quGe
+#: vcl/inc/print.hrc:55
+msgctxt "RID_STR_PAPERNAMES"
+msgid "Executive"
+msgstr "Executive"
+
+#. SXPft
+#: vcl/inc/print.hrc:56
+msgctxt "RID_STR_PAPERNAMES"
+msgid "German Legal Fanfold"
+msgstr "German Legal Fanfold"
+
+#. A48FP
+#: vcl/inc/print.hrc:57
+msgctxt "RID_STR_PAPERNAMES"
+msgid "#8 (Monarch) Envelope"
+msgstr "#8 (Monarch) конверті"
+
+#. p4BPX
+#: vcl/inc/print.hrc:58
+msgctxt "RID_STR_PAPERNAMES"
+msgid "#6 3/4 (Personal) Envelope"
+msgstr "#6 3/4 (Personal) конверті"
+
+#. 7nYNA
+#: vcl/inc/print.hrc:59
+msgctxt "RID_STR_PAPERNAMES"
+msgid "#9 Envelope"
+msgstr "#9 конверті"
+
+#. 7pGhj
+#: vcl/inc/print.hrc:60
+msgctxt "RID_STR_PAPERNAMES"
+msgid "#10 Envelope"
+msgstr "#10 конверті"
+
+#. JLiyQ
+#: vcl/inc/print.hrc:61
+msgctxt "RID_STR_PAPERNAMES"
+msgid "#11 Envelope"
+msgstr "#11 конверті"
+
+#. Mpdko
+#: vcl/inc/print.hrc:62
+msgctxt "RID_STR_PAPERNAMES"
+msgid "#12 Envelope"
+msgstr "#12 конверті"
+
+#. YCdjh
+#: vcl/inc/print.hrc:63
+msgctxt "RID_STR_PAPERNAMES"
+msgid "16 Kai (16k)"
+msgstr "16 Kai (16k)"
+
+#. xizMp
+#: vcl/inc/print.hrc:64
+msgctxt "RID_STR_PAPERNAMES"
+msgid "32 Kai"
+msgstr "32 Kai"
+
+#. eRsjd
+#: vcl/inc/print.hrc:65
+msgctxt "RID_STR_PAPERNAMES"
+msgid "Big 32 Kai"
+msgstr "Big 32 Kai"
+
+#. DT7AF
+#: vcl/inc/print.hrc:66
+msgctxt "RID_STR_PAPERNAMES"
+msgid "B4 (JIS)"
+msgstr "B4 (JIS)"
+
+#. 8GGnm
+#: vcl/inc/print.hrc:67
+msgctxt "RID_STR_PAPERNAMES"
+msgid "B5 (JIS)"
+msgstr "B5 (JIS)"
+
+#. tXHgU
+#: vcl/inc/print.hrc:68
+msgctxt "RID_STR_PAPERNAMES"
+msgid "B6 (JIS)"
+msgstr "B6 (JIS)"
+
+#. qmPSf
+#: vcl/inc/print.hrc:69
+msgctxt "RID_STR_PAPERNAMES"
+msgid "Ledger"
+msgstr "Ledger"
+
+#. nD5vU
+#: vcl/inc/print.hrc:70
+msgctxt "RID_STR_PAPERNAMES"
+msgid "Statement"
+msgstr "Statement"
+
+#. ABJBh
+#: vcl/inc/print.hrc:71
+msgctxt "RID_STR_PAPERNAMES"
+msgid "Quarto"
+msgstr "Quarto"
+
+#. Qnxii
+#: vcl/inc/print.hrc:72
+msgctxt "RID_STR_PAPERNAMES"
+msgid "10x14"
+msgstr "10x14"
+
+#. NqDor
+#: vcl/inc/print.hrc:73
+msgctxt "RID_STR_PAPERNAMES"
+msgid "#14 Envelope"
+msgstr "Конверт 14"
+
+#. HG72H
+#: vcl/inc/print.hrc:74
+msgctxt "RID_STR_PAPERNAMES"
+msgid "C3 Envelope"
+msgstr "Конверт C3"
+
+#. GcZXC
+#: vcl/inc/print.hrc:75
+msgctxt "RID_STR_PAPERNAMES"
+msgid "Italian Envelope"
+msgstr "Итальяндық конверт"
+
+#. jAAep
+#: vcl/inc/print.hrc:76
+msgctxt "RID_STR_PAPERNAMES"
+msgid "U.S. Standard Fanfold"
+msgstr "U.S. Standard Fanfold"
+
+#. EnDDT
+#: vcl/inc/print.hrc:77
+msgctxt "RID_STR_PAPERNAMES"
+msgid "German Standard Fanfold"
+msgstr "German Standard Fanfold"
+
+#. PbPaG
+#: vcl/inc/print.hrc:78
+msgctxt "RID_STR_PAPERNAMES"
+msgid "Japanese Postcard"
+msgstr "Жапон ашықхаты"
+
+#. DDGCC
+#: vcl/inc/print.hrc:79
+msgctxt "RID_STR_PAPERNAMES"
+msgid "9x11"
+msgstr "9x11"
+
+#. B7BBS
+#: vcl/inc/print.hrc:80
+msgctxt "RID_STR_PAPERNAMES"
+msgid "10x11"
+msgstr "10x11"
+
+#. 47xPq
+#: vcl/inc/print.hrc:81
+msgctxt "RID_STR_PAPERNAMES"
+msgid "15x11"
+msgstr "15x11"
+
+#. jLxUU
+#: vcl/inc/print.hrc:82
+msgctxt "RID_STR_PAPERNAMES"
+msgid "Invitation Envelope"
+msgstr "Шақыру конверті"
+
+#. P9Ams
+#: vcl/inc/print.hrc:83
+msgctxt "RID_STR_PAPERNAMES"
+msgid "SuperA"
+msgstr "SuperA"
+
+#. 8FXjz
+#: vcl/inc/print.hrc:84
+msgctxt "RID_STR_PAPERNAMES"
+msgid "SuperB"
+msgstr "SuperB"
+
+#. YeXeF
+#: vcl/inc/print.hrc:85
+msgctxt "RID_STR_PAPERNAMES"
+msgid "Letter Plus"
+msgstr "Letter Plus"
+
+#. DFEbD
+#: vcl/inc/print.hrc:86
+msgctxt "RID_STR_PAPERNAMES"
+msgid "A4 Plus"
+msgstr "A4 Plus"
+
+#. ak83a
+#: vcl/inc/print.hrc:87
+msgctxt "RID_STR_PAPERNAMES"
+msgid "Double Postcard"
+msgstr "Double Postcard"
+
+#. ZidKk
+#: vcl/inc/print.hrc:88
+msgctxt "RID_STR_PAPERNAMES"
+msgid "A6"
+msgstr "A6"
+
+#. LWf9B
+#: vcl/inc/print.hrc:89
+msgctxt "RID_STR_PAPERNAMES"
+msgid "12x11"
+msgstr "12x11"
+
+#. BkrJX
+#: vcl/inc/print.hrc:90
+msgctxt "RID_STR_PAPERNAMES"
+msgid "A7"
+msgstr "A7"
+
+#. SWbqF
+#: vcl/inc/print.hrc:91
+msgctxt "RID_STR_PAPERNAMES"
+msgid "A8"
+msgstr "A8"
+
+#. GYtp3
+#: vcl/inc/print.hrc:92
+msgctxt "RID_STR_PAPERNAMES"
+msgid "A9"
+msgstr "A9"
+
+#. bpFt9
+#: vcl/inc/print.hrc:93
+msgctxt "RID_STR_PAPERNAMES"
+msgid "A10"
+msgstr "A10"
+
+#. FTA7W
+#: vcl/inc/print.hrc:94
+msgctxt "RID_STR_PAPERNAMES"
+msgid "B0 (ISO)"
+msgstr "B0 (ISO)"
+
+#. 2GKu3
+#: vcl/inc/print.hrc:95
+msgctxt "RID_STR_PAPERNAMES"
+msgid "B1 (ISO)"
+msgstr "B1 (ISO)"
+
+#. vXJTD
+#: vcl/inc/print.hrc:96
+msgctxt "RID_STR_PAPERNAMES"
+msgid "B2 (ISO)"
+msgstr "B2 (ISO)"
+
+#. aC9No
+#: vcl/inc/print.hrc:97
+msgctxt "RID_STR_PAPERNAMES"
+msgid "B3 (ISO)"
+msgstr "B3 (ISO)"
+
+#. MuLhT
+#: vcl/inc/print.hrc:98
+msgctxt "RID_STR_PAPERNAMES"
+msgid "B7 (ISO)"
+msgstr "B7 (ISO)"
+
+#. krPPq
+#: vcl/inc/print.hrc:99
+msgctxt "RID_STR_PAPERNAMES"
+msgid "B8 (ISO)"
+msgstr "B8 (ISO)"
+
+#. YGESB
+#: vcl/inc/print.hrc:100
+msgctxt "RID_STR_PAPERNAMES"
+msgid "B9 (ISO)"
+msgstr "B9 (ISO)"
+
+#. njHYv
+#: vcl/inc/print.hrc:101
+msgctxt "RID_STR_PAPERNAMES"
+msgid "B10 (ISO)"
+msgstr "B10 (ISO)"
+
+#. AVSBr
+#: vcl/inc/print.hrc:102
+msgctxt "RID_STR_PAPERNAMES"
+msgid "C2 Envelope"
+msgstr "C2 конверті"
+
+#. EFNMQ
+#: vcl/inc/print.hrc:103
+msgctxt "RID_STR_PAPERNAMES"
+msgid "C7 Envelope"
+msgstr "C7 конверті"
+
+#. zSAKG
+#: vcl/inc/print.hrc:104
+msgctxt "RID_STR_PAPERNAMES"
+msgid "C8 Envelope"
+msgstr "C8 конверті"
+
+#. AX3UZ
+#: vcl/inc/print.hrc:105
+msgctxt "RID_STR_PAPERNAMES"
+msgid "Arch A"
+msgstr "Arch A"
+
+#. DVqSQ
+#: vcl/inc/print.hrc:106
+msgctxt "RID_STR_PAPERNAMES"
+msgid "Arch B"
+msgstr "Arch B"
+
+#. XTWTA
+#: vcl/inc/print.hrc:107
+msgctxt "RID_STR_PAPERNAMES"
+msgid "Arch C"
+msgstr "Arch C"
+
+#. 7HfJq
+#: vcl/inc/print.hrc:108
+msgctxt "RID_STR_PAPERNAMES"
+msgid "Arch D"
+msgstr "Arch D"
+
+#. iFxKS
+#: vcl/inc/print.hrc:109
+msgctxt "RID_STR_PAPERNAMES"
+msgid "Arch E"
+msgstr "Arch E"
+
+#. H86KB
+#: vcl/inc/print.hrc:110
+msgctxt "RID_STR_PAPERNAMES"
+msgid "Screen 16:9"
+msgstr "Экран 16:9"
+
+#. qXCQA
+#: vcl/inc/print.hrc:111
+msgctxt "RID_STR_PAPERNAMES"
+msgid "Screen 16:10"
+msgstr "Экран 16:10"
+
+#. ByzTD
+#: vcl/inc/print.hrc:112
+msgctxt "RID_STR_PAPERNAMES"
+msgid "16k (195 x 270)"
+msgstr "16k (195 x 270)"
+
+#. EE6VX
+#: vcl/inc/print.hrc:113
+msgctxt "RID_STR_PAPERNAMES"
+msgid "16k (197 x 273)"
+msgstr "16k (197 x 273)"
+
+#. FSbUj
+#: vcl/inc/print.hrc:114
+msgctxt "RID_STR_PAPERNAMES"
+msgid "Widescreen"
+msgstr "Кең пішімді"
+
+#. W2nn3
+#: vcl/inc/print.hrc:115
+msgctxt "RID_STR_PAPERNAMES"
+msgid "On-screen Show (4:3)"
+msgstr "Көрсетілім (4:3)"
+
+#. YoYJC
+#: vcl/inc/print.hrc:116
+msgctxt "RID_STR_PAPERNAMES"
+msgid "On-screen Show (16:9)"
+msgstr "Көрсетілім (16:9)"
+
+#. suFnH
+#. To translators: This is the last entry of the sequence of paper size names
+#: vcl/inc/print.hrc:118
+msgctxt "RID_STR_PAPERNAMES"
+msgid "On-screen Show (16:10)"
+msgstr "Көрсетілім (16:10)"
+
+#. CXDQa
+#: vcl/inc/printaccessoryview.hrc:28
+msgctxt "SV_PRINT_NATIVE_STRINGS"
+msgid "Preview"
+msgstr "Алдын-ала қарау"
+
+#. BgxCz
+#: vcl/inc/printaccessoryview.hrc:29
+msgctxt "SV_PRINT_NATIVE_STRINGS"
+msgid "Page number"
+msgstr "Бет нөмірі"
+
+#. BEgxh
+#: vcl/inc/printaccessoryview.hrc:30
+msgctxt "SV_PRINT_NATIVE_STRINGS"
+msgid "Number of pages"
+msgstr "Беттер саны"
+
+#. xV2vm
+#: vcl/inc/printaccessoryview.hrc:31
+msgctxt "SV_PRINT_NATIVE_STRINGS"
+msgid "More"
+msgstr "Көбірек"
+
+#. QWCDs
+#: vcl/inc/printaccessoryview.hrc:32
+msgctxt "SV_PRINT_NATIVE_STRINGS"
+msgid "Print selection only"
+msgstr "Тек таңдалғанды баспаға шығару"
+
+#. tEVgr
+#: vcl/inc/strings.hrc:24
+msgctxt "SV_RESID_STRING_NOSELECTIONPOSSIBLE"
+msgid "[No selection possible]"
+msgstr "[Таңдау жоқ]"
+
+#. QbQEb
+#: vcl/inc/strings.hrc:26
+msgctxt "SV_MENU_MAC_SERVICES"
+msgid "Services"
+msgstr "Қызметтер"
+
+#. qDpAm
+#: vcl/inc/strings.hrc:27
+msgctxt "SV_MENU_MAC_HIDEAPP"
+msgid "Hide %PRODUCTNAME"
+msgstr "%PRODUCTNAME жасыру"
+
+#. y9pN4
+#: vcl/inc/strings.hrc:28
+msgctxt "SV_MENU_MAC_HIDEALL"
+msgid "Hide Others"
+msgstr "Басқаларын жасыру"
+
+#. gSgGK
+#: vcl/inc/strings.hrc:29
+msgctxt "SV_MENU_MAC_SHOWALL"
+msgid "Show All"
+msgstr "Барлығын көрсету"
+
+#. vDgCm
+#: vcl/inc/strings.hrc:30
+msgctxt "SV_MENU_MAC_QUITAPP"
+msgid "Quit %PRODUCTNAME"
+msgstr "%PRODUCTNAME жұмысын аяқтау"
+
+#. MFxaN
+#: vcl/inc/strings.hrc:32
+msgctxt "SV_HELPTEXT_CLOSE"
+msgid "Close"
+msgstr "Жабу"
+
+#. FinRN
+#: vcl/inc/strings.hrc:33
+msgctxt "SV_HELPTEXT_MINIMIZE"
+msgid "Minimize"
+msgstr "Қайыру"
+
+#. wNV6G
+#: vcl/inc/strings.hrc:34
+msgctxt "SV_HELPTEXT_MAXIMIZE"
+msgid "Maximize"
+msgstr "Жаю"
+
+#. FFCjB
+#: vcl/inc/strings.hrc:35
+msgctxt "SV_HELPTEXT_RESTORE"
+msgid "Restore"
+msgstr "Қалпына келтіру"
+
+#. ryVCS
+#: vcl/inc/strings.hrc:36
+msgctxt "SV_HELPTEXT_HELP"
+msgid "Help"
+msgstr "Көмек"
+
+#. kXsuJ
+#: vcl/inc/strings.hrc:37
+msgctxt "SV_HELPTEXT_SCREENSHOT"
+msgid "Take and annotate a screenshot"
+msgstr "Скриншотты түсіріп, аңдатпаны қосу"
+
+#. tEF9o
+#: vcl/inc/strings.hrc:38
+msgctxt "SV_HELPTEXT_FADEIN"
+msgid "Show"
+msgstr "Көрсету"
+
+#. FGDmB
+#: vcl/inc/strings.hrc:39
+msgctxt "SV_HELPTEXT_FADEOUT"
+msgid "Hide"
+msgstr "Жасыру"
+
+#. CTSjk
+#: vcl/inc/strings.hrc:40
+msgctxt "SV_HELPTEXT_CLOSEDOCUMENT"
+msgid "Close Document"
+msgstr "Құжатты жабу"
+
+#. zpU7V
+#. To translators: This is used on buttons for platforms other than Windows, there should be a ~ mnemonic in this string
+#: vcl/inc/strings.hrc:43
+msgctxt "SV_BUTTONTEXT_OK"
+msgid "~OK"
+msgstr "~ОК"
+
+#. tePSP
+#. To translators: This is used on buttons for platforms other than windows, there should be a ~ mnemonic in this string
+#: vcl/inc/strings.hrc:45
+msgctxt "SV_BUTTONTEXT_CANCEL"
+msgid "~Cancel"
+msgstr "~Бас тарту"
+
+#. Td9Kr
+#. To translators: This is used on buttons for Windows, there should be no ~ mnemonic in this string
+#: vcl/inc/strings.hrc:47
+msgctxt "SV_BUTTONTEXT_OK_NOMNEMONIC"
+msgid "OK"
+msgstr "ОК"
+
+#. HYFxt
+#. To translators: This is used on buttons for Windows, there should be no ~ mnemonic in this string
+#: vcl/inc/strings.hrc:49
+msgctxt "SV_BUTTONTEXT_CANCEL_NOMNEMONIC"
+msgid "Cancel"
+msgstr "Бас тарту"
+
+#. FeA4H
+#: vcl/inc/strings.hrc:50
+msgctxt "SV_BUTTONTEXT_YES"
+msgid "~Yes"
+msgstr "~Иә"
+
+#. FoaHJ
+#: vcl/inc/strings.hrc:51
+msgctxt "SV_BUTTONTEXT_NO"
+msgid "~No"
+msgstr "~Жоқ"
+
+#. oF4GE
+#: vcl/inc/strings.hrc:52
+msgctxt "SV_BUTTONTEXT_RETRY"
+msgid "~Retry"
+msgstr "Қа~йталау"
+
+#. ECcBY
+#: vcl/inc/strings.hrc:53
+msgctxt "SV_BUTTONTEXT_HELP"
+msgid "~Help"
+msgstr "Кө~мек"
+
+#. vT447
+#: vcl/inc/strings.hrc:54
+msgctxt "SV_BUTTONTEXT_CLOSE"
+msgid "~Close"
+msgstr "~Жабу"
+
+#. HGPAB
+#: vcl/inc/strings.hrc:55
+msgctxt "SV_BUTTONTEXT_MORE"
+msgid "~More"
+msgstr "Көбі~рек"
+
+#. 2G82H
+#: vcl/inc/strings.hrc:56
+msgctxt "SV_BUTTONTEXT_IGNORE"
+msgid "~Ignore"
+msgstr "~Елемеу"
+
+#. mHKZG
+#: vcl/inc/strings.hrc:57
+msgctxt "SV_BUTTONTEXT_ABORT"
+msgid "~Abort"
+msgstr "Ү~зу"
+
+#. xGRuS
+#: vcl/inc/strings.hrc:58
+msgctxt "SV_BUTTONTEXT_LESS"
+msgid "~Less"
+msgstr "А~зырақ"
+
+#. Y587T
+#: vcl/inc/strings.hrc:59
+msgctxt "SV_BUTTONTEXT_SAVE"
+msgid "~Save"
+msgstr "~Сақтау"
+
+#. LEA6Y
+#: vcl/inc/strings.hrc:60
+msgctxt "SV_BUTTONTEXT_OPEN"
+msgid "~Open"
+msgstr "~Ашу"
+
+#. ok7v2
+#: vcl/inc/strings.hrc:61
+msgctxt "SV_BUTTONTEXT_SCREENSHOT"
+msgid "~Screenshot"
+msgstr "~Скриншот"
+
+#. Ni8JA
+#: vcl/inc/strings.hrc:63
+msgctxt "SV_STDTEXT_SERVICENOTAVAILABLE"
+msgid ""
+"The component (%s) could not be loaded.\n"
+"Please start setup with the repair option."
+msgstr ""
+"(%s) құрауышын жүктеу мүмкін емес. \n"
+"Орнатуды Қалпына келтіру тәртібінде іске қосыңыз."
+
+#. 3NRoN
+#: vcl/inc/strings.hrc:65
+msgctxt "SV_STDTEXT_ABOUT"
+msgid "About %PRODUCTNAME"
+msgstr "%PRODUCTNAME туралы"
+
+#. HqHKV
+#: vcl/inc/strings.hrc:66
+msgctxt "SV_STDTEXT_PREFERENCES"
+msgid "Preferences..."
+msgstr "Параметрлер..."
+
+#. ZLc4n
+#: vcl/inc/strings.hrc:67
+msgctxt "SV_STDTEXT_ALLFILETYPES"
+msgid "Any type"
+msgstr "Кез-келген түрі"
+
+#. qfg3C
+#: vcl/inc/strings.hrc:69
+msgctxt "SV_ACCESSERROR_NO_FONTS"
+msgid "No fonts could be found on the system."
+msgstr "Жүйеде қаріптер табылмады."
+
+#. rWAuM
+#: vcl/inc/strings.hrc:71
+msgctxt "SV_PRINT_NOPAGES"
+msgid "No pages"
+msgstr "Беттер жоқ"
+
+#. SFF7G
+#: vcl/inc/strings.hrc:72
+msgctxt "SV_PRINT_NOPREVIEW"
+msgid "Preview is disabled"
+msgstr "Алдын-ала қарау сөндірілген"
+
+#. xMtCc
+#: vcl/inc/strings.hrc:73
+msgctxt "SV_PRINT_TOFILE_TXT"
+msgid "Print to File..."
+msgstr "Файлға баспаға шығару..."
+
+#. GBDRJ
+#: vcl/inc/strings.hrc:74
+msgctxt "SV_PRINT_DEFPRT_TXT"
+msgid "Default printer"
+msgstr "Үнсіз келісім бойынша принтер"
+
+#. 8BSG2
+#: vcl/inc/strings.hrc:75
+msgctxt "SV_PRINT_QUERYFAXNUMBER_TXT"
+msgid "Please enter the fax number"
+msgstr "Факс нөмірін енгізіңіз"
+
+#. GtHUE
+#: vcl/inc/strings.hrc:76
+msgctxt "SV_PRINT_CUSTOM_TXT"
+msgid "Custom"
+msgstr "Таңдауыңызша"
+
+#. yPJTL
+#: vcl/inc/strings.hrc:78
+msgctxt "SV_EDIT_WARNING_STR"
+msgid "The inserted text exceeded the maximum length of this text field. The text was truncated."
+msgstr "Кірістірілген мәтін ұзындығы бұл өріс максималды ұзындығынан асып кетті. Мәтін қысқартылды."
+
+#. Dk4vc
+#: vcl/inc/strings.hrc:80
+msgctxt "SV_APP_CPUTHREADS"
+msgid "CPU threads: "
+msgstr "Процестер саны: "
+
+#. 5DyEd
+#: vcl/inc/strings.hrc:81
+msgctxt "SV_APP_OSVERSION"
+msgid "OS: "
+msgstr "ОЖ: "
+
+#. Yqrwo
+#: vcl/inc/strings.hrc:82
+msgctxt "SV_APP_UIRENDER"
+msgid "UI render: "
+msgstr "ПИ бейнеленуі: "
+
+#. HnDDn
+#: vcl/inc/strings.hrc:83
+msgctxt "SV_APP_SKIA_VULKAN"
+msgid "Skia/Vulkan"
+msgstr "Skia/Vulkan"
+
+#. f5k6D
+#: vcl/inc/strings.hrc:84
+msgctxt "SV_APP_SKIA_METAL"
+msgid "Skia/Metal"
+msgstr "Skia/Metal"
+
+#. n2Hto
+#: vcl/inc/strings.hrc:85
+msgctxt "SV_APP_SKIA_RASTER"
+msgid "Skia/Raster"
+msgstr "Skia/растр"
+
+#. ZitRE
+#: vcl/inc/strings.hrc:86
+msgctxt "SV_APP_DEFAULT"
+msgid "default"
+msgstr "үнсіз келісім бойынша"
+
+#. 4gWk5
+#: vcl/inc/strings.hrc:88
+msgctxt "SV_MSGBOX_INFO"
+msgid "Information"
+msgstr "Ақпарат"
+
+#. 5gAyW
+#: vcl/inc/strings.hrc:89
+msgctxt "SV_MSGBOX_WARNING"
+msgid "Warning"
+msgstr "Ескерту"
+
+#. buqyG
+#: vcl/inc/strings.hrc:90
+msgctxt "SV_MSGBOX_ERROR"
+msgid "Error"
+msgstr "Қате"
+
+#. 3CTTS
+#: vcl/inc/strings.hrc:91
+msgctxt "SV_MSGBOX_QUERY"
+msgid "Confirmation"
+msgstr "Растау"
+
+#. drUB5
+#: vcl/inc/strings.hrc:93
+msgctxt "STR_TEXTUNDO_DELPARA"
+msgid "delete line"
+msgstr "жолды өшіру"
+
+#. cxFKH
+#: vcl/inc/strings.hrc:94
+msgctxt "STR_TEXTUNDO_CONNECTPARAS"
+msgid "delete multiple lines"
+msgstr "бірнеше жолды өшіру"
+
+#. 7KPRL
+#: vcl/inc/strings.hrc:95
+msgctxt "STR_TEXTUNDO_SPLITPARA"
+msgid "insert multiple lines"
+msgstr "бірнеше жолды кірістіру"
+
+#. R2cyr
+#: vcl/inc/strings.hrc:96
+msgctxt "STR_TEXTUNDO_INSERTCHARS"
+msgid "insert '$1'"
+msgstr "'$1' кірістіру"
+
+#. 66FYV
+#: vcl/inc/strings.hrc:97
+msgctxt "STR_TEXTUNDO_REMOVECHARS"
+msgid "delete '$1'"
+msgstr "'$1' өшіру"
+
+#. YhJ4x
+#. descriptions of accessible objects
+#: vcl/inc/strings.hrc:100
+msgctxt "STR_SVT_ACC_DESC_TABLISTBOX"
+msgid "Row: %1, Column: %2"
+msgstr "Жол: %1 Баған: %2"
+
+#. 5RjLF
+#: vcl/inc/strings.hrc:101
+msgctxt "STR_SVT_ACC_EMPTY_FIELD"
+msgid "Empty Field"
+msgstr "Бос өріс"
+
+#. TcNJT
+#: vcl/inc/strings.hrc:103
+msgctxt "STR_SVT_CALENDAR_DAY"
+msgid "Day"
+msgstr "Күн"
+
+#. DhSTi
+#: vcl/inc/strings.hrc:104
+msgctxt "STR_SVT_CALENDAR_WEEK"
+msgid "Week"
+msgstr "Апта"
+
+#. 5Eyy3
+#: vcl/inc/strings.hrc:105
+msgctxt "STR_SVT_CALENDAR_TODAY"
+msgid "Today"
+msgstr "Бүгін"
+
+#. rSVhV
+#: vcl/inc/strings.hrc:107
+msgctxt "STR_WIZDLG_ROADMAP_TITLE"
+msgid "Steps"
+msgstr "Қадамдар"
+
+#. wEp9A
+#: vcl/inc/strings.hrc:108
+msgctxt "STR_WIZDLG_FINISH"
+msgid "~Finish"
+msgstr "~Дайын"
+
+#. ygXBw
+#: vcl/inc/strings.hrc:109
+msgctxt "STR_WIZDLG_NEXT"
+msgid "~Next >"
+msgstr "~Келесі >"
+
+#. 5MSDe
+#: vcl/inc/strings.hrc:110
+msgctxt "STR_WIZDLG_PREVIOUS"
+msgid "< Bac~k"
+msgstr "< Ар~тқа"
+
+#. urFMt
+#: vcl/inc/strings.hrc:112
+msgctxt "STR_SEPARATOR"
+msgid "Separator"
+msgstr "Ажыратқыш"
+
+#. eCq2K
+#: vcl/inc/strings.hrc:114
+msgctxt "STR_FILEEXT_NONDEFAULT_ASK_TITLE"
+msgid "Default file formats not registered"
+msgstr "Үнсіз келісім файл пішімдері тіркелмеген"
+
+#. TDctx
+#: vcl/inc/strings.hrc:115
+msgctxt "STR_FILEEXT_NONDEFAULT_ASK_MSG"
+msgid ""
+"The following file formats are not registered to be opened by default in %PRODUCTNAME:\n"
+"$1\n"
+"Select OK if you want to change default file format registrations."
+msgstr ""
+"Келесі файл пішімдері үнсіз келісім бойынша %PRODUCTNAME ішінде ашылу үшін тіркелмеген:\n"
+"$1\n"
+"Үнсіз келісім файл пішімінің тіркеулерін өзгерткіңіз келсе, OK батырмасын таңдаңыз."
+
+#. EkzSW
+#: vcl/inc/strings.hrc:117
+msgctxt "KEY_VERSION_CHECK"
+msgid ""
+"Warning: Not all of the imported EPS graphics could be saved at level1\n"
+"as some are at a higher level!"
+msgstr ""
+"Ескерту: Импортталған EPS графикасының кейбіреулері жоғарылау деңгейде болғандықтан, \n"
+"барлығын 1-деңгейде сақтау мүмкін емес!"
+
+#. 4jvA7
+#: vcl/inc/strings.hrc:119
+msgctxt "STR_GBU"
+msgid "Graphics Backend used: %1"
+msgstr "Қолданылған графика: %1"
+
+#. FBgmu
+#: vcl/inc/strings.hrc:120
+msgctxt "STR_PASSED"
+msgid "Passed Tests: %1"
+msgstr "Өтілген сынақтар: %1"
+
+#. 3nqZp
+#: vcl/inc/strings.hrc:121
+msgctxt "STR_QUIRKY"
+msgid "Quirky Tests: %1"
+msgstr "Біртүрлі сынақтар: %1"
+
+#. KhjFD
+#: vcl/inc/strings.hrc:122
+msgctxt "STR_FAILED"
+msgid "Failed Tests: %1"
+msgstr "Сәтсіз сынақтар: %1"
+
+#. uKGQi
+#: vcl/inc/strings.hrc:123
+msgctxt "STR_SKIPPED"
+msgid "Skipped Tests: %1"
+msgstr "Өткізіп алынған сынақтар: %1"
+
+#. Pjkxs
+#: vcl/inc/strings.hrc:125
+msgctxt "STR_UNSAVED_DOCUMENTS"
+msgid "There are unsaved documents"
+msgstr "Сақталмаған құжаттар бар"
+
+#. LXCUf
+#: vcl/inc/strings.hrc:127
+msgctxt "editmenu|specialchar"
+msgid "_Special Character..."
+msgstr "Арна_йы таңба..."
+
+#. be4e7
+#: vcl/inc/strings.hrc:129
+msgctxt "RID_STR_ACC_NAME_BROWSEBUTTON"
+msgid "Browse"
+msgstr "Қарап шығу"
+
+#. 42j6Y
+#: vcl/inc/strings.hrc:130
+msgctxt "STR_SVT_ACC_ACTION_EXPAND"
+msgid "Expand"
+msgstr "Ашу"
+
+#. 8MWFj
+#: vcl/inc/strings.hrc:131
+msgctxt "STR_SVT_ACC_ACTION_COLLAPSE"
+msgid "Collapse"
+msgstr "Ішкі абзацтарды жинау"
+
+#. zZTzc
+#: vcl/inc/strings.hrc:132
+msgctxt "RID_STR_ACC_ACTION_CHECK"
+msgid "Check"
+msgstr "Жалаушаны белгілеу"
+
+#. Kva49
+#: vcl/inc/strings.hrc:133
+msgctxt "RID_STR_ACC_ACTION_UNCHECK"
+msgid "Uncheck"
+msgstr "Жалаушаны алу"
+
+#. nk4DD
+#: vcl/inc/strings.hrc:134
+msgctxt "RID_STR_ACC_SCROLLBAR_NAME_VERTICAL"
+msgid "Vertical scroll bar"
+msgstr "Вертикалды айналдыру жолағы"
+
+#. FRA3z
+#: vcl/inc/strings.hrc:135
+msgctxt "RID_STR_ACC_SCROLLBAR_NAME_HORIZONTAL"
+msgid "Horizontal scroll bar"
+msgstr "Горизонталды айналдыру жолағы"
+
+#. DNmVr
+#: vcl/inc/strings.hrc:136
+msgctxt "RID_STR_ACC_PANEL_DESCRIPTION"
+msgid "Please press enter to go into child control for more operations"
+msgstr "Көбірек әрекеттер үшін ұрпақтарды басқаруға өту үшін enter басыңыз"
+
+#. RS95d
+#: vcl/inc/strings.hrc:138
+msgctxt "RID_STR_PICK_COLOR"
+msgid "Pick a Color"
+msgstr "Түсті таңдаңыз"
+
+#. V2EuY
+#. To translators: This is the first entry of a sequence of measurement unit names
+#: vcl/inc/units.hrc:30
+msgctxt "SV_FUNIT_STRINGS"
+msgid "mm"
+msgstr "мм"
+
+#. fH7MJ
+#: vcl/inc/units.hrc:31
+msgctxt "SV_FUNIT_STRINGS"
+msgid "cm"
+msgstr "см"
+
+#. B5tmt
+#: vcl/inc/units.hrc:32
+msgctxt "SV_FUNIT_STRINGS"
+msgid "m"
+msgstr "м"
+
+#. XyxEA
+#: vcl/inc/units.hrc:33
+msgctxt "SV_FUNIT_STRINGS"
+msgid "km"
+msgstr "км"
+
+#. z6nfj
+#: vcl/inc/units.hrc:34
+msgctxt "SV_FUNIT_STRINGS"
+msgid "twips"
+msgstr "твип"
+
+#. gi2y8
+#: vcl/inc/units.hrc:35
+msgctxt "SV_FUNIT_STRINGS"
+msgid "twip"
+msgstr "твип"
+
+#. Rk9tP
+#: vcl/inc/units.hrc:36
+msgctxt "SV_FUNIT_STRINGS"
+msgid "pt"
+msgstr "пт"
+
+#. J6AgQ
+#: vcl/inc/units.hrc:37
+msgctxt "SV_FUNIT_STRINGS"
+msgid "pc"
+msgstr "пк"
+
+#. oC8K4
+#. To translators: double prime symbol for inch
+#: vcl/inc/units.hrc:39
+msgctxt "SV_FUNIT_STRINGS"
+msgid "″"
+msgstr "″"
+
+#. AEhCN
+#: vcl/inc/units.hrc:40
+msgctxt "SV_FUNIT_STRINGS"
+msgid "\""
+msgstr "\""
+
+#. wmf3u
+#: vcl/inc/units.hrc:41
+msgctxt "SV_FUNIT_STRINGS"
+msgid "in"
+msgstr "ішінде"
+
+#. GEHxy
+#: vcl/inc/units.hrc:42
+msgctxt "SV_FUNIT_STRINGS"
+msgid "inch"
+msgstr "дюйм"
+
+#. 4AEJE
+#. To translators: prime symbol for foot
+#: vcl/inc/units.hrc:44
+msgctxt "SV_FUNIT_STRINGS"
+msgid "′"
+msgstr "′"
+
+#. RYzjD
+#: vcl/inc/units.hrc:45
+msgctxt "SV_FUNIT_STRINGS"
+msgid "'"
+msgstr "'"
+
+#. a64NT
+#: vcl/inc/units.hrc:46
+msgctxt "SV_FUNIT_STRINGS"
+msgid "ft"
+msgstr "фут"
+
+#. fbTuQ
+#: vcl/inc/units.hrc:47
+msgctxt "SV_FUNIT_STRINGS"
+msgid "foot"
+msgstr "фут"
+
+#. BvZ6A
+#: vcl/inc/units.hrc:48
+msgctxt "SV_FUNIT_STRINGS"
+msgid "feet"
+msgstr "фут"
+
+#. S4uRP
+#: vcl/inc/units.hrc:49
+msgctxt "SV_FUNIT_STRINGS"
+msgid "miles"
+msgstr "миля"
+
+#. hCKye
+#: vcl/inc/units.hrc:50
+msgctxt "SV_FUNIT_STRINGS"
+msgid "mile"
+msgstr "миля"
+
+#. UXbT9
+#: vcl/inc/units.hrc:51
+msgctxt "SV_FUNIT_STRINGS"
+msgid "ch"
+msgstr "ch"
+
+#. 9vsPY
+#: vcl/inc/units.hrc:52
+msgctxt "SV_FUNIT_STRINGS"
+msgid "line"
+msgstr "жол"
+
+#. z2hxz
+#: vcl/inc/units.hrc:53
+msgctxt "SV_FUNIT_STRINGS"
+msgid "pixels"
+msgstr "пикс."
+
+#. BpgcD
+#: vcl/inc/units.hrc:54
+msgctxt "SV_FUNIT_STRINGS"
+msgid "pixel"
+msgstr "пикс."
+
+#. eJWWH
+#. To translators: degree
+#: vcl/inc/units.hrc:56
+msgctxt "SV_FUNIT_STRINGS"
+msgid "°"
+msgstr "°"
+
+#. heHMt
+#: vcl/inc/units.hrc:57
+msgctxt "SV_FUNIT_STRINGS"
+msgid "sec"
+msgstr "сек"
+
+#. zE8rv
+#: vcl/inc/units.hrc:58
+msgctxt "SV_FUNIT_STRINGS"
+msgid "ms"
+msgstr "мс"
+
+#. dbefg
+#. To translators: standard typographical metric 'em'
+#: vcl/inc/units.hrc:60
+msgctxt "SV_FUNIT_STRINGS"
+msgid "em"
+msgstr "em"
+
+#. STLgX
+#. To translators: This is the last entry of the sequence of measurement unit names
+#. To translators: CSS unit 'ic'; CJK full-width advance in the current font
+#: vcl/inc/units.hrc:63
+msgctxt "SV_FUNIT_STRINGS"
+msgid "ic"
+msgstr "ic"
+
+#. AdRDT
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:24
+msgctxt "STR_FONT_FEATURE_ID_AALT"
+msgid "Access All Alternates"
+msgstr "Барлық нұсқаларға қатынау"
+
+#. nLXS8
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:25
+msgctxt "STR_FONT_FEATURE_ID_AFRC"
+msgid "Alternative Fractions"
+msgstr ""
+
+#. xNALY
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:26
+msgctxt "STR_FONT_FEATURE_ID_APKN"
+msgid "Kerning for Alternate Proportional Widths"
+msgstr ""
+
+#. 3wMnm
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:27
+msgctxt "STR_FONT_FEATURE_ID_C2PC"
+msgid "Petite Capitals From Capitals"
+msgstr ""
+
+#. niABr
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:28
+msgctxt "STR_FONT_FEATURE_ID_C2SC"
+msgid "Small Capitals From Capitals"
+msgstr ""
+
+#. QUEqg
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:29
+msgctxt "STR_FONT_FEATURE_ID_CALT"
+msgid "Contextual Alternates"
+msgstr "Контекстті баламалар"
+
+#. eod2e
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:30
+msgctxt "STR_FONT_FEATURE_ID_CASE"
+msgid "Case-sensitive Forms"
+msgstr ""
+
+#. vSeDt
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:31
+msgctxt "STR_FONT_FEATURE_ID_CHWS"
+msgid "Contextual Half-width Spacing"
+msgstr ""
+
+#. qA8Go
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:32
+msgctxt "STR_FONT_FEATURE_ID_CLIG"
+msgid "Contextual Ligatures"
+msgstr "Контекстті лигатуралар"
+
+#. eFooQ
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:33
+msgctxt "STR_FONT_FEATURE_ID_CPCT"
+msgid "Centered CJK Punctuation"
+msgstr "ЖҚЖ орталанған тыныс белгілері"
+
+#. z2Csv
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:34
+msgctxt "STR_FONT_FEATURE_ID_CPSP"
+msgid "Capital Spacing"
+msgstr "Бас әріптер үшін аралықтар"
+
+#. GvVGW
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:35
+msgctxt "STR_FONT_FEATURE_ID_CSWH"
+msgid "Contextual Swash"
+msgstr "Контекстті жарқылдар"
+
+#. Cx9wW
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:36
+msgctxt "STR_FONT_FEATURE_ID_CVXX"
+msgid "Character Variant %1"
+msgstr "Таңба стилі %1"
+
+#. jaUfX
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:37
+msgctxt "STR_FONT_FEATURE_ID_DLIG"
+msgid "Discretionary Ligatures"
+msgstr "Дискрециялық лигатуралар"
+
+#. N7Q8C
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:38
+msgctxt "STR_FONT_FEATURE_ID_DNOM"
+msgid "Denominators"
+msgstr "Бөлгiштер"
+
+#. Rkd5B
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:39
+msgctxt "STR_FONT_FEATURE_ID_EXPT"
+msgid "Expert Forms"
+msgstr "Экспертті пішіндер"
+
+#. usHhr
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:40
+msgctxt "STR_FONT_FEATURE_ID_FALT"
+msgid "Final Glyph on Line Alternates"
+msgstr "Жолдың соңғы таңбасының нұсқалары"
+
+#. rD3Rg
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:41
+msgctxt "STR_FONT_FEATURE_ID_FRAC"
+msgid "Fractions"
+msgstr ""
+
+#. FA4Qr
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:42
+msgctxt "STR_FONT_FEATURE_ID_FWID"
+msgid "Full Widths"
+msgstr "Толық ені"
+
+#. v9Bvt
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:43
+msgctxt "STR_FONT_FEATURE_ID_HALT"
+msgid "Alternate Half Widths"
+msgstr "Жарты ені нұсқалары"
+
+#. q8ka8
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:44
+msgctxt "STR_FONT_FEATURE_ID_HIST"
+msgid "Historical Forms"
+msgstr "Тарихи пішіндер"
+
+#. N2fJw
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:45
+msgctxt "STR_FONT_FEATURE_ID_HKNA"
+msgid "Horizontal Kana Alternates"
+msgstr "Кананың горизонталды нұсқалары"
+
+#. Trcta
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:46
+msgctxt "STR_FONT_FEATURE_ID_HLIG"
+msgid "Historical Ligatures"
+msgstr "Тарихи лигатуралар"
+
+#. ri2qD
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:47
+msgctxt "STR_FONT_FEATURE_ID_HNGL"
+msgid "Hangul"
+msgstr ""
+
+#. P6GeH
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:48
+msgctxt "STR_FONT_FEATURE_ID_HOJO"
+msgid "Hojo Kanji Forms (JIS X 0212-1990 Kanji Forms)"
+msgstr "Ходжо кандзи пішіндері (JIS X 0212-1990 кандзи пішіндері)"
+
+#. 3BwUo
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:49
+msgctxt "STR_FONT_FEATURE_ID_HWID"
+msgid "Half Widths"
+msgstr "Жарты ені"
+
+#. baKRG
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:50
+msgctxt "STR_FONT_FEATURE_ID_ITAL"
+msgid "Italics"
+msgstr "Курсив"
+
+#. rqkZt
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:51
+msgctxt "STR_FONT_FEATURE_ID_JALT"
+msgid "Justification Alternates"
+msgstr "Туралау нұсқалары"
+
+#. ALP2e
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:52
+msgctxt "STR_FONT_FEATURE_ID_JP04"
+msgid "JIS2004 Forms"
+msgstr "JIS2004 формалары"
+
+#. Dn94C
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:53
+msgctxt "STR_FONT_FEATURE_ID_JP78"
+msgid "JIS78 Forms"
+msgstr "JIS78 формалары"
+
+#. GSewT
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:54
+msgctxt "STR_FONT_FEATURE_ID_JP83"
+msgid "JIS83 Forms"
+msgstr "JIS83 формалары"
+
+#. EQoNN
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:55
+msgctxt "STR_FONT_FEATURE_ID_JP90"
+msgid "JIS90 Forms"
+msgstr "JIS90 формалары"
+
+#. GdAkY
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:56
+msgctxt "STR_FONT_FEATURE_ID_KERN"
+msgid "Horizontal Kerning"
+msgstr "Горизонталды кернинг"
+
+#. Z7ura
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:57
+msgctxt "STR_FONT_FEATURE_ID_LFBD"
+msgid "Left Bounds"
+msgstr "Сол жақ шеттері"
+
+#. rrBNf
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:58
+msgctxt "STR_FONT_FEATURE_ID_LIGA"
+msgid "Standard Ligatures"
+msgstr "Стандартты лигатуралар"
+
+#. DFgm3
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:59
+msgctxt "STR_FONT_FEATURE_ID_LNUM"
+msgid "Lining Figures"
+msgstr "Сандар жол биіктігімен"
+
+#. KarSG
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:60
+msgctxt "STR_FONT_FEATURE_ID_MGRK"
+msgid "Mathematical Greek"
+msgstr "Математикалық грек"
+
+#. DsiEi
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:61
+msgctxt "STR_FONT_FEATURE_ID_NALT"
+msgid "Alternate Annotation Forms"
+msgstr "Аңдатпа нұсқаларының пішіндері"
+
+#. TuKFB
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:62
+msgctxt "STR_FONT_FEATURE_ID_NLCK"
+msgid "NLC Kanji Forms"
+msgstr "NLC кандзи пішіндері"
+
+#. PkzT4
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:63
+msgctxt "STR_FONT_FEATURE_ID_NUMR"
+msgid "Numerators"
+msgstr "Алымдар"
+
+#. B4kKk
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:64
+msgctxt "STR_FONT_FEATURE_ID_ONUM"
+msgid "Oldstyle Figures"
+msgstr "Минускульды сандар"
+
+#. Fneyn
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:65
+msgctxt "STR_FONT_FEATURE_ID_OPBD"
+msgid "Optical Bounds"
+msgstr "Оптикалық шекаралар"
+
+#. r5sSu
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:66
+msgctxt "STR_FONT_FEATURE_ID_ORDN"
+msgid "Ordinals"
+msgstr "Реттік"
+
+#. BnfaT
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:67
+msgctxt "STR_FONT_FEATURE_ID_ORNM"
+msgid "Ornaments"
+msgstr "Оюлар"
+
+#. twWfG
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:68
+msgctxt "STR_FONT_FEATURE_ID_PALT"
+msgid "Proportional Alternate Widths"
+msgstr ""
+
+#. 7DwPG
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:69
+msgctxt "STR_FONT_FEATURE_ID_PCAP"
+msgid "Petite Capitals"
+msgstr ""
+
+#. EffZT
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:70
+msgctxt "STR_FONT_FEATURE_ID_PKNA"
+msgid "Proportional Kana"
+msgstr "Пропорционалды Кана"
+
+#. Vc7XH
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:71
+msgctxt "STR_FONT_FEATURE_ID_PNUM"
+msgid "Proportional Numbers"
+msgstr "Пропорционалды сандар"
+
+#. FeomG
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:72
+msgctxt "STR_FONT_FEATURE_ID_PWID"
+msgid "Proportional Widths"
+msgstr "Пропорционалды ені"
+
+#. e9UGp
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:73
+msgctxt "STR_FONT_FEATURE_ID_QWID"
+msgid "Quarter Widths"
+msgstr "Төрттен бір ені"
+
+#. eGa9d
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:74
+msgctxt "STR_FONT_FEATURE_ID_RTBD"
+msgid "Right Bounds"
+msgstr "Оң жақ шекаралар"
+
+#. 688mW
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:75
+msgctxt "STR_FONT_FEATURE_ID_RUBY"
+msgid "Ruby Notation Forms"
+msgstr "Фуригана пішіндері"
+
+#. q8o35
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:76
+msgctxt "STR_FONT_FEATURE_ID_SALT"
+msgid "Stylistic Alternates"
+msgstr "Стилистикалық нұсқалар"
+
+#. Dgbox
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:77
+msgctxt "STR_FONT_FEATURE_ID_SINF"
+msgid "Scientific Inferiors"
+msgstr "Ғылыми жолма-жол аударма"
+
+#. b9UDk
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:78
+msgctxt "STR_FONT_FEATURE_ID_SMCP"
+msgid "Small Capitals"
+msgstr ""
+
+#. U8mjQ
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:79
+msgctxt "STR_FONT_FEATURE_ID_SMPL"
+msgid "Simplified Forms"
+msgstr "Оңайлатылған пішіндер"
+
+#. 45i5z
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:80
+msgctxt "STR_FONT_FEATURE_ID_SSXX"
+msgid "Stylistic Set %1"
+msgstr "Стилистикалық жиын %1"
+
+#. scVBf
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:81
+msgctxt "STR_FONT_FEATURE_ID_SUBS"
+msgid "Subscript"
+msgstr "Төменгі индекс"
+
+#. zFXhJ
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:82
+msgctxt "STR_FONT_FEATURE_ID_SUPS"
+msgid "Superscript"
+msgstr "Жоғарғы индекс"
+
+#. HQF8g
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:83
+msgctxt "STR_FONT_FEATURE_ID_SWSH"
+msgid "Swash"
+msgstr "Жарқыл"
+
+#. khFYQ
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:84
+msgctxt "STR_FONT_FEATURE_ID_TITL"
+msgid "Titling"
+msgstr "Тақырыптық таңбалар"
+
+#. eBecx
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:85
+msgctxt "STR_FONT_FEATURE_ID_TNAM"
+msgid "Traditional Name Forms"
+msgstr "Аттардың дәстүрлі пішіндері"
+
+#. ARJtP
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:86
+msgctxt "STR_FONT_FEATURE_ID_TNUM"
+msgid "Tabular Numbers"
+msgstr "Кестелік сандар"
+
+#. HcAKS
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:87
+msgctxt "STR_FONT_FEATURE_ID_TRAD"
+msgid "Traditional Forms"
+msgstr "Дәстүрлі пішіндер"
+
+#. ZbLR8
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:88
+msgctxt "STR_FONT_FEATURE_ID_TWID"
+msgid "Third Widths"
+msgstr "Үштен бір ені"
+
+#. pEFRX
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:89
+msgctxt "STR_FONT_FEATURE_ID_UNIC"
+msgid "Unicase"
+msgstr "Бір регистрлі"
+
+#. fMCzE
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:90
+msgctxt "STR_FONT_FEATURE_ID_VALT"
+msgid "Alternate Vertical Metrics"
+msgstr "Балама вертикалды метрикалар"
+
+#. HFZ5U
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:91
+msgctxt "STR_FONT_FEATURE_ID_VAPK"
+msgid "Kerning for Alternate Proportional Vertical Metrics"
+msgstr ""
+
+#. Cxe5Y
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:92
+msgctxt "STR_FONT_FEATURE_ID_VCHW"
+msgid "Vertical Contextual Half-width Spacing"
+msgstr ""
+
+#. hQhof
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:93
+msgctxt "STR_FONT_FEATURE_ID_VHAL"
+msgid "Alternate Vertical Half Metrics"
+msgstr "Балама вертикалды жарты метрикалар"
+
+#. s9mJa
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:94
+msgctxt "STR_FONT_FEATURE_ID_VKNA"
+msgid "Vertical Kana Alternates"
+msgstr "Кананың вертикалды нұсқалары"
+
+#. mEiFj
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:95
+msgctxt "STR_FONT_FEATURE_ID_VKRN"
+msgid "Vertical Kerning"
+msgstr "Вертикалды кернинг"
+
+#. 9WDxe
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:96
+msgctxt "STR_FONT_FEATURE_ID_VPAL"
+msgid "Proportional Alternate Vertical Metrics"
+msgstr "Пропорционалды балама вертикалды метрикалар"
+
+#. qo8GF
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:97
+msgctxt "STR_FONT_FEATURE_ID_VRT2"
+msgid "Vertical Alternates and Rotation"
+msgstr "Вертикалды нұсқалар және бұрулар"
+
+#. PwgCD
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:98
+msgctxt "STR_FONT_FEATURE_ID_VRTR"
+msgid "Vertical Alternates for Rotation"
+msgstr "Бұру үшін вертикалды нұсқалар"
+
+#. 2nYeE
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:99
+msgctxt "STR_FONT_FEATURE_ID_ZERO"
+msgid "Slashed Zero"
+msgstr "Сызып тасталған нөл"
+
+#. 8jmFo
+#: vcl/inc/font/OpenTypeFeatureStrings.hrc:100
+msgctxt "STR_FONT_FEATURE_PARAM_NONE"
+msgid "None"
+msgstr "Жоқ"
+
+#. TxdMF
+#: vcl/uiconfig/ui/aboutbox.ui:74
+msgctxt "aboutdialog|buildIdLink"
+msgid "See Log: $GITHASH"
+msgstr "Журналды қараңыз: $GITHASH"
+
+#. HbZ5F
+#: vcl/uiconfig/ui/cupspassworddialog.ui:8
+msgctxt "cupspassworddialog|CUPSPasswordDialog"
+msgid "Authentication Request"
+msgstr "Аутентификация сұранымы"
+
+#. N2oto
+#: vcl/uiconfig/ui/cupspassworddialog.ui:73
+msgctxt "cupspassworddialog|label1"
+msgid "_User:"
+msgstr "Па_йдаланушы:"
+
+#. mdDrQ
+#: vcl/uiconfig/ui/cupspassworddialog.ui:87
+msgctxt "cupspassworddialog|label2"
+msgid "_Password:"
+msgstr "_Пароль:"
+
+#. tmXzc
+#: vcl/uiconfig/ui/cupspassworddialog.ui:101
+msgctxt "cupspassworddialog|text"
+msgid "Please enter your authentication data for server “%s”"
+msgstr "\"%s\" сервері үшін аутентификация мәліметін енгізіңіз"
+
+#. dRSJu
+#: vcl/uiconfig/ui/cupspassworddialog.ui:145
+msgctxt "cupspassworddialog|label1"
+msgid "_Domain:"
+msgstr "_Домен:"
+
+#. zQA7A
+#: vcl/uiconfig/ui/editmenu.ui:12
+msgctxt "editmenu|undo"
+msgid "_Undo"
+msgstr "Бол_дырмау"
+
+#. wVVXn
+#: vcl/uiconfig/ui/editmenu.ui:26
+msgctxt "editmenu|cut"
+msgid "Cu_t"
+msgstr "Қ_иып алу"
+
+#. KAqKY
+#: vcl/uiconfig/ui/editmenu.ui:34
+msgctxt "editmenu|copy"
+msgid "_Copy"
+msgstr "_Көшіріп алу"
+
+#. PAGBt
+#: vcl/uiconfig/ui/editmenu.ui:42
+msgctxt "editmenu|paste"
+msgid "_Paste"
+msgstr "Кірі_стіру"
+
+#. 36WAk
+#: vcl/uiconfig/ui/editmenu.ui:50
+msgctxt "editmenu|delete"
+msgid "_Delete"
+msgstr "Ө_шіру"
+
+#. cK3D7
+#: vcl/uiconfig/ui/editmenu.ui:64
+msgctxt "editmenu|selectall"
+msgid "Select _All"
+msgstr "Б_арлығын таңдау"
+
+#. eESV5
+#: vcl/uiconfig/ui/errornocontentdialog.ui:7
+msgctxt "errornocontentdialog|ErrorNoContentDialog"
+msgid "%PRODUCTNAME"
+msgstr "%PRODUCTNAME"
+
+#. GWonj
+#: vcl/uiconfig/ui/errornocontentdialog.ui:14
+msgctxt "errornocontentdialog|ErrorNoContentDialog"
+msgid "There are no pages to be printed."
+msgstr "Баспаға шығару үшін беттер жоқ."
+
+#. 4ndwx
+#: vcl/uiconfig/ui/errornocontentdialog.ui:15
+msgctxt "errornocontentdialog|ErrorNoContentDialog"
+msgid "Please check your document for ranges relevant to printing."
+msgstr "Құжатыңызды баспаға шығаруға болатын аумақтарға тексеріңіз."
+
+#. VGE4u
+#: vcl/uiconfig/ui/errornoprinterdialog.ui:7
+msgctxt "errornoprinterdialog|ErrorNoPrinterDialog"
+msgid "%PRODUCTNAME"
+msgstr "%PRODUCTNAME"
+
+#. 2pEEr
+#: vcl/uiconfig/ui/errornoprinterdialog.ui:14
+msgctxt "errornoprinterdialog|ErrorNoPrinterDialog"
+msgid "No default printer found."
+msgstr "Үнсіз келісім принтері табылмады."
+
+#. EB7RA
+#: vcl/uiconfig/ui/errornoprinterdialog.ui:15
+msgctxt "errornoprinterdialog|ErrorNoPrinterDialog"
+msgid "Please choose a printer and try again."
+msgstr "Принтерді таңдап, қайталап көріңіз."
+
+#. puBNZ
+#: vcl/uiconfig/ui/openlockedquerybox.ui:8
+msgctxt "openlockedquerybox|OpenLockedQueryBox"
+msgid "Document in Use"
+msgstr "Құжат қолданылуда"
+
+#. FEZDV
+#: vcl/uiconfig/ui/openlockedquerybox.ui:24
+msgctxt "openlockedquerybox|open"
+msgid "_Open"
+msgstr "_Ашу"
+
+#. EwQnG
+#: vcl/uiconfig/ui/openlockedquerybox.ui:38
+msgctxt "openlockedquerybox|cancel"
+msgid "_Cancel"
+msgstr "Ба_с тарту"
+
+#. 4ZftN
+#: vcl/uiconfig/ui/openlockedquerybox.ui:74
+msgctxt "openlockedquerybox|questionmark"
+msgid "Question mark image"
+msgstr "Сұрау белгісінің суреті"
+
+#. LCYux
+#: vcl/uiconfig/ui/openlockedquerybox.ui:75
+msgctxt "openlockedquerybox|questionmark"
+msgid "Question mark icon for dialog box."
+msgstr "Сұхбат терезесі үшін сұрақ белгісі таңбашасы."
+
+#. j4NGP
+#: vcl/uiconfig/ui/openlockedquerybox.ui:98
+msgctxt "openlockedquerybox|messagetext"
+msgid "This file has been locked by another user."
+msgstr "Бұл файлды басқа пайдаланушы құлыптаған."
+
+#. sq7go
+#: vcl/uiconfig/ui/openlockedquerybox.ui:122
+msgctxt "openlockedquerybox|ReadOnlyMessage"
+msgid ""
+"You can open it read only  and\n"
+"receive a notification if ready."
+msgstr ""
+"Оны тек оқу үшін ашуға және дайын болса,\n"
+"хабарландыру алуға болады"
+
+#. 8h9CW
+#: vcl/uiconfig/ui/openlockedquerybox.ui:144
+msgctxt "openlockedquerybox|readonly"
+msgid "Open _R/O"
+msgstr "Тек оқу ү_шін ашу"
+
+#. J9XA6
+#: vcl/uiconfig/ui/openlockedquerybox.ui:158
+msgctxt "openlockedquerybox|notify"
+msgid "_Notify"
+msgstr "_Ескерту"
+
+#. nFBTF
+#: vcl/uiconfig/ui/openlockedquerybox.ui:181
+msgctxt "openlockedquerybox|OpenCopyMessage"
+msgid ""
+"You can open a copy on your\n"
+"local system."
+msgstr ""
+"Көшірмені жергілікті жүйеде\n"
+"ашуға болады."
+
+#. n9Abv
+#: vcl/uiconfig/ui/openlockedquerybox.ui:197
+msgctxt "openlockedquerybox|opencopy"
+msgid "Open Co_py"
+msgstr "Кө_шірмесін ашу"
+
+#. W3Sbv
+#: vcl/uiconfig/ui/openlockedquerybox.ui:230
+msgctxt "openlockedquerybox|expandertext"
+msgid "_More Details"
+msgstr "Кө_бірек білу"
+
+#. jEGxc
+#: vcl/uiconfig/ui/openlockedquerybox.ui:262
+msgctxt "openlockedquerybox|OpenLockedQueryBox"
+msgid "Displays information about locked files and further steps to take when opening a locked file."
+msgstr "Құлыпталған файлдар туралы ақпаратты және құлыпталған файлды ашқан кезде орындалатын қосымша қадамдарды көрсетеді."
+
+#. DUavz
+#: vcl/uiconfig/ui/printdialog.ui:64
+msgctxt "printdialog|PrintDialog"
+msgid "Print"
+msgstr "Баспаға шығару"
+
+#. JFBoP
+#: vcl/uiconfig/ui/printdialog.ui:95
+msgctxt "printdialog|print"
+msgid "_Print"
+msgstr "Бас_паға шығару"
+
+#. M3L4L
+#: vcl/uiconfig/ui/printdialog.ui:160
+msgctxt "printdialog|printpreview"
+msgid "Print preview"
+msgstr "Баспаны алдын-ала қарау"
+
+#. 67YPm
+#: vcl/uiconfig/ui/printdialog.ui:166
+msgctxt "printdialog|extended_tip|preview"
+msgid "The preview shows how each sheet of paper will look. You can browse through all sheets of paper with the buttons below the preview."
+msgstr "Алдын ала қарау әрбір қағаз парағының қалай көрінетінін көрсетеді. Алдын ала қараудың астындағы батырмалар арқылы барлық қағаз парақтарын шолуға болады."
+
+#. dQEY8
+#: vcl/uiconfig/ui/printdialog.ui:196
+msgctxt "printdialog|previewbox"
+msgid "Pre_view"
+msgstr "Ал_дын-ала қарау"
+
+#. EpB5H
+#: vcl/uiconfig/ui/printdialog.ui:205
+msgctxt "printdialog|extended_tip|previewbox"
+msgid "Turn on or off display of the print preview."
+msgstr "Баспаға шығарудың алдын ала қарауын іске қосу немесе сөндіру."
+
+#. SbgFv
+#: vcl/uiconfig/ui/printdialog.ui:235
+msgctxt "printdialog|firstpage"
+msgid "First page"
+msgstr "Бірінші бет"
+
+#. GVGSq
+#: vcl/uiconfig/ui/printdialog.ui:240
+msgctxt "printdialog|extended_tip|btnFirst"
+msgid "Shows preview of the first page."
+msgstr "Бірінші беттің алдын ала қарауын көрсетеді."
+
+#. ebceU
+#: vcl/uiconfig/ui/printdialog.ui:255
+msgctxt "printdialog|backward"
+msgid "Previous page"
+msgstr "Алдыңғы бет"
+
+#. uS5Ka
+#: vcl/uiconfig/ui/printdialog.ui:260
+msgctxt "printdialog|extended_tip|backward"
+msgid "Shows preview of the previous page."
+msgstr "Алдыңғы беттің алдын ала қарауын көрсетеді."
+
+#. c7uMG
+#: vcl/uiconfig/ui/printdialog.ui:279
+msgctxt "printdialog|extended_tip|pageedit"
+msgid "Enter the number of page to be shown in the preview."
+msgstr "Алдын ала қарауда көрсетілетін беттің нөмірін енгізіңіз."
+
+#. yyFVV
+#: vcl/uiconfig/ui/printdialog.ui:293
+msgctxt "printdialog|totalnumpages"
+msgid "/ %n"
+msgstr "/ %n"
+
+#. CZQLF
+#: vcl/uiconfig/ui/printdialog.ui:306
+msgctxt "printdialog|forward"
+msgid "Next page"
+msgstr "Келесі бет"
+
+#. emK9r
+#: vcl/uiconfig/ui/printdialog.ui:311
+msgctxt "printdialog|extended_tip|forward"
+msgid "Shows preview of the next page."
+msgstr "Келесі беттің алдын ала қарауын көрсетеді."
+
+#. Aq6Gv
+#: vcl/uiconfig/ui/printdialog.ui:326
+msgctxt "printdialog|lastpage"
+msgid "Last page"
+msgstr "Соңғы бет"
+
+#. RwCmD
+#: vcl/uiconfig/ui/printdialog.ui:331
+msgctxt "printdialog|extended_tip|btnLast"
+msgid "Shows preview of the last page."
+msgstr "Соңғы беттің алдын ала қарауын көрсетеді."
+
+#. PD6Aj
+#: vcl/uiconfig/ui/printdialog.ui:408
+msgctxt "printdialog|extended_tip|printersbox"
+msgid "The list box shows the installed printers. Click the printer to use for the current print job. Click the Properties button to change some of the printer properties."
+msgstr "Орнатылған принтерлер тізімі. Ағымдағы басып шығару тапсырмасы үшін пайдалану үшін принтерді таңдаңыз. Принтердің кейбір баптауларын өзгерту үшін \"Баптаулар\" батырмасын басыңыз."
+
+#. qgQDX
+#: vcl/uiconfig/ui/printdialog.ui:427
+msgctxt "printdialog|labelstatus"
+msgid "Status:"
+msgstr "Қалып-күйі:"
+
+#. dyo2j
+#: vcl/uiconfig/ui/printdialog.ui:442
+msgctxt "printdialog|status"
+msgid "Default Printer"
+msgstr "Үнсіз келісім принтері"
+
+#. McZgQ
+#: vcl/uiconfig/ui/printdialog.ui:448
+msgctxt "printdialog|extended_tip|status"
+msgid "Shows the availability of the selected printer."
+msgstr "Таңдалған принтердің қолжетімділігін көрсетеді."
+
+#. oBACQ
+#: vcl/uiconfig/ui/printdialog.ui:460
+msgctxt "printdialog|setup"
+msgid "Properties..."
+msgstr "Қасиеттері..."
+
+#. 89CRC
+#: vcl/uiconfig/ui/printdialog.ui:467
+msgctxt "printdialog|extended_tip|setup"
+msgid "Opens the Printer Properties dialog. The printer properties vary according to the printer that you select."
+msgstr "Принтер қасиеттері сұхбат терезесін ашады. Принтер қасиеттері таңдалған принтерге байланысты өзгереді."
+
+#. AJGau
+#: vcl/uiconfig/ui/printdialog.ui:491
+msgctxt "printdialog|labelprinter"
+msgid "Printer"
+msgstr "Принтер"
+
+#. AyxGJ
+#: vcl/uiconfig/ui/printdialog.ui:529
+msgctxt "printdialog|rbAllPages"
+msgid "_All pages"
+msgstr "Б_арлық беттер"
+
+#. AQ7Ms
+#: vcl/uiconfig/ui/printdialog.ui:540
+msgctxt "printdialog|extended_tip|rbAllPages"
+msgid "Prints the entire document."
+msgstr "Бүкіл құжатты басып шығарады."
+
+#. Z5kiB
+#: vcl/uiconfig/ui/printdialog.ui:551
+msgctxt "printdialog|rbRangeSelection"
+msgid "_Selection"
+msgstr "_Таңдалған"
+
+#. CJ2E7
+#: vcl/uiconfig/ui/printdialog.ui:561
+msgctxt "printdialog|extended_tip|rbRangeSelection"
+msgid "Prints only the selected area(s) or object(s) in the current document."
+msgstr "Ағымдағы құжаттың таңдалған аймақтарды немесе объекттерді басып шығарады."
+
+#. wU7Sp
+#: vcl/uiconfig/ui/printdialog.ui:572
+msgctxt "printdialog|rbCurrentPage"
+msgid "_Current page"
+msgstr ""
+
+#. gW2m2
+#: vcl/uiconfig/ui/printdialog.ui:582
+msgctxt "printdialog|extended_tip|rbCurrentPage"
+msgid "Prints only the current page."
+msgstr ""
+
+#. pYtbq
+#: vcl/uiconfig/ui/printdialog.ui:593
+msgctxt "printdialog|rbPageRange"
+msgid "_Pages:"
+msgstr "_Беттер:"
+
+#. azXfE
+#: vcl/uiconfig/ui/printdialog.ui:605
+msgctxt "printdialog|extended_tip|rbRangePages"
+msgid "Prints only the pages or slides that you specify in the Pages box."
+msgstr "Беттер өрісінде көрсетілген беттерді немесе слайдтарды ғана басып шығарады."
+
+#. mRBsa
+#: vcl/uiconfig/ui/printdialog.ui:621
+msgctxt "printdialog|pagerange"
+msgid "example: 1, 3-5, 7, 9"
+msgstr ""
+
+#. TRLug
+#: vcl/uiconfig/ui/printdialog.ui:624
+msgctxt "printdialog|extended_tip|pagerange"
+msgid "To print a range of pages, use a format like 3-6. To print single pages, use a format like 7,9,11. You can print a combination of page ranges and single pages, by using a format like 3-6,8,10,12. Semicolons can be used instead of commas."
+msgstr ""
+
+#. AVv6D
+#: vcl/uiconfig/ui/printdialog.ui:638
+msgctxt "printdialog|labelcopies"
+msgid "_Number of copies:"
+msgstr "_Көшірмелер саны:"
+
+#. NwD7S
+#: vcl/uiconfig/ui/printdialog.ui:661
+msgctxt "printdialog|extended_tip|copycount"
+msgid "Enter the number of copies that you want to print."
+msgstr "Басып шығарғыңыз келетін көшірмелер санын енгізіңіз."
+
+#. UKYwM
+#: vcl/uiconfig/ui/printdialog.ui:694
+msgctxt "printdialog|includeevenodd"
+msgid "Include:"
+msgstr "Ішіне қосу:"
+
+#. XmeFL
+#: vcl/uiconfig/ui/printdialog.ui:711
+msgctxt "printdialog|liststore3"
+msgid "Odd and Even Pages"
+msgstr "Тақ және жұп беттер"
+
+#. 49y67
+#: vcl/uiconfig/ui/printdialog.ui:712
+msgctxt "printdialog|liststore3"
+msgid "Odd Pages"
+msgstr "Тақ беттер"
+
+#. 6CkPE
+#: vcl/uiconfig/ui/printdialog.ui:713
+msgctxt "printdialog|liststore3"
+msgid "Even Pages"
+msgstr "Жұп беттер"
+
+#. ZeA37
+#: vcl/uiconfig/ui/printdialog.ui:717
+msgctxt "printdialog|extended_tip|evenoddbox"
+msgid "Select the subset of pages to print."
+msgstr "Басып шығарылатын беттер жиынын таңдаңыз."
+
+#. wn2kB
+#: vcl/uiconfig/ui/printdialog.ui:730
+msgctxt "printdialog|fromwhich"
+msgid "_From which print:"
+msgstr "_Оның ішінен баспаға шығару:"
+
+#. Cuc2u
+#: vcl/uiconfig/ui/printdialog.ui:755
+msgctxt "printdialog|labelpapersides"
+msgid "Paper _sides:"
+msgstr "Қағаз _беттері:"
+
+#. SYxRJ
+#: vcl/uiconfig/ui/printdialog.ui:771
+msgctxt "printdialog|liststore4"
+msgid "Print on one side (simplex)"
+msgstr "Бір жақты баспа"
+
+#. hCZPg
+#: vcl/uiconfig/ui/printdialog.ui:772
+msgctxt "printdialog|liststore4"
+msgid "Print on both sides (duplex long edge)"
+msgstr "Екі жақты баспа (ұзын шетімен)"
+
+#. iqr9C
+#: vcl/uiconfig/ui/printdialog.ui:773
+msgctxt "printdialog|liststore4"
+msgid "Print on both sides (duplex short edge)"
+msgstr "Екі жақты баспа (қысқа шетімен)"
+
+#. CKpgL
+#: vcl/uiconfig/ui/printdialog.ui:777
+msgctxt "printdialog|extended_tip|sidesbox"
+msgid "If the printer is capable of duplex printing it's possible to choose between using only one side of the paper or both."
+msgstr "Принтер екі жақты басып шығару мүмкіндігіне ие болса, қағаздың тек бір жағын немесе екеуін де пайдалануды таңдауға болады."
+
+#. BT4nY
+#: vcl/uiconfig/ui/printdialog.ui:791
+msgctxt "printdialog|cbPrintOrder"
+msgid "Order:"
+msgstr "Реті:"
+
+#. G6QEr
+#: vcl/uiconfig/ui/printdialog.ui:810
+msgctxt "printdialog|collate"
+msgid "_Collate"
+msgstr "_Реттеу"
+
+#. kR6bA
+#: vcl/uiconfig/ui/printdialog.ui:818
+msgctxt "printdialog|extended_tip|collate"
+msgid "Preserves the page order of the original document."
+msgstr "Бастапқы құжаттың беттер ретін сақтайды."
+
+#. GZrpG
+#: vcl/uiconfig/ui/printdialog.ui:848
+msgctxt "printdialog|singlejobs"
+msgid "Create separate print jobs for collated output"
+msgstr "Әр көшірме үшін бөлек басып шығару тапсырмасы"
+
+#. X4Am9
+#: vcl/uiconfig/ui/printdialog.ui:856
+msgctxt "printdialog|extended_tip|collate"
+msgid "Check to not rely on the printer to create collated copies but create a print job for each copy instead."
+msgstr "Жиынтық көшірмелерді жасау үшін принтерге сенбей, оның орнына әрбір көшірме үшін бөлек басып шығару тапсырмасын жасау үшін белгілеңіз."
+
+#. vwjVt
+#: vcl/uiconfig/ui/printdialog.ui:867
+msgctxt "printdialog|reverseorder"
+msgid "Print in _reverse order"
+msgstr "Ке_рі ретпен баспаға шығару"
+
+#. svd2Q
+#: vcl/uiconfig/ui/printdialog.ui:876
+msgctxt "printdialog|extended_tip|reverseorder"
+msgid "Check to print pages in reverse order."
+msgstr "Беттерді кері ретпен басып шығару үшін белгілеңіз."
+
+#. GWEdG
+#: vcl/uiconfig/ui/printdialog.ui:897
+msgctxt "printdialog|rangeexpander"
+msgid "Collation and Paper Sides"
+msgstr "Парақтар реті және жақтары"
+
+#. ehfCG
+#: vcl/uiconfig/ui/printdialog.ui:913
+msgctxt "printdialog|label2"
+msgid "Range and Copies"
+msgstr "Баспа аймағы және көшірмелер"
+
+#. U4byk
+#: vcl/uiconfig/ui/printdialog.ui:952
+msgctxt "printdialog|labelsize"
+msgid "Paper size:"
+msgstr "Қағаз өлшемі:"
+
+#. DSFv2
+#: vcl/uiconfig/ui/printdialog.ui:969
+msgctxt "printdialog|extended_tip|papersizebox"
+msgid "Set the paper size you would like to use. The preview will show how the document would look on a paper of the given size."
+msgstr "Пайдаланғыңыз келетін қағаз өлшемін орнатыңыз. Алдын ала қарау құжаттың берілген өлшемдегі қағазда қалай көрінетінін көрсетеді."
+
+#. CBLet
+#: vcl/uiconfig/ui/printdialog.ui:983
+msgctxt "printdialog|labelorientation"
+msgid "Orientation:"
+msgstr "Бағдары:"
+
+#. X9iBj
+#: vcl/uiconfig/ui/printdialog.ui:1000
+msgctxt "printdialog|liststore3"
+msgid "Automatic"
+msgstr "Автоматты түрде"
+
+#. vaWZE
+#: vcl/uiconfig/ui/printdialog.ui:1001
+msgctxt "printdialog|liststore3"
+msgid "Portrait"
+msgstr "Кітаптық"
+
+#. Qnpje
+#: vcl/uiconfig/ui/printdialog.ui:1002
+msgctxt "printdialog|liststore3"
+msgid "Landscape"
+msgstr "Альбомдық"
+
+#. PkAo9
+#: vcl/uiconfig/ui/printdialog.ui:1006
+msgctxt "printdialog|extended_tip|pageorientationbox"
+msgid "Select the orientation of the paper."
+msgstr "Қағаз бағытын таңдау."
+
+#. EZdsx
+#: vcl/uiconfig/ui/printdialog.ui:1042
+msgctxt "printdialog|pagespersheetbtn"
+msgid "Pages per sheet:"
+msgstr "Бір беттегі парақтар саны:"
+
+#. ok8Lw
+#: vcl/uiconfig/ui/printdialog.ui:1056
+msgctxt "printdialog|extended_tip|pagespersheetbtn"
+msgid "Print multiple pages per sheet of paper."
+msgstr "Әр қағаз парағына бірнеше бетті басып шығару."
+
+#. DKP5g
+#: vcl/uiconfig/ui/printdialog.ui:1098
+msgctxt "printdialog|liststore1"
+msgid "Custom"
+msgstr "Таңдауыңызша"
+
+#. duVEo
+#: vcl/uiconfig/ui/printdialog.ui:1105
+msgctxt "printdialog|extended_tip|pagespersheetbox"
+msgid "Select how many pages to print per sheet of paper."
+msgstr "Бір парақ қағазға қанша бет басып шығару керектігін таңдаңыз."
+
+#. 65WWt
+#: vcl/uiconfig/ui/printdialog.ui:1118
+msgctxt "printdialog|pagespersheettxt"
+msgid "Pages:"
+msgstr "Парақтар:"
+
+#. X8bjE
+#: vcl/uiconfig/ui/printdialog.ui:1138
+msgctxt "printdialog|extended_tip|pagerows"
+msgid "Select number of rows."
+msgstr "Жолдар санын таңдау."
+
+#. DM5aX
+#: vcl/uiconfig/ui/printdialog.ui:1150
+msgctxt "printdialog|by"
+msgid "by"
+msgstr "мәні"
+
+#. Z2EDz
+#: vcl/uiconfig/ui/printdialog.ui:1169
+msgctxt "printdialog|extended_tip|pagecols"
+msgid "Select number of columns."
+msgstr "Бағандар санын таңдау."
+
+#. szcD7
+#: vcl/uiconfig/ui/printdialog.ui:1181
+msgctxt "printdialog|pagemargintxt1"
+msgid "Margin:"
+msgstr "Шет өрісі:"
+
+#. QxE58
+#: vcl/uiconfig/ui/printdialog.ui:1200
+msgctxt "printdialog|extended_tip|pagemarginsb"
+msgid "Select margin between individual pages on each sheet of paper."
+msgstr "Әрбір қағаз парағындағы жеке беттер арасындағы аралықты таңдау."
+
+#. iGg2m
+#: vcl/uiconfig/ui/printdialog.ui:1213
+msgctxt "printdialog|pagemargintxt2"
+msgid "between pages"
+msgstr "беттер арасында"
+
+#. oryuw
+#: vcl/uiconfig/ui/printdialog.ui:1224
+msgctxt "printdialog|sheetmargintxt1"
+msgid "Distance:"
+msgstr "Ара қашықтығы:"
+
+#. EDFnW
+#: vcl/uiconfig/ui/printdialog.ui:1243
+msgctxt "printdialog|extended_tip|sheetmarginsb"
+msgid "Select margin between the printed pages and paper edge."
+msgstr "Басып шығарылған беттер мен қағаз жиегі арасындағы аралықты таңдаңыз."
+
+#. XhfvB
+#: vcl/uiconfig/ui/printdialog.ui:1256
+msgctxt "printdialog|sheetmargintxt2"
+msgid "to sheet border"
+msgstr "парақ шетінен"
+
+#. AGWe3
+#: vcl/uiconfig/ui/printdialog.ui:1269
+msgctxt "printdialog|labelorder"
+msgid "Order:"
+msgstr "Реті:"
+
+#. psAku
+#: vcl/uiconfig/ui/printdialog.ui:1286
+msgctxt "printdialog|liststore2"
+msgid "Left to right, then down"
+msgstr "Солдан оңға, одан кейін төменге"
+
+#. fnfLt
+#: vcl/uiconfig/ui/printdialog.ui:1287
+msgctxt "printdialog|liststore2"
+msgid "Top to bottom, then right"
+msgstr "Жоғарыдан төменге, одан кейін оңға"
+
+#. y6nZE
+#: vcl/uiconfig/ui/printdialog.ui:1288
+msgctxt "printdialog|liststore2"
+msgid "Top to bottom, then left"
+msgstr "Жоғарыдан төменге, одан кейін солға"
+
+#. PteTg
+#: vcl/uiconfig/ui/printdialog.ui:1289
+msgctxt "printdialog|liststore2"
+msgid "Right to left, then down"
+msgstr "Оңнан солға, одан кейін төменге"
+
+#. DvF8r
+#: vcl/uiconfig/ui/printdialog.ui:1293
+msgctxt "printdialog|extended_tip|orderbox"
+msgid "Select order in which pages are to be printed."
+msgstr "Беттерді басып шығару ретін таңдаңыз."
+
+#. QG59F
+#: vcl/uiconfig/ui/printdialog.ui:1305
+msgctxt "printdialog|bordercb"
+msgid "Draw a border around each page"
+msgstr "Әр бет үшін шекараны салу"
+
+#. 8aAGu
+#: vcl/uiconfig/ui/printdialog.ui:1314
+msgctxt "printdialog|extended_tip|bordercb"
+msgid "Check to draw a border around each page."
+msgstr "Әрбір беттің айналасында жиек сызу үшін белгіше орнатыңыз."
+
+#. Yo4xV
+#: vcl/uiconfig/ui/printdialog.ui:1326
+msgctxt "printdialog|brochure"
+msgid "Brochure"
+msgstr "Кітапша"
+
+#. 3zcKq
+#: vcl/uiconfig/ui/printdialog.ui:1336
+msgctxt "printdialog|extended_tip|brochure"
+msgid "Select to print the document in brochure format."
+msgstr "Құжатты брошюра пішімінде басып шығару үшін таңдаңыз."
+
+#. JMA7A
+#: vcl/uiconfig/ui/printdialog.ui:1359
+msgctxt "printdialog|collationpreview"
+msgid "Collation preview"
+msgstr "Ретін алдын-ала қарау"
+
+#. dePkB
+#: vcl/uiconfig/ui/printdialog.ui:1364
+msgctxt "printdialog|extended_tip|orderpreview"
+msgid "Change the arrangement of pages to be printed on every sheet of paper. The preview shows how every final sheet of paper will look."
+msgstr "Әрбір қағаз парағында басып шығарылатын беттердің орналасуын өзгертіңіз. Алдын ала қарау әрбір соңғы қағаз парағының қалай көрінетінін көрсетеді."
+
+#. 2rFEV
+#: vcl/uiconfig/ui/printdialog.ui:1386
+msgctxt "printdialog|layoutexpander"
+msgid "Pages per Sheet"
+msgstr "Бір парақтағы беттер саны"
+
+#. rCBA5
+#: vcl/uiconfig/ui/printdialog.ui:1402
+msgctxt "printdialog|label3"
+msgid "Page Layout"
+msgstr "Бет жаймасы"
+
+#. A2iC5
+#: vcl/uiconfig/ui/printdialog.ui:1425
+msgctxt "printdialog|generallabel"
+msgid "General"
+msgstr "Жалпы"
+
+#. CzGM4
+#: vcl/uiconfig/ui/printdialog.ui:1479
+msgctxt "printdialog|extended_tip|PrintDialog"
+msgid "Prints the current document, selection, or the pages that you specify. You can also set the print options for the current document."
+msgstr "Ағымдағы құжатты, таңдауды немесе сіз көрсеткен беттерді басып шығарады. Сондай-ақ, ағымдағы құжат үшін басып шығару опцияларын орнатуға болады."
+
+#. 4DiAY
+#: vcl/uiconfig/ui/printerdevicepage.ui:35
+msgctxt "printerdevicepage|label7"
+msgid "_Option:"
+msgstr "Опц_ия:"
+
+#. deJLS
+#: vcl/uiconfig/ui/printerdevicepage.ui:49
+msgctxt "printerdevicepage|label8"
+msgid "Current _value:"
+msgstr "Ағымдағы _мәні:"
+
+#. e9E5A
+#: vcl/uiconfig/ui/printerdevicepage.ui:174
+msgctxt "printerdevicepage|label11"
+msgid "Color _depth:"
+msgstr "Түс терең_дігі:"
+
+#. U29RG
+#: vcl/uiconfig/ui/printerdevicepage.ui:188
+msgctxt "printerdevicepage|label10"
+msgid "Co_lor:"
+msgstr "_Түс:"
+
+#. yCnjf
+#: vcl/uiconfig/ui/printerdevicepage.ui:203
+msgctxt "printerdevicepage|colorspace"
+msgid "From driver"
+msgstr "Драйверден"
+
+#. WXFof
+#: vcl/uiconfig/ui/printerdevicepage.ui:204
+msgctxt "printerdevicepage|colorspace"
+msgid "Color"
+msgstr "Түс"
+
+#. VGAv4
+#: vcl/uiconfig/ui/printerdevicepage.ui:205
+msgctxt "printerdevicepage|colorspace"
+msgid "Grayscale"
+msgstr "Сұр түстес"
+
+#. eG4W8
+#: vcl/uiconfig/ui/printerdevicepage.ui:218
+msgctxt "printerdevicepage|colordepth"
+msgid "8 Bit"
+msgstr "8 биттік"
+
+#. HAD2U
+#: vcl/uiconfig/ui/printerdevicepage.ui:219
+msgctxt "printerdevicepage|colordepth"
+msgid "24 Bit"
+msgstr "24 биттік"
+
+#. A6FnW
+#: vcl/uiconfig/ui/printerpaperpage.ui:20
+msgctxt "printerpaperpage|paperft"
+msgid "_Paper size:"
+msgstr "Қағаз өл_шемі:"
+
+#. mC9U8
+#: vcl/uiconfig/ui/printerpaperpage.ui:34
+msgctxt "printerpaperpage|orientft"
+msgid "_Orientation:"
+msgstr "_Бағдары:"
+
+#. yKXAH
+#: vcl/uiconfig/ui/printerpaperpage.ui:48
+msgctxt "printerpaperpage|duplexft"
+msgid "_Duplex:"
+msgstr "Екі _жақты:"
+
+#. CDcLD
+#: vcl/uiconfig/ui/printerpaperpage.ui:62
+msgctxt "printerpaperpage|slotft"
+msgid "Paper tray:"
+msgstr "Қағаз сөресі:"
+
+#. vzdaz
+#: vcl/uiconfig/ui/printerpaperpage.ui:87
+msgctxt "printerpaperpage|orientlb"
+msgid "Portrait"
+msgstr "Тік"
+
+#. 5Zoee
+#: vcl/uiconfig/ui/printerpaperpage.ui:88
+msgctxt "printerpaperpage|orientlb"
+msgid "Landscape"
+msgstr "Жатық"
+
+#. x7AtR
+#: vcl/uiconfig/ui/printerpaperpage.ui:118
+msgctxt "printerpaperpage|papersizefromsetup"
+msgid "Use only paper size from printer preferences"
+msgstr "Тек принтер баптауларынан алынған қағаз өлшемдерін қолдану"
+
+#. gWBUe
+#: vcl/uiconfig/ui/printerpropertiesdialog.ui:8
+msgctxt "printerpropertiesdialog|PrinterPropertiesDialog"
+msgid "Properties of %s"
+msgstr "%s қасиеттері"
+
+#. bS39j
+#: vcl/uiconfig/ui/printerpropertiesdialog.ui:82
+msgctxt "printerpropertiesdialog|paper"
+msgid "Paper"
+msgstr "Қағаз"
+
+#. XqADw
+#: vcl/uiconfig/ui/printerpropertiesdialog.ui:106
+msgctxt "printerpropertiesdialog|device"
+msgid "Device"
+msgstr "Құрылғы"
+
+#. u3bDF
+#: vcl/uiconfig/ui/printprogressdialog.ui:8
+msgctxt "printprogressdialog|PrintProgressDialog"
+msgid "Printing"
+msgstr "Баспаға шығару"
+
+#. LbCkV
+#: vcl/uiconfig/ui/printprogressdialog.ui:55
+msgctxt "printprogressdialog|label"
+msgid "Page %p of %n"
+msgstr "Бет %p, барлығы %n"
+
+#. nduV9
+#: vcl/uiconfig/ui/querydialog.ui:8
+msgctxt "querydialog|QueryDialog"
+msgid "New Data Type"
+msgstr "Жаңа деректер түрі"
+
+#~ msgctxt "printdialog|pagerange"
+#~ msgid "e.g.: 1, 3-5, 7, 9"
+#~ msgstr "мыс.: 1, 3-5, 7, 9"
+
+#~ msgctxt "printdialog|extended_tip|pagerange"
+#~ msgid "To print a range of pages, use a format like 3-6. To print single pages, use a format like 7;9;11. You can print a combination of page ranges and single pages, by using a format like 3-6;8;10;12."
+#~ msgstr "Беттер ауқымын басып шығару үшін 3-6 сияқты пішімді пайдаланыңыз. Бөлек беттерді басып шығару үшін 7;9;11 сияқты пішімін пайдаланыңыз. Беттер ауқымдары мен бөлек беттерді бір уақытта басып шығару үшін 3-6;8;10;12 сияқты пішімді пайдалануға болады."
+
+#~ msgctxt "RID_TAB_LINE"
+#~ msgid "Line"
+#~ msgstr "Сызық"
+
+#~ msgctxt "RID_TAB_LINE"
+#~ msgid "Line Style"
+#~ msgstr "Сызық стилі"
+
+#~ msgctxt "RID_TAB_ARROWSTYLE"
+#~ msgid "Arrow Style"
+#~ msgstr "Бағдарша стилі"
+
+#~ msgctxt "RID_TAB_HIGHLIGHTING"
+#~ msgid "Highlighting"
+#~ msgstr "Түспен ерекшелеу"
+
+#~ msgctxt "RID_TAB_COLORPALETTE"
+#~ msgid "Color Palette"
+#~ msgstr "Түстер палитрасы"
+
+#~ msgctxt "RID_TAB_NUMBERS"
+#~ msgid "Numbers"
+#~ msgstr "Сандар"
+
+#~ msgctxt "RID_TAB_FILES"
+#~ msgid "Files"
+#~ msgstr "Файлдар"
+
+#~ msgctxt "RID_TAB_CONDITION"
+#~ msgid "Condition"
+#~ msgstr "Шарт"
+
+#~ msgctxt "RID_TAB_HEADER"
+#~ msgid "Header"
+#~ msgstr "Жоғарғы колонтитул"
+
+#~ msgctxt "RID_TAB_FOOTER"
+#~ msgid "Footer"
+#~ msgstr "Төменгі колонтитул"
+
+#~ msgctxt "RID_TAB_PAGE"
+#~ msgid "Page"
+#~ msgstr "Бет"
+
+#~ msgctxt "RID_TAB_SLIDE"
+#~ msgid "Slide"
+#~ msgstr "Слайд"
+
+#~ msgctxt "RID_TAB_COLUMNS"
+#~ msgid "Columns"
+#~ msgstr "Бағандар"
+
+#~ msgctxt "RID_TAB_FOOTNOTES"
+#~ msgid "Footnote"
+#~ msgstr "Нұсқама"
+
+#~ msgctxt "RID_TAB_ENDNOTES"
+#~ msgid "Endnote"
+#~ msgstr "Соңдық нұсқама"
+
+#~ msgctxt "RID_TAB_TEXTGRID"
+#~ msgid "Text Grid"
+#~ msgstr "Мәтіндік тор"
+
+#~ msgctxt "RID_TAB_UNOORDERED"
+#~ msgid "Unordered"
+#~ msgstr "Реттелмеген"
+
+#~ msgctxt "RID_TAB_ORDERED"
+#~ msgid "Ordered"
+#~ msgstr "Реттелген"
+
+#~ msgctxt "RID_TAB_OUTLINE"
+#~ msgid "Outline"
+#~ msgstr "Құрылымы"
+
+#~ msgctxt "RID_TAB_IMAGE"
+#~ msgid "Image"
+#~ msgstr "Сурет"
+
+#~ msgctxt "RID_TAB_CUSTOMIZE"
+#~ msgid "Customize"
+#~ msgstr "Баптау"
+
+#~ msgctxt "RID_TAB_LIST_POSITION"
+#~ msgid "Position"
+#~ msgstr "Орны"
+
+#~ msgctxt "RID_TAB_FRAME_TYPE"
+#~ msgid "Type"
+#~ msgstr "Түрі"
+
+#~ msgctxt "RID_TAB_FRAME_OPTIONS"
+#~ msgid "Options"
+#~ msgstr "Опциялар"
+
+#~ msgctxt "RID_TAB_FRAME_WRAP"
+#~ msgid "Wrap"
+#~ msgstr "Аймалау"
+
+#~ msgctxt "RID_TAB_MACRO"
+#~ msgid "Macro"
+#~ msgstr "Макрос"
+
+#~ msgctxt "RID_TAB_SECTION"
+#~ msgid "Section"
+#~ msgstr "Бөлім"
+
+#~ msgctxt "RID_TAB_FOOTENDNOTES"
+#~ msgid "Footnotes/Endnotes"
+#~ msgstr "Нұсқама/соңдық нұсқама"
+
+#~ msgctxt "RID_TAB_INDENTS"
+#~ msgid "Indents"
+#~ msgstr "Шегіністер"
+
+#~ msgctxt "RID_TAB_TOCTYPE"
+#~ msgid "Type"
+#~ msgstr "Түрі"
+
+#~ msgctxt "RID_TAB_TOCENTRIES"
+#~ msgid "Entries"
+#~ msgstr "Элементтер"
+
+#~ msgctxt "RID_TAB_STYLES"
+#~ msgid "Styles"
+#~ msgstr "Стильдер"
+
+#~ msgctxt "RID_TAB_TABLE"
+#~ msgid "Table"
+#~ msgstr "Кесте"
+
+#~ msgctxt "RID_TAB_DOCUMENT"
+#~ msgid "Document"
+#~ msgstr "Құжат"
+
+#~ msgctxt "RID_TAB_CROSSREF"
+#~ msgid "Cross-references"
+#~ msgstr "Айқас сілтемелер"
+
+#~ msgctxt "RID_TAB_FUNCTIONS"
+#~ msgid "Functions"
+#~ msgstr "Функциялар"
+
+#~ msgctxt "RID_TAB_DOCINFO"
+#~ msgid "DocInformation"
+#~ msgstr "Құжат туралы мәліметтер"
+
+#~ msgctxt "RID_TAB_VARIABLES"
+#~ msgid "Variables"
+#~ msgstr "Айнымалылар"
+
+#~ msgctxt "RID_TAB_DATABASE"
+#~ msgid "Database"
+#~ msgstr "Дерекқор"
+
+#~ msgctxt "RID_TAB_LABEL"
+#~ msgid "Labels"
+#~ msgstr "Белгілер"
+
+#~ msgctxt "RID_TAB_PRIVATE"
+#~ msgid "Private"
+#~ msgstr "Жеке"
+
+#~ msgctxt "RID_TAB_BUSINESS"
+#~ msgid "Business"
+#~ msgstr "Іскерлік"
+
+#~ msgctxt "RID_TAB_LABEL_OPTIONS"
+#~ msgid "Options"
+#~ msgstr "Опциялар"
+
+#~ msgctxt "RID_TAB_SHADOW"
+#~ msgid "Shadowing"
+#~ msgstr "Көлеңкелеу"
+
+#~ msgctxt "RID_TAB_TEXT"
+#~ msgid "Text"
+#~ msgstr "Мәтін"
+
+#~ msgctxt "RID_TAB_TEXTANIMATION"
+#~ msgid "Text Animation"
+#~ msgstr "Мәтін анимациясы"
+
+#~ msgctxt "RID_TAB_DIMENSIONING"
+#~ msgid "Dimensioning"
+#~ msgstr "Өлшемдер"
+
+#~ msgctxt "RID_TAB_CONNECTOR"
+#~ msgid "Connector"
+#~ msgstr "Байланыстыратын сызық"
+
+#~ msgctxt "RID_TAB_NUMBERING"
+#~ msgid "Numbering"
+#~ msgstr "Нөмірлеу"
+
+#~ msgctxt "RID_TAB_BULLETS"
+#~ msgid "Bullets"
+#~ msgstr "Маркерлер"
+
+#~ msgctxt "RID_TAB_SHEET"
+#~ msgid "Sheet"
+#~ msgstr "Парақ"
+
+#~ msgctxt "RID_TAB_PROTECTION"
+#~ msgid "Cell Protection"
+#~ msgstr "Ұяшық қорғанысы"
+
+#~ msgctxt "RID_TAB_SORT"
+#~ msgid "Sort Criteria"
+#~ msgstr "Сұрыптау шарттары"
+
+#~ msgctxt "RID_TAB_SORTOPTIONS"
+#~ msgid "Options"
+#~ msgstr "Опциялар"
+
+#~ msgctxt "RID_TAB_VALIDITY_CRITERIA"
+#~ msgid "Criteria"
+#~ msgstr "Шарттар"
+
+#~ msgctxt "RID_TAB_VALIDITY_INPUT"
+#~ msgid "Input Help"
+#~ msgstr "Енгізу көмегі"
+
+#~ msgctxt "RID_TAB_VALIDITY_ERROR"
+#~ msgid "Error Alert"
+#~ msgstr "Қате ескертуі"
+
+#~ msgctxt "RID_TAB_SUBTOTAL_1ST"
+#~ msgid "1st Group"
+#~ msgstr "1-ші топ"
+
+#~ msgctxt "RID_TAB_SUBTOTAL_2ND"
+#~ msgid "2nd Group"
+#~ msgstr "2-ші топ"
+
+#~ msgctxt "RID_TAB_SUBTOTAL_3RD"
+#~ msgid "3rd Group"
+#~ msgstr "3-ші топ"
+
+#~ msgctxt "RID_TAB_SUBTOTAL_OPTIONS"
+#~ msgid "Options"
+#~ msgstr "Опциялар"
+
+#~ msgctxt "RID_TAB_HEADER_FIRST"
+#~ msgid "Header (first)"
+#~ msgstr "Жоғарғы колонтитул (бірінші)"
+
+#~ msgctxt "RID_TAB_HEADER_LEFT"
+#~ msgid "Header (left)"
+#~ msgstr "Жоғарғы колонтитул (сол жақта)"
+
+#~ msgctxt "RID_TAB_HEADER_RIGHT"
+#~ msgid "Header (right)"
+#~ msgstr "Жоғарғы колонтитул (оң жақта)"
+
+#~ msgctxt "RID_TAB_FOOTER_FIRST"
+#~ msgid "Footer (first)"
+#~ msgstr "Төменгі колонтитул (бірінші)"
+
+#~ msgctxt "RID_TAB_FOOTER_LEFT"
+#~ msgid "Footer (left)"
+#~ msgstr "Төменгі колонтитул (сол жақта)"
+
+#~ msgctxt "RID_TAB_FOOTER_RIGHT"
+#~ msgid "Footer (right)"
+#~ msgstr "Төменгі колонтитул (оң жақта)"
+
+#~ msgctxt "RID_TAB_POSSIZE"
+#~ msgid "Position and Size"
+#~ msgstr "Орны және өлшемі"
+
+#~ msgctxt "RID_TAB_HYPERLINK"
+#~ msgid "Hyperlink"
+#~ msgstr "Гиперсілтеме"
+
+#~ msgctxt "RID_TAB_CROP"
+#~ msgid "Crop"
+#~ msgstr "Қию"
+
+#~ msgctxt "RID_TAB_ROTATION"
+#~ msgid "Rotation"
+#~ msgstr "Бұру"
+
+#~ msgctxt "RID_TAB_CALLOUT"
+#~ msgid "Callout"
+#~ msgstr "Жолма-жол ескерту"
+
+#~ msgctxt "RID_TAB_SLANT"
+#~ msgid "Slant & Corner Radius"
+#~ msgstr "Еңіс пен бұрыш радиусы"
+
+#~ msgctxt "RID_TAB_CHART_OPTIONS"
+#~ msgid "Options"
+#~ msgstr "Опциялар"
+
+#~ msgctxt "RID_TAB_CHART_ERROR_X"
+#~ msgid "X Error Bars"
+#~ msgstr "X қателік жолақтары"
+
+#~ msgctxt "RID_TAB_CHART_ERROR_Y"
+#~ msgid "Y Error Bars"
+#~ msgstr "Y қателік жолақтары"
+
+#~ msgctxt "RID_TAB_CHART_TREND"
+#~ msgid "Type"
+#~ msgstr "Түрі"
+
+#~ msgctxt "RID_TAB_CHART_TABLE"
+#~ msgid "Data Table"
+#~ msgstr "Деректер кестесі"
+
+#~ msgctxt "RID_TAB_CHART_LEGENDPOS"
+#~ msgid "Position"
+#~ msgstr "Орын"
+
+#~ msgctxt "RID_TAB_CHART_DATALABEL"
+#~ msgid "Data Labels"
+#~ msgstr "Деректер белгілері"
+
+#~ msgctxt "RID_TAB_CHART_SCALE"
+#~ msgid "Scale"
+#~ msgstr "Масштаб"
+
+#~ msgctxt "RID_TAB_CHART_POSITIONING"
+#~ msgid "Positioning"
+#~ msgstr "Орналастыру"
+
+#~ msgctxt "RID_TAB_CHART_AXISLABEL"
+#~ msgid "Label"
+#~ msgstr "Белгі"
+
+#~ msgctxt "RID_TAB_CHART_LAYOUT"
+#~ msgid "Layout"
+#~ msgstr "Жайма"
+
+#~ msgctxt "RID_TAB_CHART_PERSPECTIVE"
+#~ msgid "Perspective"
+#~ msgstr "Перспектива"
+
+#~ msgctxt "RID_TAB_CHART_APPEARANCE"
+#~ msgid "Appearance"
+#~ msgstr "Сыртқы түрі"
+
+#~ msgctxt "RID_TAB_CHART_ILLUMINATION"
+#~ msgid "Illumination"
+#~ msgstr "Жарықтандыру"
+
+#~ msgctxt "RID_TAB_MENUS"
+#~ msgid "Menus"
+#~ msgstr "Мәзірлер"
+
+#~ msgctxt "RID_TAB_TOOLBARS"
+#~ msgid "Toolbars"
+#~ msgstr "Саймандар панельдері"
+
+#~ msgctxt "RID_TAB_NOTEBOOKBARS"
+#~ msgid "Notebookbars"
+#~ msgstr "Таспа"
+
+#~ msgctxt "RID_TAB_CONTEXTMENUS"
+#~ msgid "Context Menus"
+#~ msgstr "Контекстік мәзірлер"
+
+#~ msgctxt "RID_TAB_KEYBOARD"
+#~ msgid "Keyboard"
+#~ msgstr "Пернетақта"
+
+#~ msgctxt "RID_TAB_EVENTS"
+#~ msgid "Events"
+#~ msgstr "Оқиғалар"
+
+#~ msgctxt "RID_TAB_UIMODE"
+#~ msgid "UI Mode"
+#~ msgstr "Интерфейс режимі"
+
+#~ msgctxt "RID_TAB_HLINTERNET"
+#~ msgid "~Internet"
+#~ msgstr "~Интернет"
+
+#~ msgctxt "RID_TAB_HLMAIL"
+#~ msgid "~Mail"
+#~ msgstr "~Эл. пошта"
+
+#~ msgctxt "RID_TAB_HLDOC"
+#~ msgid "~Document"
+#~ msgstr "Құ~жат"
+
+#~ msgctxt "RID_TAB_HLDOCN"
+#~ msgid "~New Document"
+#~ msgstr "Ж~аңа құжат"
+
+#~ msgctxt "RID_TAB_OFA_REPLACE"
+#~ msgid "Replace"
+#~ msgstr "Алмастыру"
+
+#~ msgctxt "RID_TAB_OFA_EXCEPTIONS"
+#~ msgid "Exceptions"
+#~ msgstr "Ережеден тыс"
+
+#~ msgctxt "RID_TAB_OFA_APPLY"
+#~ msgid "Options"
+#~ msgstr "Опциялар"
+
+#~ msgctxt "RID_TAB_OFA_OPTIONS"
+#~ msgid "Options"
+#~ msgstr "Опциялар"
+
+#~ msgctxt "RID_TAB_OFA_LOCALIZED"
+#~ msgid "Localized Options"
+#~ msgstr "Локализацияланған параметрлер"
+
+#~ msgctxt "RID_TAB_OFA_WORDCOMPL"
+#~ msgid "Word Completion"
+#~ msgstr "Сөздерді толықтыру"
+
+#~ msgctxt "RID_TAB_OFA_SMARTTAG"
+#~ msgid "Smart Tags"
+#~ msgstr "Смарт-тегтер"
+
+#~ msgctxt "RID_TAB_DESCRIPTION"
+#~ msgid "Description"
+#~ msgstr "Сипаттамасы"
+
+#~ msgctxt "RID_TAB_CUSTOM"
+#~ msgid "Custom Properties"
+#~ msgstr "Таңдауыңызша қасиеттері"
+
+#~ msgctxt "RID_TAB_CMIS"
+#~ msgid "CMIS Properties"
+#~ msgstr "CMIS қасиеттері"
+
+#~ msgctxt "RID_TAB_SECURITY"
+#~ msgid "Security"
+#~ msgstr "Қауіпсіздік"
+
+#~ msgctxt "RID_TAB_STATISTICS"
+#~ msgid "Statistics"
+#~ msgstr "Статистика"
+
+#~ msgctxt "RID_TAB_PDFGENERAL"
+#~ msgid "General"
+#~ msgstr "Жалпы"
+
+#~ msgctxt "RID_TAB_PDFINITIAL"
+#~ msgid "Initial View"
+#~ msgstr "Бастапқы көрініс"
+
+#~ msgctxt "RID_TAB_PDFUI"
+#~ msgid "User Interface"
+#~ msgstr "Пайдаланушы интерфейсі"
+
+#~ msgctxt "RID_TAB_PDFLINKS"
+#~ msgid "Links"
+#~ msgstr "Сілтемелер"
+
+#~ msgctxt "RID_TAB_PDFPROTECT"
+#~ msgid "Security"
+#~ msgstr "Қауіпсіздік"
+
+#~ msgctxt "RID_TAB_PDFSIGN"
+#~ msgid "Digital Signatures"
+#~ msgstr "Цифрлық қолтаңбалар"
+
+#~ msgctxt "STR_FONT_FEATURE_ID_AFRC"
+#~ msgid "Alternative (Vertical) Fractions"
+#~ msgstr "Балама (вертикалды) бөлшектер"
+
+#~ msgctxt "STR_FONT_FEATURE_ID_ALIG"
+#~ msgid "Ancient Ligatures"
+#~ msgstr "Көне лигатуралар"
+
+#~ msgctxt "STR_FONT_FEATURE_ID_C2PC"
+#~ msgid "Capitals to Petite Capitals"
+#~ msgstr "Бас әріптерді кіші капительге"
+
+#~ msgctxt "STR_FONT_FEATURE_ID_C2SC"
+#~ msgid "Capitals to Small Capitals"
+#~ msgstr "Бас әріптерді капительге"
+
+#~ msgctxt "STR_FONT_FEATURE_ID_CASE"
+#~ msgid "Case-Sensitive Forms"
+#~ msgstr "Регистрге тәуелді пішіндер"
+
+#~ msgctxt "STR_FONT_FEATURE_ID_DCAP"
+#~ msgid "Drop Caps"
+#~ msgstr "Әріпше"
+
+#~ msgctxt "STR_FONT_FEATURE_ID_DPNG"
+#~ msgid "Diphthongs (Obsolete)"
+#~ msgstr "Дифтонгтар (ескірген)"
+
+#~ msgctxt "STR_FONT_FEATURE_ID_FRAC"
+#~ msgid "Fraction style"
+#~ msgstr "Бөлшек стилі"
+
+#~ msgctxt "STR_FONT_FEATURE_ID_HNGL"
+#~ msgid "Hanja to Hangul (Obsolete)"
+#~ msgstr "Хангыльге ханча (ескірген)"
+
+#~ msgctxt "STR_FONT_FEATURE_ID_PALT"
+#~ msgid "Proportional Alternate Metrics"
+#~ msgstr "Пропорционалды балама метрикалар"
+
+#~ msgctxt "STR_FONT_FEATURE_ID_PCAP"
+#~ msgid "Lowercase to Petite Capitals"
+#~ msgstr "Кіші әріптерді кіші капительге"
+
+#~ msgctxt "STR_FONT_FEATURE_ID_SMCP"
+#~ msgid "Lowercase to Small Capitals"
+#~ msgstr "Кіші әріптерді капительге"
+
+#~ msgctxt "RID_STR_ACC_COLUMN_NUM"
+#~ msgid "Column %COLUMNNUMBER"
+#~ msgstr "Баған %COLUMNNUMBER"
+
+#~ msgctxt "RID_STR_ACC_ROW_NUM"
+#~ msgid "Row %ROWNUMBER"
+#~ msgstr "Жол %ROWNUMBER"
+
+#~ msgctxt "printerdevicepage|label9"
+#~ msgid "Printer language _type:"
+#~ msgstr "Принтер ті_лінің түрі:"
+
+#~ msgctxt "printerdevicepage|liststore1"
+#~ msgid "Automatic : %s"
+#~ msgstr "Автоматты түрде : %s"
+
+#~ msgctxt "printerdevicepage|liststore1"
+#~ msgid "PostScript (Level from driver)"
+#~ msgstr "PostScript (Деңгейі драйверден)"
+
+#~ msgctxt "printerdevicepage|liststore1"
+#~ msgid "PostScript Level 1"
+#~ msgstr "PostScript 1-деңгейі"
+
+#~ msgctxt "printerdevicepage|liststore1"
+#~ msgid "PostScript Level 2"
+#~ msgstr "PostScript 2-деңгейі"
+
+#~ msgctxt "printerdevicepage|liststore1"
+#~ msgid "PostScript Level 3"
+#~ msgstr "PostScript 3-деңгейі"
+
+#~ msgctxt "printerdevicepage|liststore1"
+#~ msgid "PDF"
+#~ msgstr "PDF"
+
+#~ msgctxt "printdialog|rangeexpander"
+#~ msgid "_More"
+#~ msgstr "_Көбірек"
+
+#~ msgctxt "printdialog|layoutexpander"
+#~ msgid "M_ore"
+#~ msgstr "Кө_бірек"
+
+#~ msgctxt "STR_FONT_FEATURE_ID_FRAC"
+#~ msgid "Fraction style:"
+#~ msgstr "Бөлшек стилі:"
+
+#~ msgctxt "STR_FONT_FEATURE_ID_FRAC_PARAM_0"
+#~ msgid "None"
+#~ msgstr "Жоқ"
+
+#~ msgctxt "STR_FONT_FEATURE_ID_FRAC_PARAM_1"
+#~ msgid "Diagonal Fractions"
+#~ msgstr "Диагоналды бөлшектер"
+
+#~ msgctxt "STR_FONT_FEATURE_ID_FRAC_PARAM_2"
+#~ msgid "Nut Fractions"
+#~ msgstr "Горизонталды бөлшектер"
+
+#~ msgctxt "STR_FPICKER_AUTO_EXTENSION"
+#~ msgid "~Automatic file name extension"
+#~ msgstr "~Автоматты түрде кеңейтуі"
+
+#~ msgctxt "STR_FPICKER_PASSWORD"
+#~ msgid "Save with pass~word"
+#~ msgstr "Пар~ольмен сақтау"
+
+#~ msgctxt "STR_FPICKER_GPGENCRYPT"
+#~ msgid "Encrypt with ~GPG key"
+#~ msgstr "GPG кілтімен ~шифрлеу"
+
+#~ msgctxt "STR_FPICKER_FILTER_OPTIONS"
+#~ msgid "~Edit filter settings"
+#~ msgstr "Сү~згі баптауларын өзгерту"
+
+#~ msgctxt "STR_FPICKER_READONLY"
+#~ msgid "~Read-only"
+#~ msgstr "~Тек оқу үшін ғана"
+
+#~ msgctxt "STR_FPICKER_INSERT_AS_LINK"
+#~ msgid "Insert as ~Link"
+#~ msgstr "Сі~лтеме ретінде кірістіру"
+
+#~ msgctxt "STR_FPICKER_SHOW_PREVIEW"
+#~ msgid "Pr~eview"
+#~ msgstr "Ал~дын ала қарау"
+
+#~ msgctxt "STR_FPICKER_PLAY"
+#~ msgid "~Play"
+#~ msgstr "~Ойнату"
+
+#~ msgctxt "STR_FPICKER_VERSION"
+#~ msgid "~Version:"
+#~ msgstr "~Нұсқасы:"
+
+#~ msgctxt "STR_FPICKER_TEMPLATES"
+#~ msgid "S~tyles:"
+#~ msgstr "С~тильдер:"
+
+#~ msgctxt "STR_FPICKER_IMAGE_TEMPLATE"
+#~ msgid "Frame Style: "
+#~ msgstr "Фрейм стилі: "
+
+#~ msgctxt "STR_FPICKER_IMAGE_ANCHOR"
+#~ msgid "A~nchor: "
+#~ msgstr "Ба~йланыс: "
+
+#~ msgctxt "STR_FPICKER_SELECTION"
+#~ msgid "~Selection"
+#~ msgstr "~Таңдау"
+
+#~ msgctxt "STR_FPICKER_FOLDER_DEFAULT_TITLE"
+#~ msgid "Select Path"
+#~ msgstr "Орналасуды таңдау"
+
+#~ msgctxt "STR_FPICKER_FOLDER_DEFAULT_DESCRIPTION"
+#~ msgid "Please select a folder."
+#~ msgstr "Буманы таңдаңыз."
+
+#~ msgctxt "STR_FPICKER_ALREADYEXISTOVERWRITE_PRIMARY"
+#~ msgid "A file named \"$filename$\" already exists. Do you want to replace it?"
+#~ msgstr "\"$filename$\" деп аталатын файл бар болып тұр. Оны алмастыруды қалайсыз ба?"
+
+#~ msgctxt "STR_FPICKER_ALREADYEXISTOVERWRITE_SECONDARY"
+#~ msgid "The file already exists in \"$dirname$\". Replacing it will overwrite its contents."
+#~ msgstr "Файл \"$dirname$\" ішінде бар болып тұр. Оны алмастыру нәтижесінде құрамасы үстінен жазылады."
+
+#~ msgctxt "STR_FPICKER_ALLFORMATS"
+#~ msgid "All Formats"
+#~ msgstr "Барлық пішімдер"
+
+#~ msgctxt "STR_FPICKER_OPEN"
+#~ msgid "Open"
+#~ msgstr "Ашу"
+
+#~ msgctxt "STR_FPICKER_SAVE"
+#~ msgid "Save"
+#~ msgstr "Сақтау"
+
+#~ msgctxt "STR_FPICKER_TYPE"
+#~ msgid "File ~type"
+#~ msgstr "Файл ~түрі"
+
+#~ msgctxt "SV_APP_GL"
+#~ msgid "GL"
+#~ msgstr "GL"
+
+#~ msgctxt "SV_RESID_STRING_NOSELECTIONPOSSIBLE"
+#~ msgid "<No selection possible>"
+#~ msgstr "<Таңдау мүмкін емес>"
+
+#~ msgctxt "SV_HELPTEXT_ROLLDOWN"
+#~ msgid "Drop down"
+#~ msgstr "Ашу"
+
+#~ msgctxt "SV_HELPTEXT_ROLLUP"
+#~ msgid "Roll up"
+#~ msgstr "Жинау"
+
+#~ msgctxt "SV_BUTTONTEXT_RESET"
+#~ msgid "R~eset"
+#~ msgstr "Та~стау"
+
+#~ msgctxt "SV_BUTTONTEXT_ADD"
+#~ msgid "~Add"
+#~ msgstr "Қ~осу"
+
+#~ msgctxt "SV_BUTTONTEXT_DELETE"
+#~ msgid "~Delete"
+#~ msgstr "Ө~шіру"
+
+#~ msgctxt "SV_BUTTONTEXT_REMOVE"
+#~ msgid "~Remove"
+#~ msgstr "Ө~шіру"
+
+#~ msgctxt "SV_BUTTONTEXT_NEW"
+#~ msgid "~New"
+#~ msgstr "~Жаңа"
+
+#~ msgctxt "SV_BUTTONTEXT_EDIT"
+#~ msgid "~Edit"
+#~ msgstr "Тү~зету"
+
+#~ msgctxt "SV_BUTTONTEXT_APPLY"
+#~ msgid "~Apply"
+#~ msgstr "Іске ~асыру"
+
+#~ msgctxt "SV_BUTTONTEXT_UNDO"
+#~ msgid "~Undo"
+#~ msgstr "~Болдырмау"
+
+#~ msgctxt "SV_BUTTONTEXT_PASTE"
+#~ msgid "~Paste"
+#~ msgstr "~Кірістіру"
+
+#~ msgctxt "SV_BUTTONTEXT_NEXT"
+#~ msgid "~Next"
+#~ msgstr "К~елесі"
+
+#~ msgctxt "SV_BUTTONTEXT_PREV"
+#~ msgid "~Previous"
+#~ msgstr "А~лдыңғы"
+
+#~ msgctxt "SV_BUTTONTEXT_GO_UP"
+#~ msgid "~Up"
+#~ msgstr "~Жоғарыға"
+
+#~ msgctxt "SV_BUTTONTEXT_GO_DOWN"
+#~ msgid "Do~wn"
+#~ msgstr "~Төменге"
+
+#~ msgctxt "SV_BUTTONTEXT_CLEAR"
+#~ msgid "~Clear"
+#~ msgstr "~Тазарту"
+
+#~ msgctxt "SV_BUTTONTEXT_FIND"
+#~ msgid "~Find"
+#~ msgstr "~Табу"
+
+#~ msgctxt "SV_BUTTONTEXT_STOP"
+#~ msgid "~Stop"
+#~ msgstr "~Тоқтату"
+
+#~ msgctxt "SV_BUTTONTEXT_CONNECT"
+#~ msgid "C~onnect"
+#~ msgstr "~Байланысу"
+
+#~ msgctxt "moreoptionsdialog|moreprintingoptions"
+#~ msgid "More Printing Options"
+#~ msgstr "Баспаның қосымша баптаулары"
+
+#~ msgctxt "moreoptionsdialog|singlejobs"
+#~ msgid "Create separate print jobs for collated output"
+#~ msgstr "Әр көшірме үшін бөлек баспа тапсырмасы"
+
+#~ msgctxt "printdialog|moreoptions"
+#~ msgid "More Options..."
+#~ msgstr "Көбірек опциялар..."
+
+#~ msgctxt "printdialog|rangeexpander"
+#~ msgid "_more"
+#~ msgstr "_тағы"
+
+#~ msgctxt "printdialog|rmEvenPages"
+#~ msgid "_Even pages"
+#~ msgstr "_Жұп беттер"
+
+#~ msgctxt "printdialog|rbOddPages"
+#~ msgid "_Odd pages"
+#~ msgstr "_Тақ беттер"
+
+#~ msgctxt "printdialog|layoutexpander"
+#~ msgid "m_ore"
+#~ msgstr "кө_бірек"
+
+#~ msgctxt "printdialog|liststore3"
+#~ msgid "Even and Odd Pages"
+#~ msgstr "Жұп және тақ беттер"
+
+#~ msgctxt "SV_PRINT_INVALID_TXT"
+#~ msgid "<ignore>"
+#~ msgstr "<елемеу>"
+
+#~ msgctxt "SV_PRINT_PRINTPREVIEW_TXT"
+#~ msgid "Print preview"
+#~ msgstr "Баспаны алдын-ала қарау"
+
+#~ msgctxt "printdialog|customlabel"
+#~ msgid "custom"
+#~ msgstr "таңдауыңызша"
