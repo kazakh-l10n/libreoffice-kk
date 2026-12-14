@@ -283,7 +283,7 @@ msgstr "Ө_шіру"
 #. C69Fy
 msgctxt "stock"
 msgid "_Reset"
-msgstr "Бас_тапқы күйге келтіру"
+msgstr "Бастапқы _күйге келтіру"
 
 #. mgpxh
 msgctxt "stock"
@@ -1029,7 +1029,9 @@ msgctxt "STR_ASK_DELETE_LAYER"
 msgid ""
 "Are you sure you want to delete the layer \"$\"?\n"
 "Note: All objects on this layer will be deleted!"
-msgstr "«$» қабатын өшіру керек пе?\nЕскертпе: осы қабаттағы барлық объектілер өшіріледі!"
+msgstr ""
+"«$» қабатын өшіру керек пе?\n"
+"Ескертпе: осы қабаттағы барлық объектілер өшіріледі!"
 
 #. EcYBg
 #: sd/inc/strings.hrc:89
@@ -1156,7 +1158,10 @@ msgid ""
 "The page size of the target document is different than the source document.\n"
 "\n"
 "Do you want to scale the copied objects to fit the new page size?"
-msgstr "Мақсатты құжаттағы бет өлшемі бастапқы құжаттағыдан өзгеше.\n\nКөшірілген объектілерді жаңа бет өлшеміне сай масштабтау керек пе?"
+msgstr ""
+"Мақсатты құжаттағы бет өлшемі бастапқы құжаттағыдан өзгеше.\n"
+"\n"
+"Көшірілген объектілерді жаңа бет өлшеміне сай масштабтау керек пе?"
 
 #. YC4AD
 #: sd/inc/strings.hrc:109
@@ -9162,7 +9167,10 @@ msgid ""
 "The Presentation Minimizer is used to reduce the file size of the current presentation. Images will be compressed and data, that is no longer needed, will be removed.\n"
 "\n"
 "        At the last step of the wizard you can choose to apply the changes to the current presentation or to create an optimized new version of the presentation."
-msgstr "Презентацияны ықшамдау құралы ағымдағы презентация файлының өлшемін азайтады. Суреттер сығылады, қажетсіз деректер өшіріледі.\n\n        Шебердің соңғы қадамында өзгерістерді ағымдағы презентацияға қолдануды немесе презентацияның оңтайландырылған жаңа нұсқасын жасауды таңдауға болады."
+msgstr ""
+"Презентацияны ықшамдау құралы ағымдағы презентация файлының өлшемін азайтады. Суреттер сығылады, қажетсіз деректер өшіріледі.\n"
+"\n"
+"        Шебердің соңғы қадамында өзгерістерді ағымдағы презентацияға қолдануды немесе презентацияның оңтайландырылған жаңа нұсқасын жасауды таңдауға болады."
 
 #. WwLQG
 #: sd/uiconfig/simpress/ui/pmintropage.ui:73

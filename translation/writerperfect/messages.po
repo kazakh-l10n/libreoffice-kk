@@ -126,7 +126,7 @@ msgstr "Ө_шіру"
 #. C69Fy
 msgctxt "stock"
 msgid "_Reset"
-msgstr "Бастапқы күйге _келтіру"
+msgstr "Бастапқы _күйге келтіру"
 
 #. mgpxh
 msgctxt "stock"

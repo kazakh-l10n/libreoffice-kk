@@ -96,8 +96,7 @@ msgstr "MD5 саусақ ізі"
 #: xmlsecurity/inc/strings.hrc:38
 msgctxt "STR_XMLSECDLG_OPENED_CRTMGR"
 msgid "You have opened the certificate manager at\n"
-msgstr ""
-"Сертификаттар басқарушысы мына жерде ашылды:\n"
+msgstr "Сертификаттар басқарушысы мына жерде ашылды:\n"
 
 #. YFxBG
 #: xmlsecurity/inc/strings.hrc:39
@@ -225,8 +224,7 @@ msgstr "Шифрлеу"
 #: xmlsecurity/inc/strings.hrc:66
 msgctxt "selectcertificatedialog|str_loaded_certs_base"
 msgid "Certificates are loaded from:\n"
-msgstr ""
-"Сертификаттар мына жерден жүктеледі:\n"
+msgstr "Сертификаттар мына жерден жүктеледі:\n"
 
 #. hjY6w
 #: xmlsecurity/inc/strings.hrc:67
@@ -244,8 +242,7 @@ msgstr "Windows сертификаттар басқарушысы / CertMgr (X.5
 #: xmlsecurity/inc/strings.hrc:69
 msgctxt "selectcertificatedialog|str_loaded_certs_x509_nss"
 msgid "NSS Certificate DB in the Mozilla Profile (X.509) at:\n"
-msgstr ""
-"Mozilla профиліндегі NSS сертификаттар дерекқоры (X.509) мына адресте:\n"
+msgstr "Mozilla профиліндегі NSS сертификаттар дерекқоры (X.509) мына адресте:\n"
 
 #. FSe5D
 #: xmlsecurity/inc/strings.hrc:71
@@ -343,7 +340,7 @@ msgstr "Ө_шіру"
 #. C69Fy
 msgctxt "stock"
 msgid "_Reset"
-msgstr "Бастапқы күйге _келтіру"
+msgstr "Бастапқы _күйге келтіру"
 
 #. mgpxh
 msgctxt "stock"

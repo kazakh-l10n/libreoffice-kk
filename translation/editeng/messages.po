@@ -153,7 +153,7 @@ msgstr "Ө_шіру"
 #. C69Fy
 msgctxt "stock"
 msgid "_Reset"
-msgstr "Бас_тапқы күйге келтіру"
+msgstr "Бастапқы _күйге келтіру"
 
 #. mgpxh
 msgctxt "stock"
@@ -1893,7 +1893,9 @@ msgctxt "RID_SVXSTR_DIC_ERR_UNKNOWN"
 msgid ""
 "Word cannot be added to dictionary\n"
 "due to unknown reason."
-msgstr "Сөзді сөздікке қосу мүмкін болмады.\nСебебі белгісіз."
+msgstr ""
+"Сөзді сөздікке қосу мүмкін болмады.\n"
+"Себебі белгісіз."
 
 #. 4HCL4
 #: include/editeng/editrids.hrc:338

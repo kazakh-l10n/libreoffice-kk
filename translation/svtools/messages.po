@@ -1899,7 +1899,7 @@ msgstr "Ө_шіру"
 #. C69Fy
 msgctxt "stock"
 msgid "_Reset"
-msgstr "Бас_тапқы күйге келтіру"
+msgstr "Бастапқы _күйге келтіру"
 
 #. mgpxh
 msgctxt "stock"
@@ -2260,7 +2260,9 @@ msgctxt "RID_ERRHDL"
 msgid ""
 "The object cannot be accessed\n"
 "due to insufficient user rights."
-msgstr "Пайдаланушының құқықтары жеткіліксіз болғандықтан,\nобъектіге қол жеткізу мүмкін емес."
+msgstr ""
+"Пайдаланушының құқықтары жеткіліксіз болғандықтан,\n"
+"объектіге қол жеткізу мүмкін емес."
 
 #. Dj3F6
 #: svtools/inc/errtxt.hrc:82
@@ -2446,7 +2448,9 @@ msgctxt "RID_ERRHDL"
 msgid ""
 "Client error message:\n"
 "$(ARG2)"
-msgstr "Клиенттің қате туралы хабарламасы:\n$(ARG2)"
+msgstr ""
+"Клиенттің қате туралы хабарламасы:\n"
+"$(ARG2)"
 
 #. DRTMX
 #: svtools/inc/errtxt.hrc:112
@@ -2454,7 +2458,9 @@ msgctxt "RID_ERRHDL"
 msgid ""
 "Error reading data from the Internet.\n"
 "Server error message: $(ARG1)."
-msgstr "Интернеттен деректерді оқу қатесі.\nСервердің қате туралы хабарламасы: $(ARG1)."
+msgstr ""
+"Интернеттен деректерді оқу қатесі.\n"
+"Сервердің қате туралы хабарламасы: $(ARG1)."
 
 #. XLR9Z
 #: svtools/inc/errtxt.hrc:113
@@ -2462,7 +2468,9 @@ msgctxt "RID_ERRHDL"
 msgid ""
 "Error transferring data to the Internet.\n"
 "Server error message: $(ARG1)."
-msgstr "Интернетке деректерді жіберу қатесі.\nСервердің қате туралы хабарламасы: $(ARG1)."
+msgstr ""
+"Интернетке деректерді жіберу қатесі.\n"
+"Сервердің қате туралы хабарламасы: $(ARG1)."
 
 #. gdoRd
 #: svtools/inc/errtxt.hrc:114
@@ -2500,7 +2508,9 @@ msgctxt "RID_ERRHDL"
 msgid ""
 "This document contains attributes that cannot be saved in the selected format.\n"
 "Please save the document in a %PRODUCTNAME %PRODUCTVERSION file format."
-msgstr "Бұл құжаттың кейбір атрибуттарын таңдалған пішімде сақтау мүмкін емес.\nҚұжатты %PRODUCTNAME %PRODUCTVERSION файл пішімінде сақтаңыз."
+msgstr ""
+"Бұл құжаттың кейбір атрибуттарын таңдалған пішімде сақтау мүмкін емес.\n"
+"Құжатты %PRODUCTNAME %PRODUCTVERSION файл пішімінде сақтаңыз."
 
 #. BCqFD
 #: svtools/inc/errtxt.hrc:120
@@ -2576,7 +2586,9 @@ msgctxt "RID_ERRHDL"
 msgid ""
 "The password of a shared spreadsheet cannot be set or changed.\n"
 "Deactivate sharing mode first."
-msgstr "Ортақ пайдаланылатын электрондық кестенің паролін орнату немесе өзгерту мүмкін емес.\nАлдымен ортақ пайдалану режимін сөндіріңіз."
+msgstr ""
+"Ортақ пайдаланылатын электрондық кестенің паролін орнату немесе өзгерту мүмкін емес.\n"
+"Алдымен ортақ пайдалану режимін сөндіріңіз."
 
 #. M4EWG
 #: svtools/inc/errtxt.hrc:130

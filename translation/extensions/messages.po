@@ -90,7 +90,7 @@ msgstr "Ө_шіру"
 #. C69Fy
 msgctxt "stock"
 msgid "_Reset"
-msgstr "Бас_тапқы күйге келтіру"
+msgstr "Бастапқы _күйге келтіру"
 
 #. mgpxh
 msgctxt "stock"
@@ -2219,7 +2219,9 @@ msgctxt "RID_STR_CONFIRM_DELETE_DATA_TYPE"
 msgid ""
 "Do you want to delete the data type '#type#' from the model?\n"
 "Please note that this will affect all controls which are bound to this data type."
-msgstr "Модельден «#type#» деректер түрін өшіру керек пе?\nБұл әрекеттің осы деректер түріне байланыстырылған барлық басқару элементіне әсер ететінін ескеріңіз."
+msgstr ""
+"Модельден «#type#» деректер түрін өшіру керек пе?\n"
+"Бұл әрекеттің осы деректер түріне байланыстырылған барлық басқару элементіне әсер ететінін ескеріңіз."
 
 #. zaduD
 #: extensions/inc/strings.hrc:267
@@ -2394,7 +2396,13 @@ msgid ""
 "\n"
 "Note: Before downloading an update, please ensure that you have sufficient access rights to install it.\n"
 "A password, usually the administrator's or root password, may be required."
-msgstr "%PRODUCTNAME %NEXTVERSION қолжетімді.\n\nОрнатылған нұсқа — %PRODUCTNAME %PRODUCTVERSION.\n\nЕскерту: жаңартуды жүктеп алмас бұрын, оны орнатуға жеткілікті рұқсатыңыз барын тексеріңіз.\nПароль қажет болуы мүмкін. Әдетте бұл әкімшінің немесе root пайдаланушысының паролі."
+msgstr ""
+"%PRODUCTNAME %NEXTVERSION қолжетімді.\n"
+"\n"
+"Орнатылған нұсқа — %PRODUCTNAME %PRODUCTVERSION.\n"
+"\n"
+"Ескерту: жаңартуды жүктеп алмас бұрын, оны орнатуға жеткілікті рұқсатыңыз барын тексеріңіз.\n"
+"Пароль қажет болуы мүмкін. Әдетте бұл әкімшінің немесе root пайдаланушысының паролі."
 
 #. aPRNZ
 #: extensions/inc/strings.hrc:299
@@ -2421,7 +2429,10 @@ msgid ""
 "The download location is: %DOWNLOAD_PATH.\n"
 "\n"
 "Under Tools – Options... - %PRODUCTNAME – Online Update you can change the download location."
-msgstr "Жүктеп алу орны: %DOWNLOAD_PATH.\n\nЖүктеп алу орнын «Саймандар ▸ Опциялар... ▸ %PRODUCTNAME ▸ Онлайн жаңарту» бөлімінде өзгерте аласыз."
+msgstr ""
+"Жүктеп алу орны: %DOWNLOAD_PATH.\n"
+"\n"
+"Жүктеп алу орнын «Саймандар ▸ Опциялар... ▸ %PRODUCTNAME ▸ Онлайн жаңарту» бөлімінде өзгерте аласыз."
 
 #. rjSF9
 #: extensions/inc/strings.hrc:303
@@ -2436,7 +2447,10 @@ msgid ""
 "The automatic download of the update is currently not available.\n"
 "\n"
 "Click 'Download...' to download %PRODUCTNAME %NEXTVERSION manually from the web site."
-msgstr "Жаңартуды автоматты түрде жүктеп алу қазір қолжетімсіз.\n\n%PRODUCTNAME %NEXTVERSION нұсқасын веб-сайттан қолмен жүктеп алу үшін «Жүктеп алу...» батырмасын басыңыз."
+msgstr ""
+"Жаңартуды автоматты түрде жүктеп алу қазір қолжетімсіз.\n"
+"\n"
+"%PRODUCTNAME %NEXTVERSION нұсқасын веб-сайттан қолмен жүктеп алу үшін «Жүктеп алу...» батырмасын басыңыз."
 
 #. D9AH2
 #: extensions/inc/strings.hrc:305
@@ -2866,7 +2880,9 @@ msgctxt "RID_STR_QRY_NOTABLES"
 msgid ""
 "The data source does not contain any tables.\n"
 "Do you want to set it up as an address data source, anyway?"
-msgstr "Бұл деректер көзінде бірде-бір кесте жоқ.\nСонда да оны адрестердің деректер көзі ретінде баптау керек пе?"
+msgstr ""
+"Бұл деректер көзінде бірде-бір кесте жоқ.\n"
+"Сонда да оны адрестердің деректер көзі ретінде баптау керек пе?"
 
 #. SrEGe
 #: extensions/inc/strings.hrc:379
@@ -2874,7 +2890,9 @@ msgctxt "RID_STR_QRY_NO_EVO_GW"
 msgid ""
 "You don't seem to have any GroupWise account configured in Evolution.\n"
 "Do you want to set it up as an address data source, anyway?"
-msgstr "Evolution ішінде GroupWise тіркелгісі бапталмаған сияқты.\nСонда да оны адрестердің деректер көзі ретінде баптау керек пе?"
+msgstr ""
+"Evolution ішінде GroupWise тіркелгісі бапталмаған сияқты.\n"
+"Сонда да оны адрестердің деректер көзі ретінде баптау керек пе?"
 
 #. NAMjn
 #: extensions/inc/strings.hrc:380
@@ -2913,7 +2931,10 @@ msgid ""
 "There are no fields assigned at this time.\n"
 "You can either assign fields now or do so later by first choosing:\n"
 "\"File - Template - Address Book Source...\""
-msgstr "Әзірге ешбір өріс тағайындалмаған.\nӨрістерді қазір немесе кейін мына мәзір арқылы тағайындауға болады:\n«Файл ▸ Үлгілер ▸ Адрес кітапшасының деректер көзі...»"
+msgstr ""
+"Әзірге ешбір өріс тағайындалмаған.\n"
+"Өрістерді қазір немесе кейін мына мәзір арқылы тағайындауға болады:\n"
+"«Файл ▸ Үлгілер ▸ Адрес кітапшасының деректер көзі...»"
 
 #. kg8vp
 #: extensions/inc/strings.hrc:387
@@ -3061,7 +3082,11 @@ msgid ""
 "\n"
 "\n"
 "Choose the table from which the data should be used as basis for the list content:"
-msgstr "Оң жақта форманың деректер көзіндегі барлық кесте көрсетілген.\n\n\nТізім мазмұнына негіз болатын деректер алынатын кестені таңдаңыз:"
+msgstr ""
+"Оң жақта форманың деректер көзіндегі барлық кесте көрсетілген.\n"
+"\n"
+"\n"
+"Тізім мазмұнына негіз болатын деректер алынатын кестені таңдаңыз:"
 
 #. ovzSX
 #: extensions/uiconfig/sabpilot/ui/contenttablepage.ui:228
@@ -3076,7 +3101,10 @@ msgid ""
 "That was all the information necessary to integrate your address data into %PRODUCTNAME.\n"
 "\n"
 "Now, just enter the name under which you want to register the data source in %PRODUCTNAME."
-msgstr "Адрес деректерін %PRODUCTNAME қолданбасына енгізуге қажетті ақпараттың бәрі берілді.\n\nЕнді деректер көзін %PRODUCTNAME қолданбасында тіркеу үшін оған атау беріңіз."
+msgstr ""
+"Адрес деректерін %PRODUCTNAME қолданбасына енгізуге қажетті ақпараттың бәрі берілді.\n"
+"\n"
+"Енді деректер көзін %PRODUCTNAME қолданбасында тіркеу үшін оған атау беріңіз."
 
 #. LaR7Y
 #: extensions/uiconfig/sabpilot/ui/datasourcepage.ui:43
@@ -3171,7 +3199,12 @@ msgid ""
 "For instance, you could have stored the email addresses in a field named \"email\", or \"E-mail\" or \"EM\" - or something completely different.\n"
 "\n"
 "Click the button below to open another dialog where you can enter the settings for your data source."
-msgstr "Үлгілерге адрес деректерін қосу үшін %PRODUCTNAME қай өрісте қандай дерек барын білуі керек.\n\nМысалы, эл. пошта адрестері «email», «E-mail», «EM» немесе мүлде басқа атауы бар өрісте сақталуы мүмкін.\n\nДеректер көзінің баптауларын енгізетін басқа сұхбат терезесін ашу үшін төмендегі батырманы басыңыз."
+msgstr ""
+"Үлгілерге адрес деректерін қосу үшін %PRODUCTNAME қай өрісте қандай дерек барын білуі керек.\n"
+"\n"
+"Мысалы, эл. пошта адрестері «email», «E-mail», «EM» немесе мүлде басқа атауы бар өрісте сақталуы мүмкін.\n"
+"\n"
+"Деректер көзінің баптауларын енгізетін басқа сұхбат терезесін ашу үшін төмендегі батырманы басыңыз."
 
 #. RkyNf
 #: extensions/uiconfig/sabpilot/ui/fieldassignpage.ui:38
@@ -3336,7 +3369,10 @@ msgid ""
 "To set up the new data source, additional information is required.\n"
 "\n"
 "Click the following button to open another dialog in which you then enter the necessary information."
-msgstr "Жаңа деректер көзін баптау үшін қосымша ақпарат қажет.\n\nҚажет ақпаратты енгізетін басқа сұхбат терезесін ашу үшін мына батырманы басыңыз."
+msgstr ""
+"Жаңа деректер көзін баптау үшін қосымша ақпарат қажет.\n"
+"\n"
+"Қажет ақпаратты енгізетін басқа сұхбат терезесін ашу үшін мына батырманы басыңыз."
 
 #. vpt2q
 #: extensions/uiconfig/sabpilot/ui/invokeadminpage.ui:36
@@ -3356,7 +3392,9 @@ msgctxt "invokeadminpage|warning"
 msgid ""
 "The connection to the data source could not be established.\n"
 "Before you proceed, please check the settings made, or (on the previous page) choose another address data source type."
-msgstr "Деректер көзіне қосылу мүмкін болмады.\nЖалғастырмас бұрын баптауларды тексеріңіз немесе (алдыңғы бетте) адрестердің деректер көзінің басқа түрін таңдаңыз."
+msgstr ""
+"Деректер көзіне қосылу мүмкін болмады.\n"
+"Жалғастырмас бұрын баптауларды тексеріңіз немесе (алдыңғы бетте) адрестердің деректер көзінің басқа түрін таңдаңыз."
 
 #. BgCsQ
 #: extensions/uiconfig/sabpilot/ui/invokeadminpage.ui:76
@@ -3418,7 +3456,9 @@ msgctxt "selecttablepage|label2"
 msgid ""
 "The external data source you have chosen contains more than one address book.\n"
 "Please select the one you mainly want to work with:"
-msgstr "Таңдалған сыртқы деректер көзінде бірнеше адрестік кітапша бар.\nНегізінен қолданатын кітапшаны таңдаңыз:"
+msgstr ""
+"Таңдалған сыртқы деректер көзінде бірнеше адрестік кітапша бар.\n"
+"Негізінен қолданатын кітапшаны таңдаңыз:"
 
 #. 2aTdA
 #: extensions/uiconfig/sabpilot/ui/selecttablepage.ui:77
@@ -3439,7 +3479,10 @@ msgid ""
 "%PRODUCTNAME lets you access address data already present in your system. To do this, a %PRODUCTNAME data source will be created in which your address data is available in tabular form.\n"
 "\n"
 "This wizard helps you create the data source."
-msgstr "%PRODUCTNAME жүйеңіздегі адрес деректеріне қол жеткізуге мүмкіндік береді. Ол үшін адрес деректері кесте түрінде берілетін %PRODUCTNAME деректер көзі жасалады.\n\nБұл шебер осы деректер көзін жасауға көмектеседі."
+msgstr ""
+"%PRODUCTNAME жүйеңіздегі адрес деректеріне қол жеткізуге мүмкіндік береді. Ол үшін адрес деректері кесте түрінде берілетін %PRODUCTNAME деректер көзі жасалады.\n"
+"\n"
+"Бұл шебер осы деректер көзін жасауға көмектеседі."
 
 #. GHAY9
 #: extensions/uiconfig/sabpilot/ui/selecttypepage.ui:42
@@ -3547,7 +3590,13 @@ msgid ""
 "\n"
 "\n"
 "Please note that the settings made on this page will take effect immediately upon leaving the page."
-msgstr "Қазір басқару элементі тиесілі форма деректер көзіне байланыстырылмаған (немесе толық байланыстырылмаған).\n\nДеректер көзі мен кестені таңдаңыз.\n\n\nОсы беттегі баптаулар беттен шыққан сәтте күшіне енетінін ескеріңіз."
+msgstr ""
+"Қазір басқару элементі тиесілі форма деректер көзіне байланыстырылмаған (немесе толық байланыстырылмаған).\n"
+"\n"
+"Деректер көзі мен кестені таңдаңыз.\n"
+"\n"
+"\n"
+"Осы беттегі баптаулар беттен шыққан сәтте күшіне енетінін ескеріңіз."
 
 #. PLVnx
 #: extensions/uiconfig/sabpilot/ui/tableselectionpage.ui:92

@@ -480,7 +480,7 @@ msgstr "Ө_шіру"
 #. C69Fy
 msgctxt "stock"
 msgid "_Reset"
-msgstr "Бас_тапқы күйге келтіру"
+msgstr "Бастапқы _күйге келтіру"
 
 #. mgpxh
 msgctxt "stock"
@@ -2804,7 +2804,9 @@ msgctxt "STR_USER_DEFINED_FORMULA_EXISTS"
 msgid ""
 "The Formula %1 exists.\n"
 "Do you want to overwrite?"
-msgstr "«%1» формуласы бұрыннан бар.\nҮстінен жазу керек пе?"
+msgstr ""
+"«%1» формуласы бұрыннан бар.\n"
+"Үстінен жазу керек пе?"
 
 #. ZEPYq
 #: starmath/uiconfig/smath/ui/alignmentdialog.ui:8

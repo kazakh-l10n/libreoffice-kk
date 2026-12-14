@@ -2068,7 +2068,7 @@ msgstr "Ө_шіру"
 #. C69Fy
 msgctxt "stock"
 msgid "_Reset"
-msgstr "Бас_тапқы күйге келтіру"
+msgstr "Бастапқы _күйге келтіру"
 
 #. mgpxh
 msgctxt "stock"
@@ -3060,7 +3060,10 @@ msgid ""
 "The following file formats are not registered to be opened by default in %PRODUCTNAME:\n"
 "$1\n"
 "Select OK if you want to change default file format registrations."
-msgstr "Келесі файл пішімдері %PRODUCTNAME қолданбасында үнсіз келісім бойынша ашылатын етіп тіркелмеген:\n$1\nОсы пішімдердің тіркелуін өзгерту үшін «ОК» батырмасын басыңыз."
+msgstr ""
+"Келесі файл пішімдері %PRODUCTNAME қолданбасында үнсіз келісім бойынша ашылатын етіп тіркелмеген:\n"
+"$1\n"
+"Осы пішімдердің тіркелуін өзгерту үшін «ОК» батырмасын басыңыз."
 
 #. EkzSW
 #: vcl/inc/strings.hrc:117
@@ -3068,7 +3071,9 @@ msgctxt "KEY_VERSION_CHECK"
 msgid ""
 "Warning: Not all of the imported EPS graphics could be saved at level1\n"
 "as some are at a higher level!"
-msgstr "Ескерту: импортталған EPS суреттерінің барлығын 1-деңгейде сақтау мүмкін болмады,\nөйткені кейбірінің деңгейі жоғары!"
+msgstr ""
+"Ескерту: импортталған EPS суреттерінің барлығын 1-деңгейде сақтау мүмкін болмады,\n"
+"өйткені кейбірінің деңгейі жоғары!"
 
 #. 4jvA7
 #: vcl/inc/strings.hrc:119
@@ -3953,7 +3958,9 @@ msgctxt "openlockedquerybox|ReadOnlyMessage"
 msgid ""
 "You can open it read only  and\n"
 "receive a notification if ready."
-msgstr "Файлды тек оқуға арнап ашып,\nол қолжетімді болғанда хабарлама алуға болады."
+msgstr ""
+"Файлды тек оқуға арнап ашып,\n"
+"ол қолжетімді болғанда хабарлама алуға болады."
 
 #. 8h9CW
 #: vcl/uiconfig/ui/openlockedquerybox.ui:144

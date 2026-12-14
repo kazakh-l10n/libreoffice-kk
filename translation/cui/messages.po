@@ -5650,7 +5650,9 @@ msgctxt "accelconfigpage|extended_tip|shortcuts"
 msgid ""
 "Lists the shortcut keys and the associated commands. To assign or modify the shortcut key for the command selected in the Function list, click a shortcut in this list, and then click Assign.\n"
 "To quickly find a shortcut in this list, simply press the key combination."
-msgstr "Пернелер тіркесімдері мен оларға тағайындалған командаларды көрсетеді. «Функция» тізімінде таңдалған командаға пернелер тіркесімін тағайындау немесе оны өзгерту үшін осы тізімнен тіркесімді таңдап, «Тағайындау» батырмасын басыңыз.\nТізімнен пернелер тіркесімін жылдам табу үшін оны басыңыз."
+msgstr ""
+"Пернелер тіркесімдері мен оларға тағайындалған командаларды көрсетеді. «Функция» тізімінде таңдалған командаға пернелер тіркесімін тағайындау немесе оны өзгерту үшін осы тізімнен тіркесімді таңдап, «Тағайындау» батырмасын басыңыз.\n"
+"Тізімнен пернелер тіркесімін жылдам табу үшін оны басыңыз."
 
 #. MP3WF
 #: cui/uiconfig/ui/accelconfigpage.ui:133
@@ -12311,7 +12313,10 @@ msgid ""
 "Note:\n"
 "The size of an icon should be 16x16 pixel to achieve best quality.\n"
 "Different sized icons will be scaled automatically."
-msgstr "Ескерту:\nСапасы жақсы болуы үшін таңбашаның өлшемі 16×16 пиксель болуы керек.\nБасқа өлшемдегі таңбашалар автоматты түрде масштабталады."
+msgstr ""
+"Ескерту:\n"
+"Сапасы жақсы болуы үшін таңбашаның өлшемі 16×16 пиксель болуы керек.\n"
+"Басқа өлшемдегі таңбашалар автоматты түрде масштабталады."
 
 #. TBFuN
 #: cui/uiconfig/ui/imagetabpage.ui:68
@@ -18916,7 +18921,10 @@ msgid ""
 "The margin settings are out of print range.\n"
 "\n"
 "Do you still want to apply these settings?"
-msgstr "Шет өрістері басып шығару аймағынан шығып тұр.\n\nОсы баптауларды қолдану керек пе?"
+msgstr ""
+"Шет өрістері басып шығару аймағынан шығып тұр.\n"
+"\n"
+"Осы баптауларды қолдану керек пе?"
 
 #. s5bTT
 #: cui/uiconfig/ui/paragalignpage.ui:79

@@ -288,8 +288,7 @@ msgstr "Мына жүйелік талаптар орындалмағандық�
 #: desktop/inc/strings.hrc:78
 msgctxt "RID_STR_ERROR_MISSING_LICENSE"
 msgid "This extension is disabled because you haven't accepted the license yet.\n"
-msgstr ""
-"Лицензияны әлі қабылдамағандықтан, бұл кеңейту сөндірілген.\n"
+msgstr "Лицензияны әлі қабылдамағандықтан, бұл кеңейту сөндірілген.\n"
 
 #. ky6LA
 #: desktop/inc/strings.hrc:79
@@ -601,8 +600,7 @@ msgstr "Нұсқасы"
 #: desktop/inc/strings.hrc:154
 msgctxt "RID_DLG_UPDATE_IGNORED_UPDATE"
 msgid "This update will be ignored.\n"
-msgstr ""
-"Бұл жаңарту еленбейді.\n"
+msgstr "Бұл жаңарту еленбейді.\n"
 
 #. Ea8Mi
 #: desktop/inc/strings.hrc:156
@@ -858,7 +856,7 @@ msgstr "Ө_шіру"
 #. C69Fy
 msgctxt "stock"
 msgid "_Reset"
-msgstr "Бастапқы күйге _келтіру"
+msgstr "Бастапқы _күйге келтіру"
 
 #. mgpxh
 msgctxt "stock"

@@ -90,7 +90,7 @@ msgstr "Ө_шіру"
 #. C69Fy
 msgctxt "stock"
 msgid "_Reset"
-msgstr "Бас_тапқы күйге келтіру"
+msgstr "Бастапқы _күйге келтіру"
 
 #. mgpxh
 msgctxt "stock"
@@ -377,7 +377,9 @@ msgctxt "RID_STR_ERROR_WHILE_SAVING"
 msgid ""
 "Could not save the document to $location$:\n"
 "$message$"
-msgstr "Құжатты «$location$» орнына сақтау мүмкін болмады:\n$message$"
+msgstr ""
+"Құжатты «$location$» орнына сақтау мүмкін болмады:\n"
+"$message$"
 
 #. tHzew
 #: dbaccess/inc/strings.hrc:72
@@ -814,7 +816,12 @@ msgid ""
 "If you edit it in Design View, it is possible that the SQL formatting (including any comments) will be rewritten and lost.\n"
 "\n"
 "Continue anyway or start editing in SQL View?"
-msgstr "$object$ соңғы рет SQL көрінісінде түзетілген.\n\nОны дизайн көрінісінде түзетсеңіз, SQL коды қайта жазылып, оның пішімі (түсініктемелерімен бірге) жоғалуы мүмкін.\n\nЖалғастыру керек пе, әлде SQL көрінісінде түзетуді бастау керек пе?"
+msgstr ""
+"$object$ соңғы рет SQL көрінісінде түзетілген.\n"
+"\n"
+"Оны дизайн көрінісінде түзетсеңіз, SQL коды қайта жазылып, оның пішімі (түсініктемелерімен бірге) жоғалуы мүмкін.\n"
+"\n"
+"Жалғастыру керек пе, әлде SQL көрінісінде түзетуді бастау керек пе?"
 
 #. JByVF
 #: dbaccess/inc/strings.hrc:148
@@ -823,7 +830,10 @@ msgid ""
 "Switching to Design View might rewrite this query's SQL, and its current formatting (including any comments) will be lost.\n"
 "\n"
 "Continue anyway?"
-msgstr "Дизайн көрінісіне ауысқанда, сұранымның SQL операторы қайта жазылып, оның ағымдағы пішімі (түсініктемелерімен бірге) жоғалуы мүмкін.\n\nСонда да жалғастыру керек пе?"
+msgstr ""
+"Дизайн көрінісіне ауысқанда, сұранымның SQL операторы қайта жазылып, оның ағымдағы пішімі (түсініктемелерімен бірге) жоғалуы мүмкін.\n"
+"\n"
+"Сонда да жалғастыру керек пе?"
 
 #. pH2Jv
 #: dbaccess/inc/strings.hrc:149
@@ -1085,7 +1095,11 @@ msgid ""
 "For the changes to take effect, all forms, reports, queries and tables must be closed.\n"
 "\n"
 "Do you want to close all documents now?"
-msgstr "Қосылым түрі өзгертілді.\nӨзгерістер күшіне енуі үшін барлық формаларды, есептерді, сұранымдарды және кестелерді жабу керек.\n\nБарлық құжаттарды қазір жабу керек пе?"
+msgstr ""
+"Қосылым түрі өзгертілді.\n"
+"Өзгерістер күшіне енуі үшін барлық формаларды, есептерді, сұранымдарды және кестелерді жабу керек.\n"
+"\n"
+"Барлық құжаттарды қазір жабу керек пе?"
 
 #. 5Ujux
 #: dbaccess/inc/strings.hrc:197
@@ -1120,7 +1134,12 @@ msgid ""
 "You can continue to use your document as before, however, you are encouraged to migrate your macros. The menu item 'Tools / Migrate Macros ...' will assist you with this.\n"
 "\n"
 "Note that you won't be able to embed macros into the database document itself until this migration is done. "
-msgstr "Макростарды дерекқор құжатының өзіне ендіру керек.\n\nҚұжатты бұрынғыдай қолдана беруге болады, бірақ макростарды тасымалдаған жөн. Ол үшін «Саймандар ▸ Макростарды жылжыту...» мәзір тармағын қолданыңыз.\n\nТасымалдау аяқталғанша макростарды дерекқор құжатының өзіне ендіру мүмкін емес. "
+msgstr ""
+"Макростарды дерекқор құжатының өзіне ендіру керек.\n"
+"\n"
+"Құжатты бұрынғыдай қолдана беруге болады, бірақ макростарды тасымалдаған жөн. Ол үшін «Саймандар ▸ Макростарды жылжыту...» мәзір тармағын қолданыңыз.\n"
+"\n"
+"Тасымалдау аяқталғанша макростарды дерекқор құжатының өзіне ендіру мүмкін емес. "
 
 #. SBEJP
 #: dbaccess/inc/strings.hrc:206
@@ -1381,7 +1400,9 @@ msgctxt "STR_HELP_BOOL_DEFAULT"
 msgid ""
 "Select a value that is to appear in all new records as default.\n"
 "If the field is not to have a default value, select the empty string."
-msgstr "Барлық жаңа жазбаларда үнсіз келісім бойынша көрсетілетін мәнді таңдаңыз.\nӨріске ондай мән қажет болмаса, бос жолды таңдаңыз."
+msgstr ""
+"Барлық жаңа жазбаларда үнсіз келісім бойынша көрсетілетін мәнді таңдаңыз.\n"
+"Өріске ондай мән қажет болмаса, бос жолды таңдаңыз."
 
 #. AbZU4
 #: dbaccess/inc/strings.hrc:252
@@ -1390,7 +1411,10 @@ msgid ""
 "Enter a default value for this field.\n"
 "\n"
 "When you later enter data in the table, this string will be used in each new record for the field selected. It should, therefore, correspond to the cell format that needs to be entered below."
-msgstr "Осы өрістің үнсіз келісім бойынша мәнін енгізіңіз.\n\nКестеге деректер енгізгенде, бұл жол әр жаңа жазбаның таңдалған өрісінде қолданылады. Сондықтан ол төменде көрсетілетін ұяшық пішіміне сәйкес болуы керек."
+msgstr ""
+"Осы өрістің үнсіз келісім бойынша мәнін енгізіңіз.\n"
+"\n"
+"Кестеге деректер енгізгенде, бұл жол әр жаңа жазбаның таңдалған өрісінде қолданылады. Сондықтан ол төменде көрсетілетін ұяшық пішіміне сәйкес болуы керек."
 
 #. hwwVA
 #: dbaccess/inc/strings.hrc:253
@@ -1412,7 +1436,11 @@ msgid ""
 "\n"
 "If decimal fields, then the maximum length of the number to be entered, if binary fields, then the length of the data block.\n"
 "The value will be corrected accordingly when it exceeds the maximum for this database."
-msgstr "Осы өрістегі деректердің ұзындығын көрсетіңіз.\n\nОндық өрістер үшін енгізілетін санның ең үлкен ұзындығын, ал екілік өрістер үшін деректер блогының ұзындығын көрсетіңіз.\nМән осы дерекқорда рұқсат етілген ең үлкен ұзындықтан асса, ол шекке сай түзетіледі."
+msgstr ""
+"Осы өрістегі деректердің ұзындығын көрсетіңіз.\n"
+"\n"
+"Ондық өрістер үшін енгізілетін санның ең үлкен ұзындығын, ал екілік өрістер үшін деректер блогының ұзындығын көрсетіңіз.\n"
+"Мән осы дерекқорда рұқсат етілген ең үлкен ұзындықтан асса, ол шекке сай түзетіледі."
 
 #. BY4V7
 #: dbaccess/inc/strings.hrc:256
@@ -1439,7 +1467,10 @@ msgid ""
 "Choose if this field should contain AutoIncrement values.\n"
 "\n"
 "You can not enter data in fields of this type. An intrinsic value will be assigned to each new record automatically (resulting from the increment of the previous record)."
-msgstr "Осы өрістің мәнін автоматты түрде өсіру қажеттігін көрсетіңіз.\n\nМұндай өрістерге деректерді қолмен енгізу мүмкін емес. Әр жаңа жазбаға мән автоматты түрде беріледі (алдыңғы жазбаның мәнін арттыру арқылы)."
+msgstr ""
+"Осы өрістің мәнін автоматты түрде өсіру қажеттігін көрсетіңіз.\n"
+"\n"
+"Мұндай өрістерге деректерді қолмен енгізу мүмкін емес. Әр жаңа жазбаға мән автоматты түрде беріледі (алдыңғы жазбаның мәнін арттыру арқылы)."
 
 #. 5uQpF
 #: dbaccess/inc/strings.hrc:260
@@ -1507,7 +1538,11 @@ msgid ""
 "You can only enter data into this table when one of these two structural conditions has been met.\n"
 "\n"
 "Should a primary key be created now?"
-msgstr "Бұл дерекқордағы жазбаларды сәйкестендіру үшін бірегей индекс немесе негізгі кілт қажет.\nОсы екі құрылымдық шарттың бірі орындалғанда ғана кестеге деректер енгізуге болады.\n\nНегізгі кілтті қазір жасау керек пе?"
+msgstr ""
+"Бұл дерекқордағы жазбаларды сәйкестендіру үшін бірегей индекс немесе негізгі кілт қажет.\n"
+"Осы екі құрылымдық шарттың бірі орындалғанда ғана кестеге деректер енгізуге болады.\n"
+"\n"
+"Негізгі кілтті қазір жасау керек пе?"
 
 #. R7KDG
 #: dbaccess/inc/strings.hrc:270
@@ -1588,7 +1623,12 @@ msgid ""
 "$path$\n"
 "\n"
 "does not exist. Should it be created?"
-msgstr "Мына бума жоқ:\n\n$path$\n\nОны жасау керек пе?"
+msgstr ""
+"Мына бума жоқ:\n"
+"\n"
+"$path$\n"
+"\n"
+"Оны жасау керек пе?"
 
 #. 3PFxY
 #: dbaccess/inc/strings.hrc:282
@@ -1638,7 +1678,9 @@ msgctxt "STR_UNSUPPORTED_DATASOURCE_TYPE"
 msgid ""
 "This kind of data source is not supported on this platform.\n"
 "You are allowed to change the settings, but you probably will not be able to connect to the database."
-msgstr "Бұл платформа деректер көзінің бұл түрін қолдамайды.\nБаптауларды өзгертуге болады, бірақ дерекқорға қосыла алмауыңыз мүмкін."
+msgstr ""
+"Бұл платформа деректер көзінің бұл түрін қолдамайды.\n"
+"Баптауларды өзгертуге болады, бірақ дерекқорға қосыла алмауыңыз мүмкін."
 
 #. 2f7Ga
 #: dbaccess/inc/strings.hrc:291
@@ -2166,7 +2208,9 @@ msgctxt "STR_MYSQLJDBC_HELPTEXT"
 msgid ""
 "Please enter the required information to connect to a MySQL/MariaDB database using JDBC. Note that a JDBC driver class must be installed on your system and registered with %PRODUCTNAME.\n"
 "Please contact your system administrator if you are unsure about the following settings."
-msgstr "MySQL/MariaDB дерекқорына JDBC арқылы қосылуға қажет ақпаратты енгізіңіз. JDBC драйверінің класы жүйеде орнатылып, %PRODUCTNAME ішінде тіркелуі керек.\nТөмендегі баптауларға сенімді болмасаңыз, жүйе әкімшісіне хабарласыңыз."
+msgstr ""
+"MySQL/MariaDB дерекқорына JDBC арқылы қосылуға қажет ақпаратты енгізіңіз. JDBC драйверінің класы жүйеде орнатылып, %PRODUCTNAME ішінде тіркелуі керек.\n"
+"Төмендегі баптауларға сенімді болмасаңыз, жүйе әкімшісіне хабарласыңыз."
 
 #. Lrd3G
 #: dbaccess/inc/strings.hrc:386
@@ -2314,7 +2358,9 @@ msgctxt "STR_SPREADSHEET_HELPTEXT"
 msgid ""
 "Click 'Browse...' to select a %PRODUCTNAME spreadsheet or Microsoft Excel workbook.\n"
 "%PRODUCTNAME will open this file in read-only mode."
-msgstr "%PRODUCTNAME электрондық кестесін немесе Microsoft Excel жұмыс кітабын таңдау үшін «Шолу...» батырмасын басыңыз.\n%PRODUCTNAME бұл файлды тек оқу режимінде ашады."
+msgstr ""
+"%PRODUCTNAME электрондық кестесін немесе Microsoft Excel жұмыс кітабын таңдау үшін «Шолу...» батырмасын басыңыз.\n"
+"%PRODUCTNAME бұл файлды тек оқу режимінде ашады."
 
 #. fxmJG
 #: dbaccess/inc/strings.hrc:407
@@ -2334,7 +2380,9 @@ msgctxt "STR_WRITER_HELPTEXT"
 msgid ""
 "Click 'Browse...' to select a %PRODUCTNAME Writer or Microsoft Word document.\n"
 "%PRODUCTNAME will open this file in read-only mode."
-msgstr "%PRODUCTNAME Writer немесе Microsoft Word құжатын таңдау үшін «Шолу...» батырмасын басыңыз.\n%PRODUCTNAME бұл файлды тек оқу режимінде ашады."
+msgstr ""
+"%PRODUCTNAME Writer немесе Microsoft Word құжатын таңдау үшін «Шолу...» батырмасын басыңыз.\n"
+"%PRODUCTNAME бұл файлды тек оқу режимінде ашады."
 
 #. og5kg
 #: dbaccess/inc/strings.hrc:411
@@ -3097,7 +3145,9 @@ msgctxt "dbwizmysqlintropage|label2"
 msgid ""
 "You can connect to a MySQL database using either ODBC or JDBC.\n"
 "Please contact your system administrator if you are unsure about the following settings."
-msgstr "MySQL дерекқорына ODBC немесе JDBC арқылы қосылуға болады.\nТөмендегі баптауларға сенімді болмасаңыз, жүйе әкімшісіне хабарласыңыз."
+msgstr ""
+"MySQL дерекқорына ODBC немесе JDBC арқылы қосылуға болады.\n"
+"Төмендегі баптауларға сенімді болмасаңыз, жүйе әкімшісіне хабарласыңыз."
 
 #. QSqAG
 #: dbaccess/uiconfig/ui/dbwizmysqlintropage.ui:61
@@ -3556,7 +3606,9 @@ msgctxt "generalpagewizard|noembeddeddbLabel"
 msgid ""
 "It is not possible to create a new database, because neither HSQLDB, nor Firebird is\n"
 "available in this setup."
-msgstr "Бұл жинақта HSQLDB де, Firebird те қолжетімсіз,\nсондықтан жаңа дерекқор жасау мүмкін емес."
+msgstr ""
+"Бұл жинақта HSQLDB де, Firebird те қолжетімсіз,\n"
+"сондықтан жаңа дерекқор жасау мүмкін емес."
 
 #. n2DxH
 #: dbaccess/uiconfig/ui/generalpagewizard.ui:305

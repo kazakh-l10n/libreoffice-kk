@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: https://bugs.libreoffice.org/enter_bug.cgi?product=LibreOffice&bug_status=UNCONFIRMED&component=UI\n"
-"POT-Creation-Date: 2026-11-09 14:13+0100\n"
+"POT-Creation-Date: 2026-12-08 18:14+0100\n"
 "PO-Revision-Date: 2026-11-18 11:32+0000\n"
 "Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>\n"
 "Language-Team: Kazakh <https://translations.documentfoundation.org/projects/libo_ui-master/svxmessages/kk/>\n"
@@ -7139,7 +7139,9 @@ msgctxt "RID_STR_QRY_REMOVE_MODEL"
 msgid ""
 "Deleting the model '$MODELNAME' affects all controls currently bound to this model.\n"
 "Do you really want to delete this model?"
-msgstr "«$MODELNAME» моделін өшіру онымен байланыстырылған барлық басқару элементіне әсер етеді.\nБұл модельді өшіру керек пе?"
+msgstr ""
+"«$MODELNAME» моделін өшіру онымен байланыстырылған барлық басқару элементіне әсер етеді.\n"
+"Бұл модельді өшіру керек пе?"
 
 #. y5Dyt
 #: include/svx/strings.hrc:1286
@@ -7157,7 +7159,9 @@ msgctxt "RID_STR_QRY_REMOVE_ELEMENT"
 msgid ""
 "Deleting the element '$ELEMENTNAME' affects all controls currently bound to this element.\n"
 "Do you really want to delete this element?"
-msgstr "«$ELEMENTNAME» элементін өшіру онымен байланыстырылған барлық басқару элементіне әсер етеді.\nБұл элементті өшіру керек пе?"
+msgstr ""
+"«$ELEMENTNAME» элементін өшіру онымен байланыстырылған барлық басқару элементіне әсер етеді.\n"
+"Бұл элементті өшіру керек пе?"
 
 #. 3hF6H
 #: include/svx/strings.hrc:1288
@@ -10741,7 +10745,11 @@ msgid ""
 "The desired AutoFormat could not be created. \n"
 "Try again using a different name. \n"
 "(The name shouldn't contain '.' or '-')"
-msgstr "Жарамсыз атау енгізілді.\nАвтопішімді жасау мүмкін болмады. \nБасқа атаумен қайталап көріңіз. \n(Атауда «.» немесе «-» таңбалары болмауы керек)"
+msgstr ""
+"Жарамсыз атау енгізілді.\n"
+"Автопішімді жасау мүмкін болмады. \n"
+"Басқа атаумен қайталап көріңіз. \n"
+"(Атауда «.» немесе «-» таңбалары болмауы керек)"
 
 #. EPdAS
 #. --------------------------------------------------------------------
@@ -12171,7 +12179,10 @@ msgid ""
 "$(ARG1) is not supported by the spellcheck function or is not presently active.\n"
 "Please check your installation and, if necessary, install the required language module\n"
 "or activate it under 'Tools - Options - Languages and Locales - Writing Aids'."
-msgstr "Емлені тексеруде $(ARG1) тіліне қолдау жоқ немесе тіл іске қосылмаған.\nОрнатылған құрамдастарды тексеріп, қажет болса, тиісті тіл модулін орнатыңыз\nнемесе оны «Саймандар ▸ Опциялар ▸ Тілдер және локальдер ▸ Жазу көмекшілері» бөлімінен іске қосыңыз."
+msgstr ""
+"Емлені тексеруде $(ARG1) тіліне қолдау жоқ немесе тіл іске қосылмаған.\n"
+"Орнатылған құрамдастарды тексеріп, қажет болса, тиісті тіл модулін орнатыңыз\n"
+"немесе оны «Саймандар ▸ Опциялар ▸ Тілдер және локальдер ▸ Жазу көмекшілері» бөлімінен іске қосыңыз."
 
 #. JhrPu
 #: svx/inc/svxerr.hrc:51
@@ -14927,7 +14938,10 @@ msgid ""
 "Unfortunately it seems that %PRODUCTNAME crashed when it was last run.\n"
 "\n"
 "You can help us to fix this issue by sending an anonymous crash report to the %PRODUCTNAME crash reporting server."
-msgstr "%PRODUCTNAME соңғы рет іске қосылғанда күтпеген жерден жабылған сияқты.\n\nМәселені шешуге көмектесу үшін %PRODUCTNAME ақау есептері серверіне анонимді ақау есебін жібере аласыз."
+msgstr ""
+"%PRODUCTNAME соңғы рет іске қосылғанда күтпеген жерден жабылған сияқты.\n"
+"\n"
+"Мәселені шешуге көмектесу үшін %PRODUCTNAME ақау есептері серверіне анонимді ақау есебін жібере аласыз."
 
 #. Mygeq
 #: svx/uiconfig/ui/crashreportdlg.ui:122
@@ -16644,7 +16658,10 @@ msgid ""
 "The automatic recovery process was interrupted.\n"
 "\n"
 "The documents listed below will be saved in the folder noted below if you click 'Save'. Click 'Cancel' to close the wizard without saving the documents."
-msgstr "Автоматты түрде қалпына келтіру үзілді.\n\n«Сақтау» батырмасын шертсеңіз, төмендегі тізімдегі құжаттар көрсетілген бумаға сақталады. Құжаттарды сақтамай шеберді жабу үшін «Бас тарту» батырмасын шертіңіз."
+msgstr ""
+"Автоматты түрде қалпына келтіру үзілді.\n"
+"\n"
+"«Сақтау» батырмасын шертсеңіз, төмендегі тізімдегі құжаттар көрсетілген бумаға сақталады. Құжаттарды сақтамай шеберді жабу үшін «Бас тарту» батырмасын шертіңіз."
 
 #. okHoG
 #: svx/uiconfig/ui/docrecoverybrokendialog.ui:103
@@ -17631,7 +17648,10 @@ msgid ""
 "The changes you make to this instance will be lost when the form is reloaded.\n"
 "\n"
 "How do you want to proceed?"
-msgstr "Форма қайта жүктелгенде осы данаға енгізілген өзгерістер жоғалады.\n\nӘрі қарай не істеу керек?"
+msgstr ""
+"Форма қайта жүктелгенде осы данаға енгізілген өзгерістер жоғалады.\n"
+"\n"
+"Әрі қарай не істеу керек?"
 
 #. zCuEF
 #: svx/uiconfig/ui/formlinkwarndialog.ui:26
@@ -19067,7 +19087,9 @@ msgctxt "querydeletecontourdialog|QueryDeleteContourDialog"
 msgid ""
 "Setting a new workspace will\n"
 "cause the contour to be deleted."
-msgstr "Жаңа жұмыс кеңістігі орнатылса,\nконтур өшіріледі."
+msgstr ""
+"Жаңа жұмыс кеңістігі орнатылса,\n"
+"контур өшіріледі."
 
 #. vfE23
 #: svx/uiconfig/ui/querydeletecontourdialog.ui:16
@@ -20070,61 +20092,61 @@ msgid "Color:"
 msgstr "Түсі:"
 
 #. EvWsM
-#: svx/uiconfig/ui/sidebareffect.ui:126
+#: svx/uiconfig/ui/sidebareffect.ui:127
 msgctxt "sidebarglow|transparency"
 msgid "Transparency:"
 msgstr "Мөлдірлік:"
 
 #. K7L6F
-#: svx/uiconfig/ui/sidebareffect.ui:154
+#: svx/uiconfig/ui/sidebareffect.ui:155
 msgctxt "sidebarglow|glow"
 msgid "Glow"
 msgstr "Жарқырау"
 
 #. SABEF
-#: svx/uiconfig/ui/sidebareffect.ui:186
+#: svx/uiconfig/ui/sidebareffect.ui:187
 msgctxt "sidebarsoftedge|radius"
 msgid "Radius:"
 msgstr "Радиус:"
 
 #. KRr2U
-#: svx/uiconfig/ui/sidebareffect.ui:215
+#: svx/uiconfig/ui/sidebareffect.ui:216
 msgctxt "sidebarsoftedge|softedge"
 msgid "Soft Edge"
 msgstr "Жұмсақ жиек"
 
 #. uS3zX
-#: svx/uiconfig/ui/sidebareffect.ui:244
+#: svx/uiconfig/ui/sidebareffect.ui:245
 msgctxt "sidebarreflection|show"
 msgid "Show _reflection"
 msgstr "Шағылысуды көр_сету"
 
 #. fGpf9
-#: svx/uiconfig/ui/sidebareffect.ui:261
+#: svx/uiconfig/ui/sidebareffect.ui:262
 msgctxt "sidebarreflection|transparency"
 msgid "Transparency:"
 msgstr "Мөлдірлік:"
 
 #. 9Sht8
-#: svx/uiconfig/ui/sidebareffect.ui:304
+#: svx/uiconfig/ui/sidebareffect.ui:305
 msgctxt "sidebarreflection|size"
 msgid "Size:"
 msgstr "Өлшемі:"
 
 #. npDnw
-#: svx/uiconfig/ui/sidebareffect.ui:347
+#: svx/uiconfig/ui/sidebareffect.ui:348
 msgctxt "sidebarreflection|distance"
 msgid "Distance:"
 msgstr "Қашықтығы:"
 
 #. pdpkt
-#: svx/uiconfig/ui/sidebareffect.ui:374
+#: svx/uiconfig/ui/sidebareffect.ui:375
 msgctxt "sidebarreflection|blur"
 msgid "Blur:"
 msgstr "Бұлдырату:"
 
 #. 37Nrr
-#: svx/uiconfig/ui/sidebareffect.ui:403
+#: svx/uiconfig/ui/sidebareffect.ui:404
 msgctxt "sidebarreflection|reflection"
 msgid "Reflection"
 msgstr "Шағылысу"

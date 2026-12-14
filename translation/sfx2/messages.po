@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: https://bugs.libreoffice.org/enter_bug.cgi?product=LibreOffice&bug_status=UNCONFIRMED&component=UI\n"
-"POT-Creation-Date: 2026-11-18 13:31+0100\n"
+"POT-Creation-Date: 2026-12-08 18:14+0100\n"
 "PO-Revision-Date: 2026-07-06 11:11+0000\n"
 "Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>\n"
 "Language-Team: Kazakh <https://translations.documentfoundation.org/projects/libo_ui-master/sfx2messages/kk/>\n"
@@ -287,7 +287,9 @@ msgctxt "STR_MSG_ERROR_LOCAL_MOVE"
 msgid ""
 "Error moving the following templates to $1.\n"
 "$2"
-msgstr "Мына үлгілерді «$1» санатына жылжыту мүмкін болмады:\n$2"
+msgstr ""
+"Мына үлгілерді «$1» санатына жылжыту мүмкін болмады:\n"
+"$2"
 
 #. Sh34g
 #: include/sfx2/strings.hrc:73
@@ -305,7 +307,9 @@ msgctxt "STR_MSG_ERROR_IMPORT"
 msgid ""
 "Error importing the following templates to $1:\n"
 "$2"
-msgstr "Мына үлгілерді «$1» санатына импорттау мүмкін болмады:\n$2"
+msgstr ""
+"Мына үлгілерді «$1» санатына импорттау мүмкін болмады:\n"
+"$2"
 
 #. g5zLe
 #: include/sfx2/strings.hrc:75
@@ -489,7 +493,9 @@ msgctxt "STR_NO_WEBBROWSER_FOUND"
 msgid ""
 "Opening \"$(ARG1)\" failed with error code $(ARG2) and message: \"$(ARG3)\"\n"
 "Maybe no web browser could be found on your system. In that case, please check your Desktop Preferences or install a web browser (for example, Firefox) in the default location requested during the browser installation."
-msgstr "«$(ARG1)» ашылмады. Қате коды: $(ARG2). Хабарлама: «$(ARG3)»\nЖүйеде веб-браузер табылмаған болуы мүмкін. Ондай жағдайда жұмыс үстелінің баптауларын тексеріңіз немесе веб-браузерді (мысалы, Firefox) орнатқыш ұсынған орынға орнатыңыз."
+msgstr ""
+"«$(ARG1)» ашылмады. Қате коды: $(ARG2). Хабарлама: «$(ARG3)»\n"
+"Жүйеде веб-браузер табылмаған болуы мүмкін. Ондай жағдайда жұмыс үстелінің баптауларын тексеріңіз немесе веб-браузерді (мысалы, Firefox) орнатқыш ұсынған орынға орнатыңыз."
 
 #. QEABe
 #: include/sfx2/strings.hrc:106
@@ -743,7 +749,11 @@ msgid ""
 "\n"
 "Would you like to change the document, and update all links\n"
 "to get the most recent data?"
-msgstr "«%{filename}» құжатында сыртқы деректерге бір немесе бірнеше сілтеме бар.\n\nСоңғы деректерді алу үшін құжатты өзгертіп,\nбарлық сілтемелерді жаңарту керек пе?"
+msgstr ""
+"«%{filename}» құжатында сыртқы деректерге бір немесе бірнеше сілтеме бар.\n"
+"\n"
+"Соңғы деректерді алу үшін құжатты өзгертіп,\n"
+"барлық сілтемелерді жаңарту керек пе?"
 
 #. zJGEM
 #: include/sfx2/strings.hrc:147
@@ -810,7 +820,9 @@ msgctxt "RID_SVXSTR_XMLSEC_QUERY_LOSINGSCRIPTINGSIGNATURE"
 msgid ""
 "Saving with password will remove all existing scripting signatures, and (depending on macro security settings) macros in the document may no longer be runnable.\n"
 "Do you want to continue saving the document with password?"
-msgstr "Парольмен сақтағанда скрипттерге қойылған барлық қолтаңбалар өшіріледі. Макростар қауіпсіздігінің баптауларына байланысты құжаттағы макростар орындалмай қалуы мүмкін.\nҚұжатты парольмен сақтауды жалғастыру керек пе?"
+msgstr ""
+"Парольмен сақтағанда скрипттерге қойылған барлық қолтаңбалар өшіріледі. Макростар қауіпсіздігінің баптауларына байланысты құжаттағы макростар орындалмай қалуы мүмкін.\n"
+"Құжатты парольмен сақтауды жалғастыру керек пе?"
 
 #. cGnF9
 #: include/sfx2/strings.hrc:159
@@ -818,7 +830,9 @@ msgctxt "RID_SVXSTR_XMLSEC_QUERY_SAVEBEFORESIGN"
 msgid ""
 "The document has to be saved before it can be signed.\n"
 "Do you want to save the document?"
-msgstr "Қолтаңба қою үшін құжатты алдымен сақтау керек.\nҚұжатты сақтау керек пе?"
+msgstr ""
+"Қолтаңба қою үшін құжатты алдымен сақтау керек.\n"
+"Құжатты сақтау керек пе?"
 
 #. zNVEd
 #: include/sfx2/strings.hrc:160
@@ -826,7 +840,9 @@ msgctxt "STR_QUERY_CANCELCHECKOUT"
 msgid ""
 "This will discard all changes on the server since check-out.\n"
 "Do you want to proceed?"
-msgstr "Құжатты түзетуге алғаннан бері серверде жасалған барлық өзгерістер жойылады.\nЖалғастыру керек пе?"
+msgstr ""
+"Құжатты түзетуге алғаннан бері серверде жасалған барлық өзгерістер жойылады.\n"
+"Жалғастыру керек пе?"
 
 #. QeNqB
 #: include/sfx2/strings.hrc:161
@@ -919,7 +935,11 @@ msgid ""
 "could not be found.\n"
 "\n"
 "Check spelling of method name."
-msgstr "Компоненттің тиісті %1 әдісі\nтабылмады.\n\nӘдіс атауының дұрыс жазылғанын тексеріңіз."
+msgstr ""
+"Компоненттің тиісті %1 әдісі\n"
+"табылмады.\n"
+"\n"
+"Әдіс атауының дұрыс жазылғанын тексеріңіз."
 
 #. 2FLYB
 #: include/sfx2/strings.hrc:176
@@ -1291,7 +1311,10 @@ msgid ""
 "One or more of the selected styles is in use in this document.\n"
 "If you will delete it, text or objects using these styles will revert to the parent style.\n"
 "Do you still wish to delete these styles?\n"
-msgstr "Құжатта таңдалған стильдердің кемінде бірі қолданылады.\nОларды өшірсеңіз, осы стильдегі мәтін мен объектілер негізгі стильге ауысады.\nСонда да осы стильдерді өшіру керек пе?\n"
+msgstr ""
+"Құжатта таңдалған стильдердің кемінде бірі қолданылады.\n"
+"Оларды өшірсеңіз, осы стильдегі мәтін мен объектілер негізгі стильге ауысады.\n"
+"Сонда да осы стильдерді өшіру керек пе?\n"
 
 #. kuD77
 #: include/sfx2/strings.hrc:245
@@ -1439,7 +1462,9 @@ msgctxt "STR_CANT_CLOSE"
 msgid ""
 "The document cannot be closed because a\n"
 " print job is being carried out."
-msgstr "Басып шығару жүріп жатқандықтан,\nқұжатты жабу мүмкін емес."
+msgstr ""
+"Басып шығару жүріп жатқандықтан,\n"
+"құжатты жабу мүмкін емес."
 
 #. YGyQP
 #: include/sfx2/strings.hrc:270
@@ -1447,7 +1472,9 @@ msgctxt "STR_ERROR_SEND_MAIL"
 msgid ""
 "An error occurred in sending the message. Possible errors could be a missing user account or a defective setup.\n"
 "Please check the %PRODUCTNAME settings or your email program settings."
-msgstr "Хабарламаны жіберу мүмкін болмады. Пайдаланушы тіркелгісі болмауы немесе баптаулар қате болуы мүмкін.\n%PRODUCTNAME қолданбасының немесе эл. пошта бағдарламасының баптауларын тексеріңіз."
+msgstr ""
+"Хабарламаны жіберу мүмкін болмады. Пайдаланушы тіркелгісі болмауы немесе баптаулар қате болуы мүмкін.\n"
+"%PRODUCTNAME қолданбасының немесе эл. пошта бағдарламасының баптауларын тексеріңіз."
 
 #. X6uDp
 #: include/sfx2/strings.hrc:271
@@ -1455,7 +1482,9 @@ msgctxt "STR_BLUETOOTH_PACKAGE_ERROR"
 msgid ""
 "The Bluetooth transfer tool '%TOOL' could not be found on the system.\n"
 "Please install the '%PKG' package for your distribution."
-msgstr "Жүйеде Bluetooth арқылы деректерді тасымалдауға арналған «%TOOL» құралы табылмады.\nДистрибутивіңізге арналған «%PKG» дестесін орнатыңыз."
+msgstr ""
+"Жүйеде Bluetooth арқылы деректерді тасымалдауға арналған «%TOOL» құралы табылмады.\n"
+"Дистрибутивіңізге арналған «%PKG» дестесін орнатыңыз."
 
 #. 8W2AE
 #: include/sfx2/strings.hrc:272
@@ -1477,7 +1506,10 @@ msgid ""
 "An error occurred in sending the message. Possible errors could be a missing user account or a defective setup.\n"
 "\n"
 "Error code is $1"
-msgstr "Хабарламаны жіберу мүмкін болмады. Пайдаланушы тіркелгісі болмауы немесе баптаулар қате болуы мүмкін.\n\nҚате коды: $1"
+msgstr ""
+"Хабарламаны жіберу мүмкін болмады. Пайдаланушы тіркелгісі болмауы немесе баптаулар қате болуы мүмкін.\n"
+"\n"
+"Қате коды: $1"
 
 #. ZWTDr
 #: include/sfx2/strings.hrc:276
@@ -1587,7 +1619,10 @@ msgid ""
 "You are running version %PRODUCTVERSION of %PRODUCTNAME for the first time. \n"
 "\n"
 "Do you want to learn what's new?"
-msgstr "%PRODUCTNAME қолданбасының %PRODUCTVERSION нұсқасы алғаш рет іске қосылды. \n\nОсы нұсқадағы жаңалықтарды көргіңіз келе ме?"
+msgstr ""
+"%PRODUCTNAME қолданбасының %PRODUCTVERSION нұсқасы алғаш рет іске қосылды. \n"
+"\n"
+"Осы нұсқадағы жаңалықтарды көргіңіз келе ме?"
 
 #. NdSAJ
 #: include/sfx2/strings.hrc:294
@@ -2131,104 +2166,110 @@ msgctxt "STR_NORECENT"
 msgid "No recent characters"
 msgstr "Соңғы қолданылған таңбалар жоқ"
 
-#. tfjbD
+#. QLBzK
 #: include/sfx2/strings.hrc:392
+msgctxt "STR_SIDEBAR"
+msgid "Sidebar"
+msgstr "Бүйірлік панель"
+
+#. tfjbD
+#: include/sfx2/strings.hrc:394
 msgctxt "STR_ACTION_RESET_ALL_DEFAULT_TEMPLATES"
 msgid "Reset All De~fault Templates"
 msgstr "Барлық негізгі үлгілерді бас~тапқы күйге келтіру"
 
 #. GWuDE
-#: include/sfx2/strings.hrc:393
+#: include/sfx2/strings.hrc:395
 msgctxt "STR_ACTION_RESET_WRITER_TEMPLATE"
 msgid "Reset De~fault Text Document"
 msgstr "~Мәтіндік құжаттың негізгі үлгісін бастапқы күйге келтіру"
 
 #. j5eV8
-#: include/sfx2/strings.hrc:394
+#: include/sfx2/strings.hrc:396
 msgctxt "STR_ACTION_RESET_CALC_TEMPLATE"
 msgid "Reset De~fault Spreadsheet"
 msgstr "~Электрондық кестенің негізгі үлгісін бастапқы күйге келтіру"
 
 #. mWp3t
-#: include/sfx2/strings.hrc:395
+#: include/sfx2/strings.hrc:397
 msgctxt "STR_ACTION_RESET_IMPRESS_TEMPLATE"
 msgid "Reset De~fault Presentation"
 msgstr "~Презентацияның негізгі үлгісін бастапқы күйге келтіру"
 
 #. wfExB
-#: include/sfx2/strings.hrc:396
+#: include/sfx2/strings.hrc:398
 msgctxt "STR_ACTION_RESET_DRAW_TEMPLATE"
 msgid "Reset De~fault Drawing"
 msgstr "~Сызбаның негізгі үлгісін бастапқы күйге келтіру"
 
 #. BFaGA
-#: include/sfx2/strings.hrc:397
+#: include/sfx2/strings.hrc:399
 msgctxt "STR_ACTION_IMPORT"
 msgid "~Import"
 msgstr "~Импорттау"
 
 #. 8Cwfk
-#: include/sfx2/strings.hrc:398
+#: include/sfx2/strings.hrc:400
 msgctxt "STR_ACTION_EXTENSIONS"
 msgid "E~xtensions"
 msgstr "Кеңе~йтулер"
 
 #. idGvM
-#: include/sfx2/strings.hrc:399
+#: include/sfx2/strings.hrc:401
 msgctxt "STR_WINDOW_TITLE_RENAME_TEMPLATE"
 msgid "Rename"
 msgstr "Атын өзгерту"
 
 #. EyjE3
-#: include/sfx2/strings.hrc:400
+#: include/sfx2/strings.hrc:402
 msgctxt "STR_WINDOW_TITLE_RENAME_CATEGORY"
 msgid "Rename Category"
 msgstr "Санат атауын өзгерту"
 
 #. T79Eb
-#: include/sfx2/strings.hrc:401
+#: include/sfx2/strings.hrc:403
 msgctxt "STR_WINDOW_TITLE_RENAME_NEW_CATEGORY"
 msgid "New Category"
 msgstr "Жаңа санат"
 
 #. fCRA7
-#: include/sfx2/strings.hrc:403
+#: include/sfx2/strings.hrc:405
 msgctxt "STR_OBJECT_INSPECTOR"
 msgid "UNO Object Inspector"
 msgstr "UNO объектілерін тексеру"
 
 #. Pt2nX
-#: include/sfx2/strings.hrc:404
+#: include/sfx2/strings.hrc:406
 msgctxt "STR_QUERY_CLR_UNAVAILABLE_DOCS_TITLE"
 msgid "Clear Unavailable Documents"
 msgstr "Қолжетімсіз құжаттарды тізімнен өшіру"
 
 #. ZXj32
-#: include/sfx2/strings.hrc:405
+#: include/sfx2/strings.hrc:407
 msgctxt "STR_QUERY_CLR_UNAVAILABLE_DOCS_TEXT"
 msgid "This action is irreversible."
 msgstr "Бұл әрекетті болдырмау мүмкін емес."
 
 #. V2fFQ
-#: include/sfx2/strings.hrc:406
+#: include/sfx2/strings.hrc:408
 msgctxt "STR_QUERY_CLR_UNAVAILABLE_DOCS_QUESTION"
 msgid "Do you want to clear all unavailable Documents?"
 msgstr "Барлық қолжетімсіз құжаттарды тізімнен өшіру керек пе?"
 
 #. 9LERL
-#: include/sfx2/strings.hrc:408
+#: include/sfx2/strings.hrc:410
 msgctxt "STR_AUTOCORR_LEADTRAIL"
 msgid "Autocorrection has removed a leading or trailing character."
 msgstr "Автоматты түзету мәтіннің басындағы немесе соңындағы таңбаны өшірді."
 
 #. Bzrar
-#: include/sfx2/strings.hrc:409
+#: include/sfx2/strings.hrc:411
 msgctxt "STR_NOSHOWAGAIN"
 msgid "Don't show again"
 msgstr "Қайта көрсетпеу"
 
 #. 3RJGf
-#: include/sfx2/strings.hrc:410
+#: include/sfx2/strings.hrc:412
 msgctxt "STR_CHANGEOPTIONS"
 msgid "Change options"
 msgstr "Опцияларды өзгерту"
@@ -2291,7 +2332,7 @@ msgstr "Ө_шіру"
 #. C69Fy
 msgctxt "stock"
 msgid "_Reset"
-msgstr "Бас_тапқы күйге келтіру"
+msgstr "Бастапқы _күйге келтіру"
 
 #. mgpxh
 msgctxt "stock"
@@ -4013,7 +4054,16 @@ msgid ""
 "Copyright © 2000–2026 LibreOffice contributors. All rights reserved.\n"
 "\n"
 "This product was created by %OOOVENDOR, based on OpenOffice.org, which is Copyright 2000, 2011 Oracle and/or its affiliates. %OOOVENDOR acknowledges all community members, please see http://www.libreoffice.org/ for more details."
-msgstr "%PRODUCTNAME Mozilla Public License, v. 2.0 шарттарымен таратылады. MPL көшірмесін http://mozilla.org/MPL/2.0/ адресінен алуға болады.\n\nҮшінші тарап кодының авторлық құқығы туралы қосымша ескертулер мен бағдарламаның жекелеген бөліктеріне қатысты лицензия шарттары LICENSE.html файлында берілген. Толық шарттарды ағылшын тілінде оқу үшін «Лицензияны көрсету» командасын таңдаңыз.\n\nМұнда аталған барлық сауда белгілері мен тіркелген сауда белгілері тиісті иелеріне тиесілі.\n\nCopyright © 2000–2026 LibreOffice жобасына үлес қосушылар. Барлық құқықтар қорғалған.\n\nБұл өнімді %OOOVENDOR OpenOffice.org негізінде жасады. OpenOffice.org жобасының авторлық құқығы Oracle және/немесе оның үлестес ұйымдарына тиесілі (2000, 2011). %OOOVENDOR қауымдастықтың барлық мүшелеріне алғыс білдіреді. Толығырақ http://www.libreoffice.org/ сайтынан қараңыз."
+msgstr ""
+"%PRODUCTNAME Mozilla Public License, v. 2.0 шарттарымен таратылады. MPL көшірмесін http://mozilla.org/MPL/2.0/ адресінен алуға болады.\n"
+"\n"
+"Үшінші тарап кодының авторлық құқығы туралы қосымша ескертулер мен бағдарламаның жекелеген бөліктеріне қатысты лицензия шарттары LICENSE.html файлында берілген. Толық шарттарды ағылшын тілінде оқу үшін «Лицензияны көрсету» командасын таңдаңыз.\n"
+"\n"
+"Мұнда аталған барлық сауда белгілері мен тіркелген сауда белгілері тиісті иелеріне тиесілі.\n"
+"\n"
+"Copyright © 2000–2026 LibreOffice жобасына үлес қосушылар. Барлық құқықтар қорғалған.\n"
+"\n"
+"Бұл өнімді %OOOVENDOR OpenOffice.org негізінде жасады. OpenOffice.org жобасының авторлық құқығы Oracle және/немесе оның үлестес ұйымдарына тиесілі (2000, 2011). %OOOVENDOR қауымдастықтың барлық мүшелеріне алғыс білдіреді. Толығырақ http://www.libreoffice.org/ сайтынан қараңыз."
 
 #. VuM2m
 #: sfx2/uiconfig/ui/linefragment.ui:89
