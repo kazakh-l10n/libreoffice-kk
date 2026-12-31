@@ -64,6 +64,13 @@ python weblate_sync.py push --file translation/avmedia/messages.po --apply
 
 Once the single-file upload looks right in Weblate, run the batch with `push --base 2e36075 --apply`. The wrapper sends each selected PO file in full, and Weblate imports matching translations. It can overwrite newer Weblate translations in those files, so work from a fresh export and coordinate edits during review. The upload keeps approved translations and processes fuzzy entries as needing edit. A batch stops at the first failed client command, and earlier successful uploads remain applied. [Weblate upload behavior](https://docs.weblate.org/en/latest/user/files.html#uploading-translations)
 
+Use `--commit` to select the PO files added or modified by a single commit. The wrapper reads the Weblate destinations and uploads the file contents from that commit. For a merge commit, selection uses its first parent.
+
+```bat
+python weblate_sync.py push --commit HEAD
+python weblate_sync.py push --commit HEAD --apply
+```
+
 To include every current PO file under `translation/`, use `push --all` to preview, then `push --all --apply` to upload. This includes catalogs with no local edits and any new PO files in the working tree.
 
 To resume an interrupted batch, pass the same selection and add `--from` with the first file to send. The named file is included. If the server returned a gateway error, check whether Weblate saved that file before choosing where to resume.

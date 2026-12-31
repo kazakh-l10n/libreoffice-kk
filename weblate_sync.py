@@ -4,6 +4,7 @@ import argparse
 import re
 import subprocess
 import sys
+from contextlib import nullcontext
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from urllib.parse import quote, urlsplit
@@ -72,8 +73,10 @@ def stable_download(local, downloaded, project):
     return downloaded[:remote_header.start(1)] + b"".join(lines) + downloaded[remote_header.end(1):]
 
 
-def target_for(path, args):
-    header = PO_HEADER.search((ROOT / path).read_bytes())
+def target_for(path, args, content=None):
+    if content is None:
+        content = (ROOT / path).read_bytes()
+    header = PO_HEADER.search(content)
     # Gettext can split a single header field across multiple quoted lines.
     fields = header[1].decode("utf-8") if header else ""
     link = TEAM_LINK.search(re.sub(r'(?<!\\n)"\r?\n"', "", fields))
@@ -93,12 +96,28 @@ def target_for(path, args):
     raise ValueError(f"{path}: Language-Team must link to a translation in {args.project}/{args.language}")
 
 
+def resolve_commit(revision):
+    return subprocess.check_output(
+        ["git", "rev-parse", "--verify", "--end-of-options", f"{revision}^{{commit}}"],
+        cwd=ROOT, text=True,
+    ).strip()
+
+
 def selected_files(args):
+    if args.command == "push" and args.commit:
+        parents = subprocess.check_output(
+            ["git", "show", "-s", "--format=%P", args.commit], cwd=ROOT, text=True,
+        ).split()
+        changed = subprocess.check_output(
+            [
+                "git", "diff-tree", "--root", "--no-commit-id", "-r", "--name-only", "-z",
+                "--no-renames", "--diff-filter=AM", *parents[:1], args.commit, "--", "translation",
+            ],
+            cwd=ROOT,
+        )
+        return [Path(path.decode("utf-8")) for path in changed.split(b"\0") if path.endswith(b".po")]
     if args.command == "push" and args.base:
-        commit = subprocess.check_output(
-            ["git", "rev-parse", "--verify", "--end-of-options", f"{args.base}^{{commit}}"],
-            cwd=ROOT, text=True,
-        ).strip()
+        commit = resolve_commit(args.base)
         changed = subprocess.check_output(
             [
                 "git", "diff", "--numstat", "-z", "--no-renames", "--diff-filter=AM",
@@ -241,22 +260,29 @@ def pull(args, catalogs):
         print(f"Normalized headers and line-ending-only differences in {reused} catalogs")
 
 
-def push(args, catalogs):
+def push(args, catalogs, committed):
+    origin = f" from commit {args.commit[:12]}" if args.commit else ""
     if not args.apply:
         for path, target in catalogs:
             print(f"{path.as_posix()} -> {target}")
-        print(f"{len(catalogs)} PO files selected. Add --apply to upload.")
+        print(f"{len(catalogs)} PO files selected{origin}. Add --apply to upload.")
         return
     uploaded = 0
-    for path, target in catalogs:
-        print(f"Uploading {path.as_posix()} -> {target}", flush=True)
-        try:
-            transfer(args, target, ROOT / path)
-        except (OSError, ValueError, subprocess.CalledProcessError):
-            print(f"Stopped at {path.as_posix()} after {uploaded} successful uploads.", file=sys.stderr)
-            raise
-        uploaded += 1
-    print(f"Uploaded {uploaded} PO files")
+    with TemporaryDirectory() if committed else nullcontext(ROOT) as directory:
+        upload_root = Path(directory)
+        for path, target in catalogs:
+            print(f"Uploading {path.as_posix()} -> {target}", flush=True)
+            try:
+                source = upload_root / path
+                if committed:
+                    source.parent.mkdir(parents=True, exist_ok=True)
+                    source.write_bytes(committed[path])
+                transfer(args, target, source)
+            except (OSError, ValueError, subprocess.CalledProcessError):
+                print(f"Stopped at {path.as_posix()} after {uploaded} successful uploads.", file=sys.stderr)
+                raise
+            uploaded += 1
+    print(f"Uploaded {uploaded} PO files{origin}")
 
 
 def initial_pull(args):
@@ -340,6 +366,7 @@ def main():
     upload = commands.add_parser("push", help="preview or upload selected PO files")
     selection = upload.add_mutually_exclusive_group(required=True)
     selection.add_argument("--base", help="select PO files changed since this Git ref")
+    selection.add_argument("--commit", metavar="REV", help="upload the PO versions added or modified by this commit")
     selection.add_argument("--file", type=Path, action="append", help="repository-relative PO path; repeat as needed")
     selection.add_argument("--all", action="store_true", help="select all current PO files under translation/")
     upload.add_argument("--from", dest="start_at", type=Path, help="resume at this repository-relative PO path, inclusive")
@@ -353,19 +380,28 @@ def main():
             return 0
         if args.command == "pull" and args.convert_po and args.output is None:
             raise ValueError("--convert-po requires --output. Review the generated PO before copying it into the tree.")
+        commit = None
+        if args.command == "push" and args.commit:
+            args.commit = commit = resolve_commit(args.commit)
         paths = selected_files(args)
         if args.command == "push" and args.start_at is not None:
             if args.start_at not in paths:
                 raise ValueError(f"{args.start_at}: --from must name a PO file in the selected batch")
             paths = paths[paths.index(args.start_at):]
-        catalogs = [(path, target_for(path, args)) for path in paths]
+        committed = {
+            path: subprocess.check_output(
+                ["git", "cat-file", "blob", f"{commit}:{path.as_posix()}"], cwd=ROOT,
+            )
+            for path in paths
+        } if commit else {}
+        catalogs = [(path, target_for(path, args, committed.get(path))) for path in paths]
         targets = [target for _, target in catalogs]
         if len(targets) != len(set(targets)):
             raise ValueError("More than one selected PO file points to the same Weblate translation")
         if args.command == "pull":
             pull(args, catalogs)
         else:
-            push(args, catalogs)
+            push(args, catalogs, committed)
     except ImportError:
         print("Install wlc in the Python environment running this script", file=sys.stderr)
         return 1
