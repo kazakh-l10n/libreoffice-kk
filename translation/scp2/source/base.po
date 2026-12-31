@@ -21,7 +21,7 @@ msgctxt ""
 "STR_FI_TOOLTIP_BASE\n"
 "LngText.text"
 msgid "Manage databases, create queries and reports to track and manage your information by using Base."
-msgstr "Base көмегімен дерекқорларды басқарыңыз, ақпаратты қадағалау және басқару үшін сұранымдар мен есептер жасаңыз."
+msgstr "Base көмегімен дерекқорларды басқарыңыз, ақпаратты қадағалау және басқару үшін сұратымдар мен есептер жасаңыз."
 
 #. nSMds
 #: module_base.ulf

@@ -24,7 +24,7 @@ msgstr "Кесте"
 #: extensions/inc/command.hrc:32
 msgctxt "RID_RSC_ENUM_COMMAND_TYPE"
 msgid "Query"
-msgstr "Сұраным"
+msgstr "Сұратым"
 
 #. FrQBJ
 #: extensions/inc/command.hrc:33
@@ -173,7 +173,7 @@ msgstr "Кесте"
 #: extensions/inc/stringarrays.hrc:51
 msgctxt "RID_RSC_ENUM_LISTSOURCE_TYPE"
 msgid "Query"
-msgstr "Сұраным"
+msgstr "Сұратым"
 
 #. Espc7
 #: extensions/inc/stringarrays.hrc:52
@@ -2952,7 +2952,7 @@ msgstr "Кесте"
 #: extensions/inc/strings.hrc:389
 msgctxt "RID_STR_TYPE_QUERY"
 msgid "Query"
-msgstr "Сұраным"
+msgstr "Сұратым"
 
 #. B5utG
 #: extensions/inc/strings.hrc:390
@@ -3614,7 +3614,7 @@ msgstr "_..."
 #: extensions/uiconfig/sabpilot/ui/tableselectionpage.ui:177
 msgctxt "tableselectionpage|tablelabel"
 msgid "_Table / Query:"
-msgstr "Кес_те/сұраным:"
+msgstr "Кес_те/сұратым:"
 
 #. YvYuw
 #: extensions/uiconfig/sabpilot/ui/tableselectionpage.ui:247

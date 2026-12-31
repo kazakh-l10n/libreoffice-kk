@@ -42,7 +42,7 @@ msgctxt ""
 "UIName\n"
 "value.text"
 msgid "Query"
-msgstr "Сұраным"
+msgstr "Сұратым"
 
 #. okcpb
 #: BaseWindowState.xcu
@@ -7642,7 +7642,7 @@ msgctxt ""
 "UIName\n"
 "value.text"
 msgid "Query Design"
-msgstr "Сұраным дизайны"
+msgstr "Сұратым дизайны"
 
 #. wCjhb
 #: DbRelationWindowState.xcu
@@ -7772,7 +7772,7 @@ msgctxt ""
 "Label\n"
 "value.text"
 msgid "Clear Query"
-msgstr "Сұранымды тазарту"
+msgstr "Сұратымды тазарту"
 
 #. wrTgA
 #: DbuCommands.xcu
@@ -7872,7 +7872,7 @@ msgctxt ""
 "Label\n"
 "value.text"
 msgid "Query Properties"
-msgstr "Сұраным қасиеттері"
+msgstr "Сұратым қасиеттері"
 
 #. cCKga
 #: DbuCommands.xcu
@@ -8142,7 +8142,7 @@ msgctxt ""
 "Label\n"
 "value.text"
 msgid "Query Wizard..."
-msgstr "Сұраным шебері..."
+msgstr "Сұратым шебері..."
 
 #. J7mKa
 #: DbuCommands.xcu
@@ -8242,7 +8242,7 @@ msgctxt ""
 "Label\n"
 "value.text"
 msgid "Queries"
-msgstr "Сұранымдар"
+msgstr "Сұратымдар"
 
 #. yFpKC
 #: DbuCommands.xcu
@@ -8332,7 +8332,7 @@ msgctxt ""
 "Label\n"
 "value.text"
 msgid "Query (Design View)..."
-msgstr "Сұраным (дизайн көрінісі)..."
+msgstr "Сұратым (дизайн көрінісі)..."
 
 #. AenSc
 #: DbuCommands.xcu
@@ -8342,7 +8342,7 @@ msgctxt ""
 "PopupLabel\n"
 "value.text"
 msgid "New ~Query (Design View)"
-msgstr "Жаңа сұ~раным (дизайн көрінісі)"
+msgstr "Жаңа сұ~ратым (дизайн көрінісі)"
 
 #. Njo7R
 #: DbuCommands.xcu
@@ -8352,7 +8352,7 @@ msgctxt ""
 "Label\n"
 "value.text"
 msgid "Query (SQL View)..."
-msgstr "Сұраным (SQL көрінісі)..."
+msgstr "Сұратым (SQL көрінісі)..."
 
 #. mBDrN
 #: DbuCommands.xcu
@@ -8362,7 +8362,7 @@ msgctxt ""
 "PopupLabel\n"
 "value.text"
 msgid "New Query (~SQL View)"
-msgstr "Жаңа сұраным (~SQL көрінісі)"
+msgstr "Жаңа сұратым (~SQL көрінісі)"
 
 #. 6YxzA
 #: DbuCommands.xcu
@@ -26459,7 +26459,7 @@ msgctxt ""
 "Label\n"
 "value.text"
 msgid "Run Query"
-msgstr "Сұранымды орындау"
+msgstr "Сұратымды орындау"
 
 #. pzHbF
 #: GenericCommands.xcu

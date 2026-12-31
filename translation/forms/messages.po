@@ -114,7 +114,7 @@ msgstr "Көрсетілген ағын жарамсыз."
 #: forms/inc/strings.hrc:42
 msgctxt "RID_STR_SYNTAXERROR"
 msgid "Syntax error in query expression"
-msgstr "Сұраным өрнегінде синтаксис қатесі бар"
+msgstr "Сұратым өрнегінде синтаксис қатесі бар"
 
 #. BQj6G
 #: forms/inc/strings.hrc:43
@@ -172,7 +172,7 @@ msgstr "Бұл функцияны орындау үшін параметрлер
 #: forms/inc/strings.hrc:51
 msgctxt "RID_STR_FEATURE_NOT_EXECUTABLE"
 msgid "This function cannot be executed, but is only for status queries."
-msgstr "Бұл функцияны орындау мүмкін емес, ол тек қалып-күй сұранымдарына арналған."
+msgstr "Бұл функцияны орындау мүмкін емес, ол тек қалып-күй сұратымдарына арналған."
 
 #. LYhEn
 #: forms/inc/strings.hrc:52

@@ -174,7 +174,7 @@ msgctxt ""
 "STR_REG_VAL_MS_EXCEL_WEBQUERY\n"
 "LngText.text"
 msgid "Microsoft Excel Web Query File"
-msgstr "Microsoft Excel веб-сұраным файлы"
+msgstr "Microsoft Excel веб-сұратым файлы"
 
 #. QGyiB
 #: registryitem_calc.ulf

@@ -434,7 +434,7 @@ msgstr "Деректер көзінің кестесі"
 #: include/svtools/strings.hrc:98
 msgctxt "STR_FORMAT_ID_DBACCESS_COMMAND"
 msgid "SQL query"
-msgstr "SQL сұранымы"
+msgstr "SQL сұратымы"
 
 #. QbFAy
 #: include/svtools/strings.hrc:99

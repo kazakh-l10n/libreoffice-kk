@@ -6798,7 +6798,7 @@ msgstr "Деректерді дерекқорға жазу қатесі"
 #: include/svx/strings.hrc:1225
 msgctxt "RID_STR_SYNTAXERROR"
 msgid "Syntax error in query expression"
-msgstr "Сұраным өрнегінде синтаксис қатесі бар"
+msgstr "Сұратым өрнегінде синтаксис қатесі бар"
 
 #. fS8JJ
 #: include/svx/strings.hrc:1226
@@ -7096,7 +7096,7 @@ msgstr "Дерекқорда «#» кестесі жоқ."
 #: include/svx/strings.hrc:1278
 msgctxt "RID_STR_SVT_SQL_SYNTAX_TABLE_OR_QUERY"
 msgid "The database does contain neither a table nor a query named \"#\"."
-msgstr "Дерекқорда «#» атты кесте де, сұрау да жоқ."
+msgstr "Дерекқорда «#» атты кесте де, сұратым да жоқ."
 
 #. YBFF5
 #: include/svx/strings.hrc:1279
@@ -7108,7 +7108,7 @@ msgstr "Дерекқорда «#» атты кесте немесе көріні
 #: include/svx/strings.hrc:1280
 msgctxt "RID_STR_SVT_SQL_SYNTAX_QUERY_EXISTS"
 msgid "The database already contains a query with name \"#\"."
-msgstr "Дерекқорда «#» атты сұрау бұрыннан бар."
+msgstr "Дерекқорда «#» атты сұратым бұрыннан бар."
 
 #. VkeLY
 #: include/svx/strings.hrc:1281
@@ -12529,7 +12529,7 @@ msgstr "Кесте"
 #: svx/inc/tabwin.hrc:30
 msgctxt "RID_RSC_TABWIN_PREFIX"
 msgid "Query"
-msgstr "Сұраным"
+msgstr "Сұратым"
 
 #. rfs4A
 #: svx/inc/tabwin.hrc:31

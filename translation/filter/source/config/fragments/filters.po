@@ -1492,7 +1492,7 @@ msgctxt ""
 "UIName\n"
 "value.text"
 msgid "Web Page Query (Calc)"
-msgstr "Веб-бет сұранымы (Calc)"
+msgstr "Веб-бет сұратымы (Calc)"
 
 #. 3jBQz
 #: calc_MS_Excel_2007_Binary.xcu

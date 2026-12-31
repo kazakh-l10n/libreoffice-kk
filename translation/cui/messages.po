@@ -11796,13 +11796,13 @@ msgstr "Гиперсілтеме үшін көрінетін мәтінді не
 #: cui/uiconfig/ui/hyperlinkinternetpage.ui:100
 msgctxt "hyperlinkinternetpage|removequerystring"
 msgid "Remove _query string"
-msgstr "_Сұраным жолын өшіру"
+msgstr "_Сұратым жолын өшіру"
 
 #. cH62L
 #: cui/uiconfig/ui/hyperlinkinternetpage.ui:108
 msgctxt "hyperlinkinternetpage|extended_tip|removequerystring"
 msgid "Remove query string (everything after ?) from the URL."
-msgstr "URL адресінен сұраным жолын (? белгісінен кейінгінің бәрін) өшіру."
+msgstr "URL адресінен сұратым жолын (? белгісінен кейінгінің бәрін) өшіру."
 
 #. kc59M
 #: cui/uiconfig/ui/hyperlinkinternetpage.ui:123

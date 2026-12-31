@@ -471,7 +471,7 @@ msgctxt ""
 "base_Comment\n"
 "LngText.text"
 msgid "Manage databases, create queries and reports to track and manage your information."
-msgstr "Ақпаратты қадағалау және басқару үшін дерекқорларды басқару, сұранымдар мен есептер жасау."
+msgstr "Ақпаратты қадағалау және басқару үшін дерекқорларды басқару, сұратымдар мен есептер жасау."
 
 #. dLjP3
 #: launcher.ulf

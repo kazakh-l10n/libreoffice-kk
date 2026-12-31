@@ -62,7 +62,7 @@ msgctxt ""
 "ooSetupFactoryUIName\n"
 "value.text"
 msgid "Base: Query Design"
-msgstr "Base: Сұраным дизайны"
+msgstr "Base: Сұратым дизайны"
 
 #. X5S6E
 #: Setup.xcu
