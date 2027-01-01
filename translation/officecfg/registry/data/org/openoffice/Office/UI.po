@@ -3812,7 +3812,7 @@ msgctxt ""
 "Label\n"
 "value.text"
 msgid "Strea~ms..."
-msgstr "Ағы~мдар..."
+msgstr "Ағы~ндар..."
 
 #. jHBWd
 #: CalcCommands.xcu
